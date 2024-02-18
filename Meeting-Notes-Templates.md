@@ -1,9 +1,4 @@
-
-Certainly! Here's a template for a meeting plan:
-
----
-
-# Meeting Plan
+# Meeting Notes
 
 ## Meeting Title: [Title of the Meeting]
 
@@ -15,11 +10,11 @@ Certainly! Here's a template for a meeting plan:
 
 ## Attendees:
 
-- [Name] - [Role]
-- [Name] - [Role]
-- [Name] - [Role]
-- [Name] - [Role]
-- [Name] - [Role]
+- [Name] 
+- [Name] 
+- [Name] 
+- [Name] 
+- [Name]
 
 ## Agenda:
 
@@ -51,7 +46,3 @@ Certainly! Here's a template for a meeting plan:
 ## Additional Notes:
 
 - [Any additional notes or reminders for the meeting]
-
----
-
-Feel free to customize this template based on your specific needs and the nature of the meeting.

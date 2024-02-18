@@ -8,17 +8,23 @@ I have experience with a variety of programming languages and tools, including:
 
 - Java (Advanced)
 - Python (Advanced) - Pandas, NumPy, BeautifulSoup, Selenium, Scikit, Matplotlib
-- Flutter (Intermediate)
-- C (Beginner)
-- Git (Beginner)
-- SQL (Beginner)
-- Matlab (Beginner)
-- VSCode, AndroidStudio, JetBrains, Eclipse
-
-I have also worked on projects involving machine learning model training that plots roads and fields in the picture using satellite images.
+.
+.
+.
 
 ## Work Experience
-I have gained some practical and academic experience through my work in the Faculty of Engineering at Bogazici University. I gathered and organized information, analyzed data, and created reports to assist in research presentations. Additionally, I successfully handled multiple tasks simultaneously to support my professor's academic, research-related, and operational requirements.
+- Full Stack Developer, Turkish Airlines-Technology (Part-Time) 2023, Oct – ongoing
+Proficient in C#, ASP.NET, .NET, SQL, Angular, React, and JavaScript. Demonstrated capability to contribute
+to the development of scalable solutions while collaborating with cross-functional teams. Eager to learn and
+adapt to emerging technologies in the dynamic field of software development.
+- Java Backend Developer, adesso Turkey (Intern) 2023, Jul – 2023, Aug
+Contributed to the development of a multi-model, multi-microservice maven project in spring boot, leveraging
+AWS services and PostgreSQL for robust data management. Implemented key components including API
+Gateway, Swagger for API documentation, and Eureka Server for service discovery, enhancing the project's
+scalability and maintainability.
+- Student Assistant, Bogazici University Faculty of Engineering 2022, March – 2022, June
+Compiled information, modeled data, and generated reports to support research presentations. Completed a
+range of simultaneous job tasks to support the professor’s academic, research-related, and operational needs.
 
 ## Personal Projects and Interests
 Outside of my studies and work, I enjoy working on personal coding projects, including Library Management Systems (Java Swing, MySQL), Web Scraping using Selenium, and BeautifulSoup (Airbnb, Nike, Amazon), and Matchmaking Apps. I am always on the lookout for new challenges and enjoy exploring my interests in various areas such as backend development, mobile development, machine learning, and data science. In my view, it is important to stay informed about the latest advancements and changes in industry trends and technologies to guarantee that my skills remain relevant and efficient.
@@ -35,7 +41,6 @@ Outside of my studies and work, I enjoy working on personal coding projects, inc
 - Tennis (Advanced)
 - Swimming (Intermediate)
 - Tango (Intermediate)
-- Chess (Intermediate)
 - Photography (Beginner)
 
 ## Volunteering

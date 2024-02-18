@@ -1,7 +1,10 @@
 # About Me
 
 ## Introduction
-I am a passionate junior Computer Engineering Student at Bogazici University, based in Istanbul. I have always had an interest in technology and am dedicated to learning more about this rapidly growing field. Through my studies and personal projects, I have developed a strong foundation in programming, algorithms, and data structures.
+As a senior computer engineering student at Bogazici University, I possess a strong foundation in computer science
+while nurturing a profound interest in backend architecture and development. Also, I passionate about machine
+learning, I am dedicated to advancing my skills and knowledge in this field. In social settings, I excel at adeptly
+managing risks, effectively leading teams, and orchestrating the smooth functioning of organizations.
 
 ## Technical Skills
 I have experience with a variety of programming languages and tools, including:

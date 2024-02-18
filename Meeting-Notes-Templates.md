@@ -1,6 +1,6 @@
 # Meeting Notes
 
-## Meeting Title: [Title of the Meeting]
+## Meeting Title: [1. Meeting]
 
 ## Date: [Date of the Meeting]
 

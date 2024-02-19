@@ -18,6 +18,7 @@
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
 
 ## 📝Meeting Notes
+- [Meeting Notes 1](https://github.com/bounswe/bounswe2024group8/wiki/Week-1-Meeting-Notes-(18.02.2024))
 
 
 ## 📄Templates

@@ -33,24 +33,9 @@ If you would like to get in touch with me, you can reach me at cotsezer2000@gmai
 <details>
   <summary><i>Week 1</i></summary>
 
-|     Task Name     | Duration |         Result         | Issue of the task |
-|:-----------------:|:--------:|:----------------------:|:-----------------:|
-| example task name |    2h    | achieved some progress |    num_of_issue   |
-|      example      |   0.5h   |      result result     |        #num       |
-|      example      |    3h    |         result         |        #num       |
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+
 
 </details>
-
-<details>
-  <summary><i>Week n</i></summary>
-
-|     Task Name     | Duration |         Result         | Issue of the task |
-|:-----------------:|:--------:|:----------------------:|:-----------------:|
-| example task name |    2h    | achieved some progress |    num_of_issue   |
-|      example      |   0.5h   |      result result     |        #num       |
-|      example      |    3h    |         result         |        #num       |
-
-</details>
-
-You can create and edit your tables using [this](https://www.tablesgenerator.com/markdown_tables#) website.
 

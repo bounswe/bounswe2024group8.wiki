@@ -11,7 +11,7 @@
 - [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 
 ## Assignments
-- [Assignment 1]()
+- [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
 
 ## Meeting Notes
 

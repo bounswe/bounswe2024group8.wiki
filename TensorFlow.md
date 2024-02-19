@@ -20,20 +20,16 @@ Here is how you can use TensorFlow to build a very simple neural network model.
 import tensorflow as tf
 
 def train_basic_model():
-    # Define a simple Sequential model
     model = tf.keras.Sequential([
         tf.keras.layers.Flatten(input_shape=(28, 28)),
         tf.keras.layers.Dense(128, activation='relu'),
         tf.keras.layers.Dense(10)
     ])
 
-    # Compile the model
     model.compile(optimizer='adam',
                   loss=tf.keras.losses.SparseCategoricalCrossentropy(from_logits=True),
                   metrics=['accuracy'])
 
-    # Model summary
-    model.summary()
     return model
 
 

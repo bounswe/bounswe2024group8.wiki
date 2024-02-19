@@ -1,4 +1,4 @@
-### Assignment 1
+### Research reports about our favourite repositories by the team members.
 
 * OpenCV
 * [TensorFlow](https://github.com/bounswe/bounswe2024group8/wiki/TensorFlow)

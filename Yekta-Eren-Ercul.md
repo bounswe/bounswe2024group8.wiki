@@ -21,3 +21,15 @@ In the future I want to be more involved in handling the data related parts of t
 If you would like to get in touch with me, you can reach me at yektaercul@gmail.com .
 
 - LinkedIn: [Yekta Ercul](https://www.linkedin.com/in/yektaercul/)
+
+## Weekly Effort Report
+
+<details>
+  <summary><i>Week 1</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Repository Research Report    |    1h    |           TBA         |        TBA        |
+
+
+</details>

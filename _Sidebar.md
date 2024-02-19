@@ -1,6 +1,6 @@
 ## 🏠[Home](https://github.com/bounswe/bounswe2024group8/wiki)
 
-- 📡[Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
+- [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
 ## 👥Team Members
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)
@@ -16,5 +16,5 @@
 ## 📝Meeting Notes
 
 
-## Templates
+## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template(ex:-Sezer-Cot))

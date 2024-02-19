@@ -1,1 +1,1 @@
-Welcome to the bounswe2024group8 wiki!
+# Welcome to the bounswe2024group8 wiki!

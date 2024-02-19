@@ -7,3 +7,5 @@ ESP-IDF is the development framework for Espressif SoCs(system-on-chips) support
 
 I have been recently using ESP-IDF and the example projects. The examples made it easier for me to understand the connection between software and hardware components. Therefore, I find these examples very helpful to learn more about programming esp32 SoCs.
 
+_prepared by Onur Çerli_
+

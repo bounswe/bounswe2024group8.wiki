@@ -1,6 +1,6 @@
 # About Me
 
-Hi. My name is Onur and I am a 3rd year computer engineering student at Bogazici University.
+Hello! My name is Onur and I am a 3rd year computer engineering student at Bogazici University.
 ## Technical Skills
 
 - Java

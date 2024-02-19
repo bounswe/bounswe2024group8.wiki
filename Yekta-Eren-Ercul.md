@@ -29,7 +29,7 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|    Repository Research Report    |    1h    |           TBA         |        [#25](https://github.com/bounswe/bounswe2024group8/issues/25)        |
+|    Repository Research Report    |    1h    |           Wrote [the page](https://github.com/bounswe/bounswe2024group8/wiki/spring%E2%80%90boot)        |        [#25](https://github.com/bounswe/bounswe2024group8/issues/25)        |
 |      Creating personal page      |   0.5h   |           Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)          |         [#19](https://github.com/bounswe/bounswe2024group8/issues/19)        |
 
 

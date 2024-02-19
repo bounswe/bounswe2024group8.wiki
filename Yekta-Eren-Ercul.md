@@ -15,7 +15,7 @@ I am a 3rd year computer engineering student at Boğaziçi University. I am curr
 
 ## Personal Projects and Interests
 I am really curios and interested in developing efficient backends and well-designed softwares for data intensive applications. I haven't got much chance to develop personal projects since I got into the work life early, however this made me a great team player early on. Besides I did got the opportunity to experience how to build big applications from scratch with every layer involved.
-In the future I want to be more involved in handling the data related parts of the big projects, kind of being a Data Engineer. Also I am really interested in developing myself in the design-pattern structures in the backend.
+In the future I want to be more involved in handling the data related parts of the big projects, kind of being a Data Engineer. Also I am really interested in develop myself in the design-pattern types in the backend.
 
 ## Contact
 If you would like to get in touch with me, you can reach me at yektaercul@gmail.com .
@@ -29,7 +29,8 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|    Repository Research Report    |    1h    |           TBA         |        TBA        |
+|    Repository Research Report    |    1h    |           TBA         |        [#25](https://github.com/bounswe/bounswe2024group8/issues/25)        |
+|      Creating personal page      |   0.5h   |           Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)          |         [#19](https://github.com/bounswe/bounswe2024group8/issues/19)        |
 
 
 </details>

@@ -27,6 +27,7 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 
 <details>
 <summary><i>Week 1</i></summary>
+
 Wrote a [report](https://github.com/bounswe/bounswe2024group8/wiki/google%E2%80%90api%E2%80%90php%E2%80%90client) on a recently used repository.
 
 </details>

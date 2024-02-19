@@ -17,3 +17,16 @@ Outside of my studies and work, I enjoy working on personal coding projects, suc
 If you would like to get in touch with me, you can reach me at oguzkagnici2002@gmail.com.
 
 - LinkedIn: [Oğuz Kağnıcı](https://www.linkedin.com/in/oğuz-kağnıcı-72a070256/)
+
+## Weekly Effort Report
+
+<details>
+  <summary><i>Week 1 (Feb 13 - Feb 20)</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Repository Research Report    |    1h    |           Wrote [the report]()          |        [#14]()        |
+|      Creating personal page      |   0.5h   |           Created [the page])          |         [#7]()        |
+
+
+</details>

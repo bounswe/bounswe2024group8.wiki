@@ -25,8 +25,8 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|    Repository Research Report    |    1h    |           Wrote [the report]()          |        [#14]()        |
-|      Creating personal page      |   0.5h   |           Created [the page])          |         [#7]()        |
+|   Creating repository research page    |    1h    |           Written [the post](https://github.com/bounswe/bounswe2024group8/wiki/LargeWorldModel-(LWM))          |        [#24](https://github.com/bounswe/bounswe2024group8/issues/24)        |
+|      Creating personal page      |   0.5h   |           Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)          |         [#12](https://github.com/bounswe/bounswe2024group8/issues/12)        |
 
 
 </details>

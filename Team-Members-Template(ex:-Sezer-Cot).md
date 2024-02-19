@@ -15,12 +15,6 @@ while nurturing a profound interest in backend architecture and development.
 ## Personal Projects and Interests
 Outside of my studies and work, I enjoy working on personal coding projects and web Scraping using Selenium, BeautifulSoup, and Matchmaking Apps. I am always on the lookout for new challenges and enjoy exploring my interests in various areas such as backend development, mobile development, machine learning, and data science. In my view, it is important to stay informed about the latest advancements and changes in industry trends and technologies to guarantee that my skills remain relevant and efficient.
 
-## Languages
-- Turkish (Native)
-- English (Advanced)
-- German (Pre-Intermediate)
-- Spanish (Pre-Intermediate)
-
 ## Hobbies
 - Violin (Intermediate)
 - Volleyball (Professional License)

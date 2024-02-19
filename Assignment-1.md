@@ -5,3 +5,4 @@
 * [CPython](https://github.com/bounswe/bounswe2024group8/wiki/CPython)
 * [Esp-idf](https://github.com/bounswe/bounswe2024group8/wiki/Esp%E2%80%90idf)
 * spring-boot
+* [Large World Model (LWM)](https://github.com/bounswe/bounswe2024group8/wiki/LargeWorldModel-(LWM))

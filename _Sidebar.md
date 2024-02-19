@@ -10,6 +10,7 @@
 - [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
 - [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
 - [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
+- [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 
 ## Templates
 [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template(ex:-Sezer-Cot))

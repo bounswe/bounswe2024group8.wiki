@@ -15,4 +15,4 @@ I am currently working on Algorithmic Trading in Crypto Stocks and trying to mak
 Contact
 If you would like to get in touch with me, you can reach me at [ceylanberk.tola@std.bogazici.edu.tr](mailto:ceylanberk.tola@std.bogazici.edu.tr).
 
-LinkedIn: [Dağhan Erdönme](https://www.linkedin.com/in/ceylanberk-tola/)
+LinkedIn: [Ceylanberk Tola](https://www.linkedin.com/in/ceylanberk-tola/)

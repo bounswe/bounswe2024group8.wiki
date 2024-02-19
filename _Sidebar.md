@@ -1,8 +1,8 @@
-## [Home](https://github.com/bounswe/bounswe2024group8/wiki)
+## 🏠[Home](https://github.com/bounswe/bounswe2024group8/wiki)
 
-- [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
+- 📡[Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
-## Team Members
+## 👥Team Members
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)
 - [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
@@ -10,10 +10,10 @@
 - [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
 - [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 
-## Assignments
+## 📁Assignments
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
 
-## Meeting Notes
+## 📝Meeting Notes
 
 
 ## Templates

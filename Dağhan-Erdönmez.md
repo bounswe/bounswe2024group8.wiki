@@ -19,3 +19,18 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 
 - LinkedIn: [Dağhan Erdönmez](https://www.linkedin.com/in/daghanerdonmez/)
 
+
+## Weekly Effort Report
+
+<details>
+  <summary><i>Week 1</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Repository Research Report    |    1h    |           Wrote [the report](https://github.com/bounswe/bounswe2024group8/wiki/TensorFlow)          |        [#14](https://github.com/bounswe/bounswe2024group8/issues/14)        |
+|      Creating personal page      |   0.5h   |           Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)          |         [#7](https://github.com/bounswe/bounswe2024group8/issues/7)        |
+| Organizing and planning the Wiki |    3h    | We have a much better [wiki page](https://github.com/bounswe/bounswe2024group8/wiki) now |       [#6](https://github.com/bounswe/bounswe2024group8/issues/6), [#15](https://github.com/bounswe/bounswe2024group8/issues/15)     |
+|         Simple README         |   10min  |      We have a simple [README page](https://github.com/bounswe/bounswe2024group8)     |         [#5](https://github.com/bounswe/bounswe2024group8/issues/5)        |
+| Updating "Team Members Template" |  20 min  |       Added a table structure       |        [#20](https://github.com/bounswe/bounswe2024group8/issues/20)        |
+
+</details>

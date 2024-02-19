@@ -1,0 +1,23 @@
+# About Me
+
+I am a 3rd year computer engineering student at Boğaziçi University. I am currently working full time as a backend engineer for the last couple of months.
+## Technical Skills
+
+- Java (Spring Boot)
+- JavaScript (Nodejs)
+- C# (dotNet)
+- Python
+
+## Work Experience
+- Backend Engineer @Pooly, August 2022 - December 2022
+- Software Developer @Leext, January 2023 - Ongoing (This is an HR-Tech startup that me and my friends started)
+- Software Developer @Otorento, June 2023 - Ongoing (Currently working full-time) 
+
+## Personal Projects and Interests
+I am really curios and interested in developing efficient backends and well-designed softwares for data intensive applications. I haven't got much chance to develop personal projects since I got into the work life early, however this made me a great team player early on. Besides I did got the opportunity to experience how to build big applications from scratch with every layer involved.
+In the future I want to be more involved in handling the data related parts of the big projects, kind of being a Data Engineer. Also I am really interested in develop myself in the design-pattern types in the backend.
+
+## Contact
+If you would like to get in touch with me, you can reach me at yektaercul@gmail.com .
+
+- LinkedIn: [Yekta Ercul](https://www.linkedin.com/in/yektaercul/)

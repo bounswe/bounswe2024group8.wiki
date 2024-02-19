@@ -16,24 +16,15 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 
 - Linkedin: [Onur Çerli](https://www.linkedin.com/in/onur-%C3%A7erli-8b3a112b5/)
 
-# Personal Effort
+# Weekly Effort Report
 
-### Week 1(Feb 13 - Feb 20)
-
-- Watched the video [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) to learn about git
-- Used the [Learn git branching](https://learngitbranching.js.org/) website to get more information about git commands
-- Tried git and github, created a personal repo in my github page, then cloned it to my computer, added some files, tried git commands(created branches, made commits, etc.), then pushed it to my github repo back, learned about issues and wiki documentation, etc.
-- Attended weekly meeting
-- Created my personal wiki page
-- Explored some repositories, checked the repositories my team members documented about and created a page to document about a repo I like and have been already using
-- Tried git and github, created a personal repo in my github page, then cloned it, and tried git commands locally, then pushed it to github 
 <details>
-  <summary><i>Week n</i></summary>
+  <summary><i>Week 1 (Feb 13 - Feb 20)</i></summary>
 
-|     Task Name     | Duration |         Result         | Issue of the task |
-|:-----------------:|:--------:|:----------------------:|:-----------------:|
-| example task name |    2h    | achieved some progress |    num_of_issue   |
-|      example      |   0.5h   |      result result     |        #num       |
-|      example      |    3h    |         result         |        #num       |
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+| Learning git|    4h    | Watched the video [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) and used the [Learn git branching](https://learngitbranching.js.org/) website and also tried the git commands on my computer|
+|      Creating the personal wiki page      |   0.5h   |      Created the personal wiki page     |
+|      Documenting about a repository I like |    1h    | Created a page and documented about the repository|
 
 </details>

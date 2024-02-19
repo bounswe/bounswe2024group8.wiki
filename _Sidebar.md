@@ -4,3 +4,4 @@
 ## Team Members
 
 ## Templates
+### [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template(ex:-Sezer-Cot))

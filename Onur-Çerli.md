@@ -13,3 +13,5 @@ Outside of my studies, I enjoy working on personal coding projects such as web s
 
 ## Contact
 If you would like to get in touch with me, you can reach me at onur.cerli@gmail.com
+
+- Linkedin: [Onur Çerli](https://www.linkedin.com/in/onur-%C3%A7erli-8b3a112b5/)

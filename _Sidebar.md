@@ -3,7 +3,7 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
 ## 👥Team Members
-- [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-Cot)
+- [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot)
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)
 - [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)

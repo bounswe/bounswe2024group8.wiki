@@ -42,3 +42,5 @@ def train_basic_model():
 ### Conclusion
 
 The TensorFlow GitHub repository is a great place for people who want to learn about or work with machine learning. It has lots of helpful guides, a supportive community, and can be used for many different projects. This makes it a very useful resource for both people making software and researchers. However, if you're just starting out or don't have a strong computer, you might find it a bit tough at first. Despite these challenges, the advantages and opportunities that come with using TensorFlow definitely make it worth checking out.
+
+_prepared by Dağhan Erdönmez_

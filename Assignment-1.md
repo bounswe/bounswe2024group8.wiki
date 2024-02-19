@@ -1,6 +1,6 @@
 ### Research reports about our favourite repositories by the team members.
 
-* OpenCV
+* [OpenCV](https://github.com/bounswe/bounswe2024group8/wiki/OpenCV)
 * [TensorFlow](https://github.com/bounswe/bounswe2024group8/wiki/TensorFlow)
 * [CPython](https://github.com/bounswe/bounswe2024group8/wiki/CPython)
 * [Esp-idf](https://github.com/bounswe/bounswe2024group8/wiki/Esp%E2%80%90idf)

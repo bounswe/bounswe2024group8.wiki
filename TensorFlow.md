@@ -9,6 +9,7 @@ The [TensorFlow](https://github.com/tensorflow/tensorflow) repository on GitHub 
 
 ### Cons
 * TensorFlow might seem a bit overwhelming at first, especially if you're new to machine learning.
+* Does not have a Wiki page
 * Not much... I really like it.
 
 ### An Example

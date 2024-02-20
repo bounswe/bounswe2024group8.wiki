@@ -7,3 +7,4 @@
 * [spring-boot](https://github.com/bounswe/bounswe2024group8/wiki/spring%E2%80%90boot)
 * [Large World Model (LWM)](https://github.com/bounswe/bounswe2024group8/wiki/LargeWorldModel-(LWM))
 * [google-api-php-client](https://github.com/bounswe/bounswe2024group8/wiki/google%E2%80%90api%E2%80%90php%E2%80%90client)
+* [Numpy](https://github.com/bounswe/bounswe2024group8/wiki/Numpy)

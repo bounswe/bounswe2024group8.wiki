@@ -21,6 +21,8 @@
 - [x] Oğuz Kağnıcı
 - [x] Muhammed Şamil Kurt
 - [x] Deniz Ulaş Poyraz
+- [x] Ceylanberk Tola
+
 
 
 ## Agenda

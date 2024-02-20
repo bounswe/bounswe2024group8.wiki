@@ -33,7 +33,7 @@ I'm interested in artificial intelligence, machine learning, and their mathemati
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |Creating a personal introduction page|0.5hr|[Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)|[#8](https://github.com/bounswe/bounswe2024group8/issues/8)|
-|Creating a research page|1.0hr|[Numpy](url)|[#21](https://github.com/bounswe/bounswe2024group8/issues/21)|
+|Creating a research page|1.0hr|[Numpy](https://github.com/bounswe/bounswe2024group8/wiki/Numpy)|[#21](https://github.com/bounswe/bounswe2024group8/issues/21)|
 
 
 </details>

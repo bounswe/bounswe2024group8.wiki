@@ -34,3 +34,15 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 
 </details>
+
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Add duration labels    |    10m |           labels are added |        [#29](https://github.com/bounswe/bounswe2024group8/issues/29)        |
+
+
+
+</details>
+

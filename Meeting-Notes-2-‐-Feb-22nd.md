@@ -12,12 +12,16 @@
 
 👥 Attendees:
 
+- [ ] Sezer Çot
 - [x] Ersel Çanaklı
 - [x] Onur Çerli
 - [x] Eren Dönmez
 - [x] Yekta Eren Ercul
 - [x] Dağhan Erdönmez
 - [x] Oğuz Kağnıcı
+- [ ] Muhammed Şamil Kurt
+- [ ] Deniz Ulaş Poyraz
+- [ ] Ceylanberk Tola
 
 ## Agenda
 - Discussing the situation of our repository based on the feedback from the last lecture.
@@ -25,10 +29,10 @@
 - Reviewing our research repositories.
 
 ## Discussion
-- Discussed creating an issue template for convenience.
+- Discussed creating an issue template for convenience and concluded to do it later.
 - Decided to modify past issue titles.
 - Decided modify our research repositories.
-- Discussed how to maintain and contribute to a comprehensive project.
+- Discussed how to maintain and contribute to a comprehensive project with a brief walkthrough by Yekta.
 
 
 ## Action Items

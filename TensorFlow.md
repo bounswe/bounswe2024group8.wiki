@@ -1,3 +1,7 @@
+# THIS PAGE IS NO LONGER RELEVANT!
+## This page is now out of reach, because it has been reviewed and updated in another page.
+
+
 ### Introduction
 
 The [TensorFlow](https://github.com/tensorflow/tensorflow) repository on GitHub is a go-to spot for anyone interested in machine learning and artificial intelligence. Created by the Google Brain team, this open-source library helps users develop and train machine learning models easily. Whether you're a student, researcher, or developer, TensorFlow offers tools and resources to bring your machine learning projects to life. It supports various programming languages, including Python, which is widely popular in the machine learning community. The repository is packed with documentation, tutorials, and examples, making it beginner-friendly. I've also used it in many of my hobby projects.

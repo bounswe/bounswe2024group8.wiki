@@ -30,7 +30,18 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 |    Repository Research Report    |    1h    |           Wrote [the report](https://github.com/bounswe/bounswe2024group8/wiki/TensorFlow)          |        [#14](https://github.com/bounswe/bounswe2024group8/issues/14)        |
 |      Creating personal page      |   0.5h   |           Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)          |         [#7](https://github.com/bounswe/bounswe2024group8/issues/7)        |
 | Organizing and planning the Wiki |    3h    | We have a much better [wiki page](https://github.com/bounswe/bounswe2024group8/wiki) now |       [#6](https://github.com/bounswe/bounswe2024group8/issues/6), [#15](https://github.com/bounswe/bounswe2024group8/issues/15)     |
-|         Simple README         |   10min  |      We have a simple [README page](https://github.com/bounswe/bounswe2024group8)     |         [#5](https://github.com/bounswe/bounswe2024group8/issues/5)        |
+|         Simple README         |   10 min  |      We have a simple [README page](https://github.com/bounswe/bounswe2024group8)     |         [#5](https://github.com/bounswe/bounswe2024group8/issues/5)        |
 | Updating "Team Members Template" |  20 min  |       Added a table structure       |        [#20](https://github.com/bounswe/bounswe2024group8/issues/20)        |
+
+</details>
+
+
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Modifying Issue Names    |    20 min    |          Updated all of the previous issues in our repository.         |        [#32](https://github.com/bounswe/bounswe2024group8/issues/32)        |
+|      Updating repository research   |   1h   |           Updated [the page](https://github.com/bounswe/bounswe2024group8/wiki/Selenium)          |         [#33](https://github.com/bounswe/bounswe2024group8/issues/33)        |
 
 </details>

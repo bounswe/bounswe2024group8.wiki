@@ -1,11 +1,11 @@
 ### Introduction
 
-The Selenium GitHub page is a key spot for people working on automating web tasks or testing websites. Made by lots of contributors, this free project gives tools to help users control web browsers automatically, which is perfect for testing how websites work in different browsers or on different devices. It's great for people who make websites, test them, or ensure they work right, offering support in many coding languages like Java, Python, and C#. The page has lots of guides, tips, and examples, making it easy for new folks to get started and super helpful for experts. I've also used it a bunch for my own projects to do tasks automatically and check my websites.
+The [Selenium](https://github.com/SeleniumHQ/selenium) GitHub page is a key spot for people working on automating web tasks or testing websites. Made by lots of contributors, this free project gives tools to help users control web browsers automatically, which is perfect for testing how websites work in different browsers or on different devices. It's great for people who make websites, test them, or ensure they work right, offering support in many coding languages like Java, Python, and C#. The page has lots of guides, tips, and examples, making it easy for new folks to get started and super helpful for experts. I've also used it a bunch for my own projects to do tasks automatically and check my websites.
 
 ### Things I like about the repository
 
 * Its [README page](https://github.com/SeleniumHQ/selenium/blob/trunk/README.md) is well written and welcoming for newcomers. It is easy to start using the library using the installation and usage guides there.
-* Wiki page is very well built. It is easy to find your way in the wiki. Side menu is well categorized.
+* [Wiki](https://github.com/SeleniumHQ/selenium/wiki) page is very well built. It is easy to find your way in the wiki. Side menu is well categorized.
 * There are many external links in the wiki so you can reach the external sources easily from one list.
 * I love using Selenium :D
 

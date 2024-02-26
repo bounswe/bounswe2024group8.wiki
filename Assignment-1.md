@@ -1,7 +1,7 @@
 ### Research reports about our favourite repositories by the team members.
 
 * [OpenCV](https://github.com/bounswe/bounswe2024group8/wiki/OpenCV)
-* [TensorFlow](https://github.com/bounswe/bounswe2024group8/wiki/TensorFlow)
+* [Selenium](https://github.com/bounswe/bounswe2024group8/wiki/Selenium)
 * [CPython](https://github.com/bounswe/bounswe2024group8/wiki/CPython)
 * [Esp-idf](https://github.com/bounswe/bounswe2024group8/wiki/Esp%E2%80%90idf)
 * [spring-boot](https://github.com/bounswe/bounswe2024group8/wiki/spring%E2%80%90boot)

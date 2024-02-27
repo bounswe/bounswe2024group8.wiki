@@ -33,7 +33,7 @@ LinkedIn: [Ceylanberk Tola](https://www.linkedin.com/in/ceylanberk-tola/)
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|    Creating Meeting Notes Template   |    1h   |           Wrote [the page](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template)        |        [#36](https://github.com/bounswe/bounswe2024group8/issues/36)        |
+|    Creating Meeting Notes Template   |    1h   |           Create[the page](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template)        |        [#36](https://github.com/bounswe/bounswe2024group8/issues/36)        |
 |    Repository Research Report    |    1.5h   |           Wrote [the page](https://github.com/bounswe/bounswe2024group8/wiki/pandas)        |        [#37](https://github.com/bounswe/bounswe2024group8/issues/37)        |
 
 

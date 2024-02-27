@@ -25,3 +25,4 @@
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template(ex:-Sezer-Cot))
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template)

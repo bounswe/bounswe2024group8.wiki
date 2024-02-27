@@ -13,4 +13,5 @@ The [pandas](https://github.com/pandas-dev/pandas) repository is a cornerstone f
 
 Pandas is not just a library; it's a foundational tool that has shaped the landscape of data analysis in Python. The dedication of its developers and the community to make data manipulation accessible and efficient is evident not only in the repository itself but also in the broader ecosystem it supports. Whether you're delving into data analysis, machine learning, or scientific computing, pandas offers a robust platform to build your data manipulation tasks upon. I highly recommend pandas to anyone looking to enhance their data handling capabilities in Python.
 
-_Written by [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)
+_Written by [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)_
+

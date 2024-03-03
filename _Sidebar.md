@@ -21,6 +21,7 @@
 ## 📝Meeting Notes
 - [Meeting Notes 1 - Feb 18th](https://github.com/bounswe/bounswe2024group8/wiki/Week-1-Meeting-Notes-(18.02.2024))
 - [Meeting Notes 2 - Feb 22nd](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Feb-22nd)
+- [Meeting Notes 3 - Mar 3rd](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-3-%E2%80%90-Mar-3rd)
 
 
 ## 📄Templates

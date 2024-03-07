@@ -33,6 +33,6 @@
 
 | # | Details | Assignee(s) | 
 | -- | -- | -- |
-| 1| Conduct research about designated (in the meeting and via WhatsApp) research topics| Everyone|
+| 1| Conduct research about designated (in the meeting and via WhatsApp) research topics and document it the agreed format| Everyone|
 | 2| Ask determined questions to teaching assistants via Discord |Ersel Çanakçılı|
 | 3| Create an issue template | Ersel Çanakçılı|

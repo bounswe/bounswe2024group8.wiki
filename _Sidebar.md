@@ -13,7 +13,8 @@
 - [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 - [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
 
-
+## 🔍Research
+- [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
 
 ## 📁Assignments
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

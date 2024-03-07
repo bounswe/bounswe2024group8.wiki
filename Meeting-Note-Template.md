@@ -20,14 +20,14 @@
 - [ ] Deniz Ulaş Poyraz
 - [ ] Ceylanberk Tola
 ## Agenda
--
+- 
 - 
 - 
 ## Discussion
 - 
--
--
--
+- 
+- 
+- 
 ## Action Items
 
 | # | Details | Assignee(s) | 

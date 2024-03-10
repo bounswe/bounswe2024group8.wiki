@@ -19,7 +19,7 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 # Weekly Effort Report
 
 <details>
-  <summary><i>Week 1 (Feb 13 - Feb 20)</i></summary>
+<summary><i>Week 1</i></summary>
 
 |     Task Name     | Duration |         Result         |
 |:-----------------:|:--------:|:----------------------:|
@@ -27,4 +27,22 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |      Creating the personal wiki page      |   0.5h   |      Created the personal wiki page     |
 |      Documenting about a repository I like |    1h    | Created a page and documented about the repository|
 
+</details>
+
+<details>
+<summary><i>Week 2</i></summary>
+
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+| Fix the research page |    1h    | Fixed the page according to the feedback given in the lecture, stating the parts of the repo we should be mentioning|
+|      Add some labels      |   10m   |      Added some labels I see in the repository I documented about     |
+</details>
+
+<details>
+<summary><i>Week 3</i></summary>
+
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+| Make preliminary research to prepare for practice project |    6h   | Watched some videos about web development, wrote some introductory information on [wiki research page](https://github.com/bounswe/bounswe2024group8/wiki/Web-Application-Development) |
+|  Maintenance of the repo   |   20m   |  Added the 'Type: Research' label and deleted some unnecessary and duplicate files from the wiki page    |
 </details>

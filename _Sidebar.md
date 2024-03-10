@@ -15,6 +15,7 @@
 
 ## 🔍Research
 - [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
+- [Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group8/wiki/Research-%E2%80%90-Linked-Data-and-SPARQL)
 
 ## 📁Assignments
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

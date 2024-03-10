@@ -20,7 +20,7 @@ You can contact me at edonmez2001@gmail.com.
 
 # Personal Effort
 
-### Week 1 (Feb 13 - Feb 20)
+### Week 1
 - Created personal wiki page
 - Did research about various Github repositories. Documented my findings about the CPython repo on the wiki
 

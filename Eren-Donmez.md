@@ -21,6 +21,8 @@ You can contact me at edonmez2001@gmail.com.
 # Personal Effort
 
 ### Week 1 (Feb 13 - Feb 20)
-- Attended first weekly meeting on Discord
 - Created personal wiki page
 - Did research about various Github repositories. Documented my findings about the CPython repo on the wiki
+
+### Week 4
+- Conducted research about linked data and SPARQL. Documented my findings on the wiki

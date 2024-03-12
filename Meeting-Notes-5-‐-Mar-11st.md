@@ -23,7 +23,7 @@
 ## Agenda
 - Discussion about the Domain of our choice and its details
 - Discussion on another communication medium
-- First Milestone and its deliverables due to 17 Mar
+- First Milestone and its deliverables due by 17 Mar
 - Github usage feedback and new ideas on how to proceed
 
 ## Discussion

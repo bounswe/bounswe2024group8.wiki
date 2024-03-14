@@ -2,16 +2,8 @@
 
 - [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
-## 👥Team Members
-- [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot)
-- [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)
-- [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)
-- [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
-- [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
-- [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
-- [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
-- [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
-- [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
+## 🛠️Project
+- [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)
 
 ## 🔍Research
 - [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
@@ -29,7 +21,16 @@
 - [Meeting Notes 2 - Feb 22nd](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Feb-22nd)
 - [Meeting Notes 1 - Feb 18th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-1-%E2%80%90-Feb-18th)
 
-
+## 👥Team Members
+- [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot)
+- [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)
+- [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)
+- [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
+- [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
+- [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
+- [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
+- [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
+- [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template(ex:-Sezer-Cot))

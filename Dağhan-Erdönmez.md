@@ -45,3 +45,12 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 |      Updating repository research   |   1h   |           Updated [the page](https://github.com/bounswe/bounswe2024group8/wiki/Selenium)          |         [#33](https://github.com/bounswe/bounswe2024group8/issues/33)        |
 
 </details>
+
+<details>
+  <summary><i>Week 4</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Research About API Development    |    1.5h   |          I prepared a [research documentation](https://github.com/bounswe/bounswe2024group8/wiki/API-Development-and-Utilization) at our wiki         |        [#40](https://github.com/bounswe/bounswe2024group8/issues/40)        |
+
+</details>

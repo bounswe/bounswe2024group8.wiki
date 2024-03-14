@@ -135,5 +135,5 @@ user: member olan kullanıcı
 
 
 
-
-
+draft made by Group 8
+prepared by Dağhan Erdönmez

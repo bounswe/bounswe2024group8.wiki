@@ -23,10 +23,15 @@ user: member olan kullanıcı
         * 1.1.2.2.2 Change their e-mail address.
 * 1.1.3 Communities (See "1.2.1 Communities")
     * 1.1.3.1 Users shall be able to subscribe or unsubscribe to any community.
-* 1.1.4 Posts
+    * 1.1.3.1 Users shall be able to create posts or interact with posts only in the community of the team they support. (See "1.1.4 Posts")
+* 1.1.4 Posts 
     * 1.1.4.1 Users shall be able to create posts only on the community of the team they support.
-    * 1.1.4.2 
-    * 1.1.4.3    
+    * 1.1.4.2 Posts shall be able to have at most 200 words and a single image with a size limit of 25MB.
+    * 1.1.4.3 Users shall be able to add tags to their own posts.
+    * 1.1.4.4 Users shall be able to bookmark a post.
+    * 1.1.4.5 If a post is in the users' team's community users shall be able to:
+        * 1.1.4.5.1 Like or dislike a post.
+        * 1.1.4.5.2 Write a comment to a post. (See "Comments")
 
 ### 1.2 System Requirements
 * 1.2.1 Communities

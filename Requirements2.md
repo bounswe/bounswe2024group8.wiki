@@ -48,8 +48,18 @@ user: member olan kullanıcı
 
     * 1.1.5.1 Users shall be able to write comments to the posts in the community of the team they support.
     * 1.1.5.2 Comments shall contain at most 250 characters. !!!
-    * 1.1.5.2 Users shall be able to tag other users in the comment.
-    * 1.1.5.2 Users shall be able to reply a comment with their comment.
+    * 1.1.5.3 Users shall be able to tag other users in the comment.
+    * 1.1.5.4 Users shall be able to reply a comment with their comment.
+    * 1.1.5.5 Users shall be able to like or dislike a comment if that comment belongs to the community of the team they support.
+
+* 1.1.6 Profile
+
+    * 1.1.6.1 Users shall have a profile (personal page) visible to guests and users.
+    * 1.1.6.2 At the profile, other users and guest shall be able to see:
+        * 1.1.6.2.1 Users profile picture.
+        * 1.1.6.2.1 The team user supports.
+        * 1.1.6.2.1 People who follow the user and the people the user follows.
+        * 1.1.6.2.1 User's latest posts and comments.
 
 ### 1.2 System Requirements
 
@@ -66,4 +76,47 @@ user: member olan kullanıcı
     * 1.2.2.3 Posts shall optionally contain an image with a size limit of 25MB.
     * 1.2.2.4 Posts shall have tags.
     * 1.2.2.5 One of the tags shall be the community in which the post is posted.
-    * 1.2.2.6 
+
+* 1.2.3 Comments
+
+    * 1.2.3.1 Comments shall contain at most 250 characters.
+
+* 1.2.4 Notifications
+
+    * 1.2.4.1 Users shall be notified when one of the following happens:
+        * 1.2.4.1.1 They are tagged in a post or a comment.
+        * 1.2.4.1.2 One of their posts or comments has been liked.
+        * 1.2.4.1.3 A new comment has been written to one of their posts.
+        * 1.2.4.1.4 A new reply has been given to one of their comments.
+
+* 1.2.5 Search and Filtering
+
+    * 1.2.5.1 The system shall allow users to search posts, communities and users by semantic searching.
+    * 1.2.5.1 The system shall allow users to filter search results using tags and filtering options.
+    * 1.2.5.1 The system shall keep the search history of every user for better searching experience.
+    * 1.2.5.1 The system shall allow the user to delete their search history.
+    * 1.2.5.1 The system shall allow to opt-out history tracking.
+
+## 2. Non-Functional Requirements
+
+### 2.1 Platforms
+
+* 2.1.1 Application shall be available for both Web and Mobile platforms.
+* 2.1.2 Web version of the application shall be compatible with widely used browsers. E.g. Google Chrome, Safari, Microsoft Edge, Mozilla Firefox
+* 2.1.3 Mobile version shall be compatible with devices and OS versions with less then 5 years of age.
+
+### 2.2 Privacy
+
+* 2.2.1 The application shall protect personal and contact information with respect to [GDPR]([GDPR](https://gdpr-info.eu/)) regulations, including copyright and licensing issues.
+
+### 2.3 Security
+
+* 2.3.1 User authorization data shall be encrypted to ensure security.
+* 2.3.2 The application shall enforce robust password protocols and assist users in generating secure passwords.
+
+### 2.4 Performance
+
+
+
+
+

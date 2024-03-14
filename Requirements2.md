@@ -31,7 +31,7 @@ user: member olan kullanıcı
 * 1.1.3 Communities (See "1.2.1 Communities")
 
     * 1.1.3.1 Users shall be able to subscribe or unsubscribe to any community.
-    * 1.1.3.1 Users shall be able to create posts or interact with posts only in the community of the team they support. (See "1.1.4 Posts")
+    * 1.1.3.2 Users shall be able to create posts or interact with posts only in the community of the team they support. (See "1.1.4 Posts")
 
 * 1.1.4 Posts 
 
@@ -57,9 +57,9 @@ user: member olan kullanıcı
     * 1.1.6.1 Users shall have a profile (personal page) visible to guests and users.
     * 1.1.6.2 At the profile, other users and guest shall be able to see:
         * 1.1.6.2.1 Users profile picture.
-        * 1.1.6.2.1 The team user supports.
-        * 1.1.6.2.1 People who follow the user and the people the user follows.
-        * 1.1.6.2.1 User's latest posts and comments.
+        * 1.1.6.2.2 The team user supports.
+        * 1.1.6.2.3 People who follow the user and the people the user follows.
+        * 1.1.6.2.4 User's latest posts and comments.
 
 ### 1.2 System Requirements
 
@@ -92,10 +92,27 @@ user: member olan kullanıcı
 * 1.2.5 Search and Filtering
 
     * 1.2.5.1 The system shall allow users to search posts, communities and users by semantic searching.
-    * 1.2.5.1 The system shall allow users to filter search results using tags and filtering options.
-    * 1.2.5.1 The system shall keep the search history of every user for better searching experience.
-    * 1.2.5.1 The system shall allow the user to delete their search history.
-    * 1.2.5.1 The system shall allow to opt-out history tracking.
+    * 1.2.5.2 The system shall allow users to filter search results using tags and filtering options.
+    * 1.2.5.3 The system shall keep the search history of every user for better searching experience.
+    * 1.2.5.4 The system shall allow the user to delete their search history.
+    * 1.2.5.5 The system shall allow to opt-out history tracking.
+
+* 1.2.6 Static Pages
+
+    * 1.2.6.1 The system shall have a user independent static page section where the following are displayed:
+        * 1.2.6.1.1 League leaderboard
+        * 1.2.6.1.2 Upcoming matches 
+        * 1.2.6.1.3 Team overviews where the following shall be displayed:
+            * 1.2.6.1.3.1 History of the team
+            * 1.2.6.1.3.2 Link to the community of the team
+            * 1.2.6.1.3.3 News about the team
+            * 1.2.6.1.3.4 Match calendar of the team
+
+* 1.2.7 Feed
+
+    * 1.2.7.1 The system shall filter the posts by the user and shows the feed as the home page.
+    * 1.2.7.2 The feed shall be refreshable.
+    * 1.2.7.3 The feed shall be filtered by the user.
 
 ## 2. Non-Functional Requirements
 

@@ -1,3 +1,7 @@
+## Wikidata
+
+Wikidata is a free, collaborative, multilingual knowledge base operated by the Wikimedia Foundation. It serves as a central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. Wikidata aims to provide a common source of data that can be used by Wikimedia projects and beyond, in a way that is accessible and editable by both humans and machines. It includes information on a wide range of topics, from historical events and figures to scientific concepts and geographical data.
+
 ## Wikidata REST API
 
 Base url: https://www.wikidata.org/w/rest.php/wikibase/v0
@@ -35,6 +39,12 @@ The wbgetentities action helps you get the data for the Wikibase entities for wh
 This helps you query all the data available for a given wikidata ID.
 The wikidata ID is either found with the Wbsearchentities API, or in the URL or the title of the Wikidata page.
 
+### The Wikidata SPARQL API
+Also there is a second way of of getting the needed query in API:
+This API lets you access Wikidata intelligently. You can formulate complex queries by specifying constraints on the entities and properties. For example, if you wanted to fetch all entities named Bond but only if they refer to human beings, you can use the following query:
+![image](https://github.com/bounswe/bounswe2024group8/assets/75091412/70aab534-77fa-4c98-aaae-60b692cde819)
+
+Queries can be tested here: https://query.wikidata.org/
 
 Ref:
 https://www.wikidata.org/wiki/Wikidata:REST_API

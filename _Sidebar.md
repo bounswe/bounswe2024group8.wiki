@@ -5,6 +5,7 @@
 ## 🛠️Project
 - [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2024group8/wiki/Elicitation-Questions)
+- [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
 
 ## 🔍Research
 - [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

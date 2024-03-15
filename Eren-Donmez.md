@@ -26,3 +26,7 @@ You can contact me at edonmez2001@gmail.com.
 
 ### Week 4
 - Conducted research about linked data and SPARQL. Documented my findings on the wiki
+
+### Week 5
+- Wrote the requirements elicitation questions wiki page
+- Added the glossary section to the requirements wiki page

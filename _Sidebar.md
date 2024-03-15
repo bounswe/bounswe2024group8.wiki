@@ -12,6 +12,7 @@
 - [Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group8/wiki/Research-%E2%80%90-Linked-Data-and-SPARQL)
 - [Web Application Development](https://github.com/bounswe/bounswe2024group8/wiki/Web-Application-Development)
 - [API Development and Utilization](https://github.com/bounswe/bounswe2024group8/wiki/API-Development-and-Utilization)
+- [Mobile Application Development](https://github.com/bounswe/bounswe2024group8/wiki/Mobile-Application-Development)
 
 ## 📁Assignments
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

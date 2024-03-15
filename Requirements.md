@@ -1,6 +1,13 @@
 
-Glosarry (edit aşamasında)
-user: member olan kullanıcı
+## Glossary
+* **User:** A person that has logged in using their e-mail address and password.
+* **Guest:** A person that has not logged in using their e-mail address and password.
+* **Community:** An entity that users can subscribe to. A community exists for each team in the Turkish Super League.
+* **Post:** A body of content that users can publicly share with other users and guests.
+* **Comment:** A body of content that users can publicly share, as a response to a post or to another comment.
+* **Profile:** The personal page of a user.
+* **Static Pages:** Informative pages that do not allow any interaction with users or guests.
+* **Feed:** A list of posts that are filtered and ordered in a certain way.
 
 ## 1. Functional Requirements:
 

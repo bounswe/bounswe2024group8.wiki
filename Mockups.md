@@ -1,0 +1,15 @@
+# SIGN IN
+<img width="1112" alt="Login_Page" src="https://github.com/bounswe/bounswe2024group8/assets/73749586/f6ff48c9-d891-4037-ac31-a2442b8c449f">
+
+# FEED
+![Main_Feed](https://github.com/bounswe/bounswe2024group8/assets/73749586/82dfe034-1165-474c-9e92-0700e586ad30)
+
+# WIKI PAGE
+![Wiki_Page](https://github.com/bounswe/bounswe2024group8/assets/73749586/e1995e5c-e59d-49be-99a0-89293e533806)
+
+# COMMENTS
+![comments](https://github.com/bounswe/bounswe2024group8/assets/73749586/a59fb8f5-446c-4a8c-af26-ed24b452811e)
+
+# COMMUNITIES
+![COMMUNITIES](https://github.com/bounswe/bounswe2024group8/assets/73749586/fe130d9b-a502-4d1f-b00a-bc27cd5921d6)
+

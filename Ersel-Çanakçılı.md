@@ -37,3 +37,24 @@ I'm interested in artificial intelligence, machine learning, and their mathemati
 
 
 </details>
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+
+</details>
+<details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+
+</details>
+<details>
+  <summary><i>Week 4</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+
+</details>

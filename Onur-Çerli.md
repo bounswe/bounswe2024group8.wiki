@@ -46,3 +46,12 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 | Make preliminary research to prepare for practice project |    6h   | Watched some videos about web development, wrote some introductory information on [wiki research page](https://github.com/bounswe/bounswe2024group8/wiki/Web-Application-Development) |
 |  Maintenance of the repo   |   20m   |  Added the 'Type: Research' label and deleted some unnecessary and duplicate files from the wiki page    |
 </details>
+
+<details>
+<summary><i>Week 4</i></summary>
+
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+|  Make some research on writing scenarios for a project | 1h |  Made some research on what user scenarios should be like|
+| Create user scenarios | 2h | Created the [scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios) page and added 5 scenarios  |
+</details>

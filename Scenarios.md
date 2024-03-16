@@ -67,3 +67,5 @@ Ali, an ex user of the platform and a supporter of Beşiktaş, has decided to de
 * Users shall be able to recover their account if they have forgotten their password. (Requirement 1.1.1.2.2)
 * Users shall be able to login using their email address and password. (Requirement 1.1.1.2)
 * Users shall be able to delete their account. (Requirement 1.1.2.1.5)
+
+_Prepared by Onur Çerli_

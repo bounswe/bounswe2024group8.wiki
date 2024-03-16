@@ -47,6 +47,15 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 </details>
 
 <details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    -    |    -   |          -         |        -        |
+
+</details>
+
+<details>
   <summary><i>Week 4</i></summary>
 
 |             Task Name            | Duration |                Result               | Issue of the task |

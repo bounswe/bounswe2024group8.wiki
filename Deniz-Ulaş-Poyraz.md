@@ -32,3 +32,18 @@ Wrote a [report](https://github.com/bounswe/bounswe2024group8/wiki/google%E2%80%
 
 </details>
 
+<details>
+<summary><i>Week 2</i></summary>
+
+Updated this page.
+
+</details>
+
+<details>
+<summary><i>Week 5</i></summary>
+
+Posted my [research](https://github.com/bounswe/bounswe2024group8/wiki/Android-Studio) on a Mobile IDE.
+
+</details>
+
+

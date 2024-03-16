@@ -13,3 +13,5 @@
 # COMMUNITIES
 ![COMMUNITIES](https://github.com/bounswe/bounswe2024group8/assets/73749586/fe130d9b-a502-4d1f-b00a-bc27cd5921d6)
 
+
+_Prepared by Ersel Çanakçılı and Oğuz Kağnıcı_

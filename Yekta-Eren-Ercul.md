@@ -53,10 +53,23 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |    Take meeting notes and create the page    |    1h |      Notes are taken and tidied up, created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-5-%E2%80%90-Mar-11st)|        None        |
 
+</details>
+<details>
+  <summary><i>Week 4</i></summary>
 
-
-
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Research on Wikidata and its API    |    2h |      Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Wikidata-and-Wikidata-API)|        [#38](https://github.com/bounswe/bounswe2024group8/issues/38)|
 
 </details>
 
+<details>
+  <summary><i>Week 5</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Create the simple version of the requirements in the meeting   |    1.5h |      Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) without a proper format |     None|
+|    Review and made refactor suggestion to Requirements   |    1h |   Prepared and served the suggestions |  [#44](https://github.com/bounswe/bounswe2024group8/issues/44)  |
+|    Review and made refactor suggestion to Elicitation Questions |    1h |   Prepared and served the suggestions |  [#46](https://github.com/bounswe/bounswe2024group8/issues/46)  |
+</details>
 

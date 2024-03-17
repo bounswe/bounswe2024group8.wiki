@@ -71,5 +71,6 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |    Create the simple version of the requirements in the meeting   |    1.5h |      Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) without a proper format |     None|
 |    Review and made refactor suggestion to Requirements   |    1h |   Prepared and served the suggestions |  [#44](https://github.com/bounswe/bounswe2024group8/issues/44)  |
 |    Review and made refactor suggestion to Elicitation Questions |    1h |   Prepared and served the suggestions |  [#46](https://github.com/bounswe/bounswe2024group8/issues/46)  |
+|    Performance related reqs added to Requirements |    0.5h |   Prepared and served the [requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) |  [#48](https://github.com/bounswe/bounswe2024group8/issues/48)  |
 </details>
 

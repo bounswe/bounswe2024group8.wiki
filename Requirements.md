@@ -139,7 +139,10 @@
 * 2.3.2 The application shall enforce robust password protocols and assist users in generating secure passwords.
 
 ### 2.4 Performance
+* 2.4.1 The application shall respond to user interactions within a maximum of 2 seconds for at least 90% of requests.
+* 2.4.2 The application architecture shall be designed to accommodate an increase in user traffic by at least 100% without significant degradation in performance, which includes both horizontal and vertical scaling strategies.
+* 2.4.3 Database queries shall be optimized and whole database should be normalized and designed carefully regarding the specific needs to ensure efficient data retrieval and processing. The application shall be capable of handling a large volume of concurrent database transactions without impacting response time.
+* 2.4.4 The application shall implement caching mechanisms both on the backend and the frontend to reduce server load and improve response time for frequently accessed content. Cached data shall be refreshed periodically if it needs to ensure data consistency.
+* 2.4.5 The application shall gracefully handle errors and exceptions to prevent downtime and maintain user experience. Error messages shall be informative, well-formatted and actionable to assist users in resolving issues efficiently.
 
-
-
-draft made by Group 8 | prepared by Dağhan Erdönmez
+draft made by Group 8 | prepared by Dağhan Erdönmez and Yekta Ercul

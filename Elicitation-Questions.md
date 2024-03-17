@@ -25,7 +25,7 @@
 
 * ### 5. Notifications (see requirements section 1.2.4)
   * 5.1. Does the web app and/or the mobile app utilize push notifications?
-  * 5.1. Does the web app and/or the mobile app utilize reminding or notifying emails?
+  * 5.2. Does the web app and/or the mobile app utilize reminding or notifying emails?
 
 * ### 6. Static Pages (see requirements section 1.2.6)
   * 6.1. What are the exact contents of the static pages section?

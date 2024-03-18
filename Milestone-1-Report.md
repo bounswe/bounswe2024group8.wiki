@@ -25,4 +25,8 @@ To stay up to date and track our progress, we have created a Wiki page that cont
 |[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed|
 |[Wiki](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
 
+### 1.3 Decisions and choices
+
+### 1.4 Challenges
+
 

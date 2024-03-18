@@ -25,7 +25,49 @@ To stay up to date and track our progress, we have created a Wiki page that cont
 |[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed|
 |[Wiki](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
 
-### 1.3 Decisions and choices
+### 1.3 Decision-making and Assessment
+This section of our milestone report outlines and evaluates the critical decisions and choices made throughout the development of our project. The focal points of this analysis include our conventions and methodologies pertaining to issue management, meetings, and wiki documentation.
+
+#### 1.3.1 Domain Choice:
+
+The selection of our project domain was a collaborative effort that unfolded over several discussions and meetings. Initially, in our [4th meeting](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Mar-7th) conducted on Discord, we explored various potential domains without reaching a definitive conclusion. However, we recognized a mutual inclination towards a sports-related theme. Subsequent discussion took place in our WhatsApp group, where a poll was conducted and in the same week another [meeting](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-5-%E2%80%90-Mar-11st) was held and discussed the domain to finalize the decision. The outcome of the poll and the discussion on the meeting indicated a strong preference for focusing on the Turkish Süper Lig, which we subsequently adopted as our project domain.
+
+#### 1.3.2 Issue Management:
+
+Our approach to issue management has been dynamic, adapting to the evolving needs of the project. Initially, our label system was minimal, but as new requirements emerged from ongoing tasks, our labeling strategy expanded. These enhancements were discussed and agreed upon in successive meetings, ensuring that any additions were necessary and beneficial.
+
+Now we have a proper way of opening and closing an issue:
+
+Our current issue management system categorizes issues using three primary label types:
+1. Type of Issue: This includes categories such as discussion, documentation, maintenance, and questions.
+2. Status of Issue: Labels reflect the progress, such as "In Progress" or "Completed."
+3. Priority of Issue: This indicates the urgency, such as "High" or "Low."
+
+Furthermore, we instituted an issue template to streamline the creation process. The template ensures consistency and clarity by prompting the user to specify a title, a detailed description, an issue due date for the assignee, a reviewer for quality assurance, and a revision due date for the reviewer. Each issue must be accompanied by the selection of relevant labels, assignment of responsible individuals, and linkage to the appropriate milestone or project. After the assignee thinks it is finished he/she labels it as review needed. Then the reviewer give feedback if needed or should close the issue if it seems done with a descriptive comment.
+
+#### 1.3.3 Maintenance and Organization of the Issues:
+
+Periodically, a team member, designated during our meetings, is tasked with organizing and reformatting any issues that do not adhere to our established standards.
+
+#### 1.3.4 Meeting Schedules and Documentation:
+
+To maintain an organized approach to our meetings we did the followings:
+
+1. A different team member is selected at each meeting to document the proceedings and formulate the action items.
+2. Regular meetings are scheduled for Wednesdays at 20:00, as determined by a WhatsApp poll.
+3. Any additional meetings required within the week are scheduled through a subsequent poll in our WhatsApp group.
+
+#### 1.3.5 Wiki Organization:
+
+We used the sidebar as a navigation aid, allowing users to quickly access different sections of the Wiki related to the project.
+* Home serves as the main introduction and starting point of the Wiki, providing a quick summary and orientation to the project.
+
+* Project is where we keep the pages related to Milestones and upcoming projects
+* Research includes collected information and findings on various technical topics that support the project's development.
+* Assignments tracks specific tasks or deliverables assigned to team members over the course of the project.
+* Meeting Notes organizes the details of what was discussed during each team meeting, listed by date.
+* Team Members lists the names of individuals involved in the project, including their personalities and experiences.
+* Templates stores the frequently used page templates like Meeting Notes
 
 ### 1.4 Challenges
 

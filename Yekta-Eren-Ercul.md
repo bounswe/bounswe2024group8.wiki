@@ -75,3 +75,11 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |    Review and made refactor suggestion to Scenarios |    0.5h |   Prepared and served the suggestions |  [#47](https://github.com/bounswe/bounswe2024group8/issues/47)  |
 </details>
 
+<details>
+  <summary><i>Week 6</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Added Decision-making and Assessment part to the Milestone report   |    2.5h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report) |     [#51](https://github.com/bounswe/bounswe2024group8/issues/51)|
+
+</details>

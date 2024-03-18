@@ -4,7 +4,7 @@
 
 ### Scenario
 
-Mehmet has been a dedicated supporter of Antalyaspor since his childhood. He eagerly anticipates joining the platform to connect with fellow fans and share his experiences. Upon discovering the platform, Mehmet is thrilled to find a community dedicated to his beloved team. With excitement bubbling within him, Mehmet navigates to the registration page. Carefully, he writes his email address, selects a unique username, chooses Antalyaspor as his favorite team and sets a strong password to safeguard his account. After registering the platform, he logs in using his email and password, enjoying himself in the platform's community. With each click, Mehmet feels a sense of belonging, knowing he's finally connected with fellow Antalyaspor supporters.
+Mehmet has been a dedicated supporter of Antalyaspor since his childhood. He eagerly anticipates joining the platform to connect with fellow fans and share his experiences. Upon discovering the platform, Mehmet is thrilled to find a community dedicated to his beloved team. With excitement bubbling within him, Mehmet navigates to the registration page. Carefully, he writes his email address, selects a unique username, chooses Antalyaspor as his favorite team and sets a strong password to safeguard his account. Now the only part left is to verify his account by email then he can register freely. After that, he logs in using his email and password, enjoying himself in the platform's community. With each click, Mehmet feels a sense of belonging, knowing he's finally connected with fellow Antalyaspor supporters.
 
 ### Acceptance Criteria
 
@@ -16,7 +16,7 @@ Mehmet has been a dedicated supporter of Antalyaspor since his childhood. He eag
 
 ### Scenario
 
-Aslı, a devoted supporter of Galatasaray, has been an active member of the platform for years. Recently, she decided it was time to refresh her account information. With determination, she logs in and navigates to the account settings page. Aslı believes in prioritizing security, so she decides to update her password to ensure the safety of her account. Then, she types in a new, complex password and confirms the change. Next, Aslı turns her attention to her profile picture. She uploads a new image showcasing her unwavering support for Galatasaray. Pleased with her updates, Aslı saves the changes and logs out, ready to continue her journey on the platform with renewed enthusiasm.
+Aslı, a devoted supporter of Galatasaray, has been an active member of the platform for years. Recently, she decided it was time to refresh her account information. With determination, she logs in and navigates to the account settings page. Aslı believes in prioritizing security, so she decides to update her password to ensure the safety of her account. Then, she types in a new, complex password and confirms the change. Next, Aslı turns her attention to her profile picture. She uploads a new image showcasing her unwavering support for Galatasaray and lastly she decides to make her profile private meaning that she only wants her followers to see detailed information about her. Pleased with her updates, Aslı saves the changes and logs out, ready to continue her journey on the platform with renewed enthusiasm.
 
 ## Acceptance Criteria
 

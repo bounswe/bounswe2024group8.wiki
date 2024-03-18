@@ -21,7 +21,7 @@ To stay up to date and track our progress, we have created a Wiki page that cont
 | Deliverable | Status |
 |-|-|
 |[Project Repository](https://github.com/bounswe/bounswe2024group8)|Completed|
-|[Milestone 1 Report]()|Completed|
+|[Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report/)|Completed|
 |[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed|
 |[Wiki](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
 

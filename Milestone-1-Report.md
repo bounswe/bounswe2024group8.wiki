@@ -42,6 +42,7 @@ Our current issue management system categorizes issues using three primary label
 1. Type of Issue: This includes categories such as discussion, documentation, maintenance, and questions.
 2. Status of Issue: Labels reflect the progress, such as "In Progress" or "Completed."
 3. Priority of Issue: This indicates the urgency, such as "High" or "Low."
+4. Duration of Issue: This estimates how much of an effort it takes to accomplish the issue.
 
 Furthermore, we instituted an issue template to streamline the creation process. The template ensures consistency and clarity by prompting the user to specify a title, a detailed description, an issue due date for the assignee, a reviewer for quality assurance, and a revision due date for the reviewer. Each issue must be accompanied by the selection of relevant labels, assignment of responsible individuals, and linkage to the appropriate milestone or project. After the assignee thinks it is finished he/she labels it as review needed. Then the reviewer give feedback if needed or should close the issue if it seems done with a descriptive comment.
 

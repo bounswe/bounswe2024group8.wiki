@@ -61,6 +61,7 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |    Research About API Development    |    1.5h   |          I've prepared a [research documentation](https://github.com/bounswe/bounswe2024group8/wiki/API-Development-and-Utilization) at our wiki         |        [#40](https://github.com/bounswe/bounswe2024group8/issues/40)        |
+| Prepare the weekly meeting note | 40 mins | I have attended the meeting and prepared the [Meeting Notes #4](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Mar-7th)| n/a | 
 
 </details>
 
@@ -70,5 +71,6 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |    Prepare Requirements Page    |    4h   |          I've prepared the [requirements page](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) at our wiki         |        [#44](https://github.com/bounswe/bounswe2024group8/issues/44)        |
+| Update the requirements based on the review | 45 mins | Updated the [requirements page](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) | [#44](https://github.com/bounswe/bounswe2024group8/issues/44)|
 
 </details>

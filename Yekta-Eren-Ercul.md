@@ -80,7 +80,7 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|    Added Decision-making and Assessment part to the Milestone report   |    2.5h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report) |     [#51](https://github.com/bounswe/bounswe2024group8/issues/51)|
+|    Added Decision-making and Assessment part to the Milestone report   |    2h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report) |     [#52](https://github.com/bounswe/bounswe2024group8/issues/52)|
 |    Lead the meeting with the assistant asked all of the questions and give feedback to the team   |    1.5h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Elicitation-Questions) according to the feedback|  None   |
 |    After the meeting re-reviewed Requirements, Scenarios and Mockups and gave feedback on Whatsapp and on the Issues itself   |    1.5h |  Besides Whatsapp feedbacks, the feedbacks in the issues are these  [#47](https://github.com/bounswe/bounswe2024group8/issues/47) [#44](https://github.com/bounswe/bounswe2024group8/issues/44)   |  None   |
 </details>

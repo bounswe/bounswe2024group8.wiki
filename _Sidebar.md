@@ -7,6 +7,7 @@
 - [Elicitation Questions](https://github.com/bounswe/bounswe2024group8/wiki/Elicitation-Questions)
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)
+- [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)
 
 ## 🔍Research
 - [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

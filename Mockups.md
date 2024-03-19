@@ -2,7 +2,7 @@
 <img width="1112" alt="Login_Page" src="https://github.com/bounswe/bounswe2024group8/assets/73749586/f6ff48c9-d891-4037-ac31-a2442b8c449f">
 
 # FEED
-![Main Feed](https://github.com/bounswe/bounswe2024group8/assets/115665998/bed1d3b4-8d75-4692-9277-a116672ba107)
+![Main Feed](https://github.com/bounswe/bounswe2024group8/assets/115665998/12d3536b-8b02-40a6-89df-ad87cc7e448f)
 
 
 # WIKI PAGE

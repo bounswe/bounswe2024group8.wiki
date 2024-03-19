@@ -39,6 +39,12 @@ Updated this page.
 
 </details>
 
+<summary><i>Week 4</i></summary>
+
+I started a research on Android Studio thinking we might use it.
+
+</details>
+
 <details>
 <summary><i>Week 5</i></summary>
 

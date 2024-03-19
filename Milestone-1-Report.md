@@ -101,6 +101,11 @@ We used the sidebar as a navigation aid, allowing users to quickly access differ
 
 ## 1.4 Challenges
 
+One of the first challenges that we encountered was choosing a weekly meeting time that suited all team members. Of course, as we are working in a relatively large team, it was not easy to find a time slot that worked for every single person. To overcome this issue, we thought that it would be more beneficial to meet earlier in the week (at most 1-2 days after the lecture), and opened a poll to determine what time would be optimal for most members of the group. This strategy was successful, as we had at most 1-2 absentees in each weekly meeting.
+
+Another problem occurred while we were writing the project requirements as a team. We were able to determine most of the requirements, but there were some ambiguities left in our minds. In order to sort these out, we wrote some requirements elicitation questions to ask the customer (the teaching assistant) later. Afterwards, we had a meeting with our teaching assistant, who gave us advice about which requirements would be doable, and which would be unnecessary.
+
+
 # 2 Project Plan
 
 # 3 Contribution Table

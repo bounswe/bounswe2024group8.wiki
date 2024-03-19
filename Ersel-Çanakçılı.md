@@ -42,19 +42,27 @@ I'm interested in artificial intelligence, machine learning, and their mathemati
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-
+|Studying GitHub Projects|2.0hr|None|[#31](https://github.com/bounswe/bounswe2024group8/issues/31)|
 </details>
 <details>
   <summary><i>Week 3</i></summary>
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-
+|No effort this week|
 </details>
 <details>
   <summary><i>Week 4</i></summary>
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|Creating a issue template|1.5hr|[Template](https://github.com/bounswe/bounswe2024group8/blob/main/.github/ISSUE_TEMPLATE/task_issue.yml)|[#41](https://github.com/bounswe/bounswe2024group8/issues/41)|
+</details>
+<details>
+  <summary><i>Week 5</i></summary>
 
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|Creaing Mockups|3.0hr|[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|[#45](https://github.com/bounswe/bounswe2024group8/issues/45)|
+|Adding meeting notes|0.5hr|[Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-6-%E2%80%90-Mar-14th)|-|
 </details>

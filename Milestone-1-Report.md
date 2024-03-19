@@ -1,6 +1,6 @@
 # Group 8 - Milestone 1 Report
 
-## 1. Executive Summary
+## 1 Executive Summary
 
 ### 1.1 Summary of project and overall status
 
@@ -71,5 +71,36 @@ We used the sidebar as a navigation aid, allowing users to quickly access differ
 * Templates stores the frequently used page templates like Meeting Notes
 
 ### 1.4 Challenges
+
+## 2 Project Plan
+
+## 3 Contribution Table
+
+## 4 Evaluation of Tools and Processes
+
+### 4.1 GitHub
+
+GitHub is our main platform for the development of this project. We have mainly used issues and milestones to track our progress and report any errors and tasks that should be handled. GitHub Roadmap was also used for creating a project plan.
+
+### 4.2 Discord
+
+We have chosen Discord as our medium for our weekly scheduled meetings. Furthermore, we have also used discord to share various files and materials about our project to receive feedback.
+
+### 4.3 WhatsApp
+
+WhatsApp was used for spontaneous communication purposes. We informed each other with important/urgent information regarding the project. We have also created polls to determine several important topics such as meeting dates.
+
+### 4.4 HackMD
+
+HackMD was our choice for writing/editing MD files. It helped a lot to collaborate and synchronize while writing comprehensive MD files.
+
+### 4.5 Google Docs
+
+Google Docs was our main note-taking app. We have used it both during our group meetings and TA meetings to jot down our ideas during those meetings.
+
+---
+
+Overall we are satisfied with our practices and choices of apps. We are most likely going to proceed with our current methods in the future.
+
 
 

@@ -12,7 +12,8 @@
 ![comments](https://github.com/bounswe/bounswe2024group8/assets/73749586/a59fb8f5-446c-4a8c-af26-ed24b452811e)
 
 # COMMUNITIES
-![COMMUNITIES](https://github.com/bounswe/bounswe2024group8/assets/73749586/fe130d9b-a502-4d1f-b00a-bc27cd5921d6)
+![communities_new](https://github.com/bounswe/bounswe2024group8/assets/73749586/514c29cf-ffd4-44cf-83ed-0615b5793821)
+
 
 
 _Prepared by Ersel Çanakçılı and Oğuz Kağnıcı_

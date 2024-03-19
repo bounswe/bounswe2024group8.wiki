@@ -103,12 +103,9 @@
 * 1.2.5 Static Pages
 
     * 1.2.5.1 The system shall have a user independent static page section where the following are displayed:
-        * 1.2.5.1.1 League leaderboard
-        * 1.2.5.1.2 Upcoming matches 
-        * 1.2.5.1.3 Team overviews where the following shall be displayed:
-            * 1.2.5.1.3.1 History of the team
-            * 1.2.5.1.3.2 Link to the community of the team
-            * 1.2.5.1.3.4 Match calendar of the team
+            * 1.2.5.1.1 History of the team
+            * 1.2.5.1.2 Link to the community of the team
+           
 
 * 1.2.6 Feed
 

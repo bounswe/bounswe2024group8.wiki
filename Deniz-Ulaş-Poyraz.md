@@ -39,7 +39,7 @@ Updated this page.
 
 </details>
 
-</details>
+<details>
 <summary><i>Week 4</i></summary>
 
 I started a research on Android Studio thinking we might use it.

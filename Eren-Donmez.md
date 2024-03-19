@@ -30,3 +30,6 @@ You can contact me at edonmez2001@gmail.com.
 ### Week 5
 - Wrote the requirements elicitation questions wiki page
 - Added the glossary section to the requirements wiki page
+
+### Week 6
+- Wrote the challenges section in the Milestone 1 Report.

@@ -105,6 +105,17 @@ We used the sidebar as a navigation aid, allowing users to quickly access differ
 
 # 3 Contribution Table
 
+| Member | Contribution |
+|----------|----------|
+|  name surname  |  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel interdum risus. Nulla mollis tempus commodo. Fusce vitae arcu malesuada purus porta iaculis. Vivamus pharetra nibh tortor, non sollicitudin lorem sollicitudin eu. Ut egestas quam fringilla, congue nunc vitae, pulvinar mauris. Phasellus dui nisl, pellentesque eget ullamcorper sed, luctus ac tellus. Nunc vitae maximus turpis. Curabitur consectetur nec metus quis finibus. Proin eget tempus erat. Donec mauris erat, consequat ut urna quis, sagittis pharetra dolor. Donec convallis ullamcorper purus, a condimentum nibh varius ac. Nunc fermentum purus maximus nisi vehicula scelerisque.|
+| name surname   | contrib  |
+| name surname   | contrib  |
+| name surname   | contrib  |
+| name surname   | contrib  |
+| name surname   | contrib  |
+| name surname   | contrib  |
+
+
 # 4 Evaluation of Tools and Processes
 
 ## 4.1 GitHub

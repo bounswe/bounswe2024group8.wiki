@@ -10,7 +10,15 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 
 #### 1.1.2 Status
 
-To stay up to date and track our progress, we have created a Wiki page that contains plenty of information about ourselves and our project. We have been also carefully documenting our progress and not skipping a single detail to maintain a consistent progress throughout our development journey. Weekly meeting notes, comprehensive research reports about Wikidata API, Linked Data and SPARQL, Web application development and API development can be found on our Wiki page. Furthermore, we have also prepared initial deliverables such as requirements specification, mockups and scenarios for our project.
+///eski///
+To stay up to date and track our progress, we have created a Wiki page that contains information about team members and our project. We have been also carefully documenting our progress and not skipping a single detail to maintain a consistent progress throughout our development journey. Weekly meeting notes, comprehensive research reports about Wikidata API, Linked Data and SPARQL, Web application development and API development can be found on our Wiki page. Furthermore, we have also prepared initial deliverables such as requirements specification, mockups and scenarios for our project.
+///eski///
+
+We've been working hard to make steady and reliable progress. From the beginning of the project we have formed our GitHub repository and its [Wiki Page](https://github.com/bounswe/bounswe2024group8/wiki) to provide an overview of our project for both our group members and anyone interested in the project. Our wiki contains documentation about our progress and work such as our [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule), [Weekly Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes), our [research](https://github.com/bounswe/bounswe2024group8/wiki/Research-About-Our-Project) about relevant technologies and practices that we will use in our project.
+
+Upon learning the topic of our project, we have worked as a team to choose a suitable domain and quickly started preparing the [requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) of the project. However we had some questions that needed to be clarified so we have discussed these in one of our weekly meetings and [documented it](https://github.com/bounswe/bounswe2024group8/wiki/Elicitation-Questions) in our Wiki. After a meeting with where we have unveiled the answer to those questions, we have prepared some [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups) and [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios) to visualize and make it easier to understand what this project really aims to create and provide to the user.
+
+While doing all of those, we have tracked our progress and objectives using GitHub's issue and project features. Also, to ease the workload of the group members while doing all these hard work, we have created and implemented some templates such as using our issue template and [meeting notes template](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template).
 
 ### 1.2 Status of deliverables
 

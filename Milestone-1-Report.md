@@ -1,4 +1,25 @@
-# Group 8 - Milestone 1 Report
+## Table of Contents
+* [1 Executive Summary](#1-executive-summary)
+    * [1.1 Summary of project and overall status](#11-summary-of-project-and-overall-status)
+        * [1.1.1 Summary](#111-summary)
+        * [1.1.2 Status](#112-status)
+    * [1.2 Status of deliverables](#12-status-of-deliverables)
+    * [1.3 Decision-making and Assessment](#13-decision-making-and-assessment)
+        * [1.3.1 Domain Choice](#131-domain-choice)
+        * [1.3.2 Issue Management](#132-issue-management)
+        * [1.3.3 Maintenance and Organization of the Issues](#133-maintenance-and-organization-of-the-issues)
+        * [1.3.4 Meeting Schedules and Documentation](#134-meeting-schedules-and-documentation)
+        * [1.3.5 Wiki Organization](#135-wiki-organization)
+    * [1.4 Challenges](#14-challenges)
+* [2 Project Plan](#2-project-plan)
+* [3 Contribution Table](#3-contribution-table)
+* [4 Evaluation of Tools and Processes](#4-evaluation-of-tools-and-processes)
+    * [4.1 GitHub](#41-github)
+    * [4.2 Discord](#42-discord)
+    * [4.3 WhatsApp](#43-whatsapp)
+    * [4.4 HackMD](#44-hackmd)
+    * [4.5 Google Docs](#45-google-docs)
+
 
 ## 1 Executive Summary
 
@@ -9,10 +30,6 @@
 Our project is to create a vibrant and interactive discussion forum dedicated to the Turkish Football League, "Süper Lig." By integrating features like team based communities, personalized user profiles, and content-sharing capabilities, our platform caters specifically to football fans. Utilizing the Wikidata API and semantic browsing, we aim to significantly enhance the search functionality within the app, allowing users to find information and content more efficiently and intuitively. Users can register and personalize their accounts, engage with others by creating or interacting with posts and comments within their favorite team's community, and enjoy a rich social experience around their football passion. Key functionalities include account management, community subscriptions, and interactive posting with options for images, tags, and emotional reactions. Our aim is to enhance the social media landscape for Süper Lig enthusiasts, offering a web and mobile application that centralizes fan discussions, fosters community spirit, and keeps fans connected with the latest in football, all within a team focused environment.
 
 #### 1.1.2 Status
-
-///eski///
-To stay up to date and track our progress, we have created a Wiki page that contains information about team members and our project. We have been also carefully documenting our progress and not skipping a single detail to maintain a consistent progress throughout our development journey. Weekly meeting notes, comprehensive research reports about Wikidata API, Linked Data and SPARQL, Web application development and API development can be found on our Wiki page. Furthermore, we have also prepared initial deliverables such as requirements specification, mockups and scenarios for our project.
-///eski///
 
 We've been working hard to make steady and reliable progress. From the beginning of the project we have formed our GitHub repository and its [Wiki Page](https://github.com/bounswe/bounswe2024group8/wiki) to provide an overview of our project for both our group members and anyone interested in the project. Our wiki contains documentation about our progress and work such as our [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule), [Weekly Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes), our [research](https://github.com/bounswe/bounswe2024group8/wiki/Research-About-Our-Project) about relevant technologies and practices that we will use in our project.
 
@@ -25,11 +42,19 @@ While doing all of those, we have tracked our progress and objectives using GitH
 | Deliverable | Status |
 |-|-|
 |[Project Repository](https://github.com/bounswe/bounswe2024group8)|Completed|
-|[Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report/)|Completed|
 |[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed|
 |[Wiki](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
+|[Communication Plan & Schedules](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)|Completed|
+|[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|Completed & Maintained|
+|[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|Completed|
+|[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|
+|[Research About Project](https://github.com/bounswe/bounswe2024group8/wiki/Research-About-Our-Project)|Completed|
+|[Weekly Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes)|Completed|
+|[Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report/)|Completed|
+
 
 ### 1.3 Decision-making and Assessment
+
 This section of our milestone report outlines and evaluates the critical decisions and choices made throughout the development of our project. The focal points of this analysis include our conventions and methodologies pertaining to issue management, meetings, and wiki documentation.
 
 #### 1.3.1 Domain Choice:

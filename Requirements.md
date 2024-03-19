@@ -2,8 +2,10 @@
 ## Glossary
 * **User:** A person that has logged in using their e-mail address and password.
 * **Guest:** A person that has not logged in using their e-mail address and password.
+* **System Admin** An administrative user role that is assigned by the developer team.
 * **Community:** An entity that users can subscribe to. A community exists for each team in the Turkish Super League.
 * **Post:** A body of content that users can publicly share with other users and guests.
+* **Non-Community Post:** A post that is not posted inside a community.
 * **Comment:** A body of content that users can publicly share, as a response to a post or to another comment.
 * **Profile:** The personal page of a user.
 * **Static Pages:** Informative pages that do not allow any interaction with users or guests.
@@ -42,14 +44,14 @@
 
 * 1.1.4 Posts 
 
-    * 1.1.4.1 Users shall be able to create posts only on the community of the team they support.
+    * 1.1.4.1 Users shall be able to create posts only on the community of the team they support or post it as a non-community post.
     * 1.1.4.2 Posts shall be able to have at most 250 characters and a single image with a size limit of 25MB.
     * 1.1.4.3 Users shall be able to add tags to their own posts.
     * 1.1.4.4 Users shall be able to bookmark a post.
-    * 1.1.4.5 If a post is in the users' team's community users shall be able to:
+    * 1.1.4.5 If a post is in the users' team's community or it is a non-community post users shall be able to:
         * 1.1.4.5.1 Like or dislike a post.
         * 1.1.4.5.2 Write a comment to a post. (See "1.1.5 Comments")
-    * 1.1.4.6 Users shall be able to tag other users in the post.
+    * 1.1.4.7 Users shall be able to tag other users in the post.
 
 * 1.1.5 Comments
 
@@ -57,7 +59,7 @@
     * 1.1.5.2 Comments shall contain at most 250 characters.
     * 1.1.5.3 Users shall be able to tag other users in the comment.
     * 1.1.5.4 Users shall be able to reply a comment with their comment.
-    * 1.1.5.5 Users shall be able to like or dislike a comment if that comment belongs to the community of the team they support.
+    * 1.1.5.5 Users shall be able to like or dislike a comment if that comment belongs to the community of the team they support or the comment belongs to a non-community post.
 
 * 1.1.6 Profile
 
@@ -106,7 +108,6 @@
         * 1.2.5.1.3 Team overviews where the following shall be displayed:
             * 1.2.5.1.3.1 History of the team
             * 1.2.5.1.3.2 Link to the community of the team
-            * 1.2.5.1.3.3 News about the team
             * 1.2.5.1.3.4 Match calendar of the team
 
 * 1.2.6 Feed

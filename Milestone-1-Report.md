@@ -108,6 +108,8 @@ Another problem occurred while we were writing the project requirements as a tea
 
 # 2 Project Plan
 
+We will be using GitHub Project Roadmap to track our objectives and schedule. We have been using it to track our current issues but we have also planned and scheduled our future fundamental steps. You can inspect our roadmap [here](https://github.com/orgs/bounswe/projects/58/views/3).
+
 # 3 Contribution Table
 
 | Member | Contribution |

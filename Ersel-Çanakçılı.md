@@ -66,3 +66,11 @@ I'm interested in artificial intelligence, machine learning, and their mathemati
 |Creaing Mockups|3.0hr|[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|[#45](https://github.com/bounswe/bounswe2024group8/issues/45)|
 |Adding meeting notes|0.5hr|[Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-6-%E2%80%90-Mar-14th)|-|
 </details>
+<details>
+  <summary><i>Week 6</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|Documenting my contributions|0.5hr|[Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)|[#57](https://github.com/bounswe/bounswe2024group8/issues/57)|
+</details>
+

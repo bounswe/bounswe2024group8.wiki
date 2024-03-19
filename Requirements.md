@@ -103,8 +103,8 @@
 * 1.2.5 Static Pages
 
     * 1.2.5.1 The system shall have a user independent static page section where the following are displayed:
-            * 1.2.5.1.1 History of the team
-            * 1.2.5.1.2 Link to the community of the team
+        * 1.2.5.1.1 History of the team
+        * 1.2.5.1.2 Link to the community of the team
            
 
 * 1.2.6 Feed

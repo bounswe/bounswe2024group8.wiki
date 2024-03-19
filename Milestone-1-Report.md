@@ -21,15 +21,15 @@
     * [4.5 Google Docs](#45-google-docs)
 
 
-## 1 Executive Summary
+# 1 Executive Summary
 
-### 1.1 Summary of project and overall status
+## 1.1 Summary of project and overall status
 
-#### 1.1.1 Summary
+### 1.1.1 Summary
 
 Our project is to create a vibrant and interactive discussion forum dedicated to the Turkish Football League, "Süper Lig." By integrating features like team based communities, personalized user profiles, and content-sharing capabilities, our platform caters specifically to football fans. Utilizing the Wikidata API and semantic browsing, we aim to significantly enhance the search functionality within the app, allowing users to find information and content more efficiently and intuitively. Users can register and personalize their accounts, engage with others by creating or interacting with posts and comments within their favorite team's community, and enjoy a rich social experience around their football passion. Key functionalities include account management, community subscriptions, and interactive posting with options for images, tags, and emotional reactions. Our aim is to enhance the social media landscape for Süper Lig enthusiasts, offering a web and mobile application that centralizes fan discussions, fosters community spirit, and keeps fans connected with the latest in football, all within a team focused environment.
 
-#### 1.1.2 Status
+### 1.1.2 Status
 
 We've been working hard to make steady and reliable progress. From the beginning of the project we have formed our GitHub repository and its [Wiki Page](https://github.com/bounswe/bounswe2024group8/wiki) to provide an overview of our project for both our group members and anyone interested in the project. Our wiki contains documentation about our progress and work such as our [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule), [Weekly Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes), our [research](https://github.com/bounswe/bounswe2024group8/wiki/Research-About-Our-Project) about relevant technologies and practices that we will use in our project.
 
@@ -37,7 +37,7 @@ Upon learning the topic of our project, we have worked as a team to choose a sui
 
 While doing all of those, we have tracked our progress and objectives using GitHub's issue and project features. Also, to ease the workload of the group members while doing all these hard work, we have created and implemented some templates such as using our issue template and [meeting notes template](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template).
 
-### 1.2 Status of deliverables
+## 1.2 Status of deliverables
 
 | Deliverable | Status |
 |-|-|
@@ -53,15 +53,15 @@ While doing all of those, we have tracked our progress and objectives using GitH
 |[Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report/)|Completed|
 
 
-### 1.3 Decision-making and Assessment
+## 1.3 Decision-making and Assessment
 
 This section of our milestone report outlines and evaluates the critical decisions and choices made throughout the development of our project. The focal points of this analysis include our conventions and methodologies pertaining to issue management, meetings, and wiki documentation.
 
-#### 1.3.1 Domain Choice:
+### 1.3.1 Domain Choice:
 
 The selection of our project domain was a collaborative effort that unfolded over several discussions and meetings. Initially, in our [4th meeting](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Mar-7th) conducted on Discord, we explored various potential domains without reaching a definitive conclusion. However, we recognized a mutual inclination towards a sports-related theme. Subsequent discussion took place in our WhatsApp group, where a poll was conducted and in the same week another [meeting](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-5-%E2%80%90-Mar-11st) was held and discussed the domain to finalize the decision. The outcome of the poll and the discussion on the meeting indicated a strong preference for focusing on the Turkish Süper Lig, which we subsequently adopted as our project domain.
 
-#### 1.3.2 Issue Management:
+### 1.3.2 Issue Management:
 
 Our approach to issue management has been dynamic, adapting to the evolving needs of the project. Initially, our label system was minimal, but as new requirements emerged from ongoing tasks, our labeling strategy expanded. These enhancements were discussed and agreed upon in successive meetings, ensuring that any additions were necessary and beneficial.
 
@@ -75,11 +75,11 @@ Our current issue management system categorizes issues using three primary label
 
 Furthermore, we instituted an issue template to streamline the creation process. The template ensures consistency and clarity by prompting the user to specify a title, a detailed description, an issue due date for the assignee, a reviewer for quality assurance, and a revision due date for the reviewer. Each issue must be accompanied by the selection of relevant labels, assignment of responsible individuals, and linkage to the appropriate milestone or project. After the assignee thinks it is finished he/she labels it as review needed. Then the reviewer give feedback if needed or should close the issue if it seems done with a descriptive comment.
 
-#### 1.3.3 Maintenance and Organization of the Issues:
+### 1.3.3 Maintenance and Organization of the Issues:
 
 Periodically, a team member, designated during our meetings, is tasked with organizing and reformatting any issues that do not adhere to our established standards.
 
-#### 1.3.4 Meeting Schedules and Documentation:
+### 1.3.4 Meeting Schedules and Documentation:
 
 To maintain an organized approach to our meetings we did the followings:
 
@@ -87,7 +87,7 @@ To maintain an organized approach to our meetings we did the followings:
 2. Regular meetings are scheduled for Wednesdays at 20:00, as determined by a WhatsApp poll.
 3. Any additional meetings required within the week are scheduled through a subsequent poll in our WhatsApp group.
 
-#### 1.3.5 Wiki Organization:
+### 1.3.5 Wiki Organization:
 
 We used the sidebar as a navigation aid, allowing users to quickly access different sections of the Wiki related to the project.
 * Home serves as the main introduction and starting point of the Wiki, providing a quick summary and orientation to the project.
@@ -99,31 +99,31 @@ We used the sidebar as a navigation aid, allowing users to quickly access differ
 * Team Members lists the names of individuals involved in the project, including their personalities and experiences.
 * Templates stores the frequently used page templates like Meeting Notes
 
-### 1.4 Challenges
+## 1.4 Challenges
 
-## 2 Project Plan
+# 2 Project Plan
 
-## 3 Contribution Table
+# 3 Contribution Table
 
-## 4 Evaluation of Tools and Processes
+# 4 Evaluation of Tools and Processes
 
-### 4.1 GitHub
+## 4.1 GitHub
 
 GitHub is our main platform for the development of this project. We have mainly used issues and milestones to track our progress and report any errors and tasks that should be handled. GitHub Roadmap was also used for creating a project plan.
 
-### 4.2 Discord
+## 4.2 Discord
 
 We have chosen Discord as our medium for our weekly scheduled meetings. Furthermore, we have also used discord to share various files and materials about our project to receive feedback.
 
-### 4.3 WhatsApp
+## 4.3 WhatsApp
 
 WhatsApp was used for spontaneous communication purposes. We informed each other with important/urgent information regarding the project. We have also created polls to determine several important topics such as meeting dates.
 
-### 4.4 HackMD
+## 4.4 HackMD
 
 HackMD was our choice for writing/editing MD files. It helped a lot to collaborate and synchronize while writing comprehensive MD files.
 
-### 4.5 Google Docs
+## 4.5 Google Docs
 
 Google Docs was our main note-taking app. We have used it both during our group meetings and TA meetings to jot down our ideas during those meetings.
 

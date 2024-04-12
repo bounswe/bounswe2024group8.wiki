@@ -4,7 +4,7 @@
 
 📍 Location: Discord
 
-🕐 Duration: 16.00 - 16.30
+🕐 Duration: 16.00 - 17.00
 
 📝 Note Taker: Oğuz Kağnıcı
 

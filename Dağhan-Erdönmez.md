@@ -75,3 +75,12 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 | Contribute the preperation of Milestone 1 Report | 4h | I have prepared [1.1.1](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report#111-summary), [1.1.2](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report#112-status), [1.2](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report#12-status-of-deliverables), [2](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report#2-project-plan) and [3](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report#3-contribution-table) in the [report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)| [#51](https://github.com/bounswe/bounswe2024group8/issues/51)
 
 </details>
+
+<details>
+  <summary><i>Week n</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Creating Class Diagram  | 2.5h | We have created a Class Diagram that open for improvements | [#67](https://github.com/bounswe/bounswe2024group8/issues/67)
+
+</details>

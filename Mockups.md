@@ -42,6 +42,13 @@
 ## Mobile
 ![Mobile_community](https://github.com/bounswe/bounswe2024group8/assets/115665998/89a90d92-b69a-4fc8-bf74-a3bd7c9d5412)
 
+# PROFILE
+
+## Web
+![Ekran Resmi 2024-04-15 21 20 30](https://github.com/bounswe/bounswe2024group8/assets/115665998/eceb2fce-90d5-446a-a2ad-6b6a5222a825)
+
+## Mobile
+![Mobile_profile](https://github.com/bounswe/bounswe2024group8/assets/115665998/ae8739b3-132d-4aa0-8a0d-8bde87b647f4)
 
 
 

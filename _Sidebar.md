@@ -18,6 +18,7 @@
 - [Wikidata and Wikidata API](https://github.com/bounswe/bounswe2024group8/wiki/Wikidata-and-Wikidata-API)
 - [Mobile Application Development](https://github.com/bounswe/bounswe2024group8/wiki/Mobile-Application-Development)
 - [Android Studio](https://github.com/bounswe/bounswe2024group8/wiki/Android-Studio)
+- [Git](https://github.com/bounswe/bounswe2024group8/wiki/Git)
 
 ## 📁Assignments
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

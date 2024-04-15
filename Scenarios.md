@@ -12,6 +12,11 @@ Mehmet has been a dedicated supporter of Antalyaspor since his childhood. He eag
 * Users shall be able to login using their email address and password. (Requirement 1.1.1.2)
 * Users shall be automatically subscribed to the community of the team they support. (Requirement 1.2.1.3)
 
+### Related Mock-Ups
+<img width="1112" alt="313346181-f6ff48c9-d891-4037-ac31-a2442b8c449f" src="https://github.com/bounswe/bounswe2024group8/assets/115665998/6e1d10e3-030f-4275-9486-02d7cee138b0">
+
+![314123628-514c29cf-ffd4-44cf-83ed-0615b5793821](https://github.com/bounswe/bounswe2024group8/assets/115665998/045aee24-e4e6-4a8f-ac8d-d6e7a4279246)
+
 ## 2 - Updating Account Information
 
 ### Scenario
@@ -24,6 +29,11 @@ Aslı, a devoted supporter of Galatasaray, has been an active member of the plat
 * Users shall be able to update their password. (Requirement 1.1.2.1.1)
 * Users shall be able to change their profile picture. (Requirement 1.1.2.1.4)
 * Users shall be able to log out of their account. (Requirement 1.1.2.1.2)
+
+### Related Mock-Ups
+![Mobile_login](https://github.com/bounswe/bounswe2024group8/assets/115665998/5c855fc5-5474-4ea9-8b04-3ee9fb0acbc9)
+![Mobile_profile](https://github.com/bounswe/bounswe2024group8/assets/115665998/afc7f4a1-d6e5-474f-9e64-52dcd0039bc7)
+
 
 
 ## 3 - Creating and Interacting with Posts
@@ -43,6 +53,12 @@ Ufuk, a passionate supporter of İstanbul Başakşehir, is bursting with excitem
 * Comments shall contain at most 250 characters. (Requirement 1.1.5.2)
 * Users shall be able to reply a comment with their comment. (Requirement 1.1.5.4)
 
+### Related Mock-Ups
+<img width="1112" alt="313346181-f6ff48c9-d891-4037-ac31-a2442b8c449f" src="https://github.com/bounswe/bounswe2024group8/assets/115665998/1b9b4371-3d79-49d4-bec5-b1ffdcd1364d">
+
+![313347087-a59fb8f5-446c-4a8c-af26-ed24b452811e](https://github.com/bounswe/bounswe2024group8/assets/115665998/d9ef6a42-4673-4a8b-bd30-e36a2169b42c)
+
+
 
 ## 4 - Searching and Filtering Posts
 
@@ -55,5 +71,10 @@ Gizem, a football enthusiast and loyal supporter of Trabzonspor, is on a quest f
 * The system shall allow users to search posts, communities, and users by semantic searching. (Requirement 1.2.5.1)
 * The system shall allow users to filter search results using tags and filtering options. (Requirement 1.2.5.2)
 * Users shall be able to bookmark a post. (Requirement 1.1.4.4)
+
+### Related Mock-Ups
+![313953332-12d3536b-8b02-40a6-89df-ad87cc7e448f](https://github.com/bounswe/bounswe2024group8/assets/115665998/3c1b1339-1ad9-4e36-b4b9-04c9b3c7d5d2)
+![313346347-e1995e5c-e59d-49be-99a0-89293e533806](https://github.com/bounswe/bounswe2024group8/assets/115665998/dd683a58-3fdb-4242-8b94-f5dc34bd609f)
+
 
 _Prepared by Onur Çerli_

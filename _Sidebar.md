@@ -8,6 +8,7 @@
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)
 - [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
 
 ## 🔍Research
 - [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)

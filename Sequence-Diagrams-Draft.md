@@ -1,4 +1,4 @@
-# Post (Create/Delete/View/Like)
+# Post (Create/Delete/View/Like/Bookmark)
 
 ```mermaid
 sequenceDiagram
@@ -42,6 +42,16 @@ sequenceDiagram
   alt Success
    Database-->>UserInterface: <OK, post_likes>
    UserInterface-->>User: displayPostLikes(post_id)
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+
+  User ->>UserInterface: bookmarkPost(post_id)
+  UserInterface->>Database: bookmarkPost(user_id, post_id)
+  alt Success
+   Database-->>UserInterface: <OK>
+   UserInterface-->>User: Bookmark added successfully.
   else Failure
    Database-->>UserInterface: <ERR_CODE>
    UserInterface-->>User: <ERR_CODE, errorMessage>

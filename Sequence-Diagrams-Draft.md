@@ -150,7 +150,7 @@ sequenceDiagram
 
 # Feed
 
-## View Latest
+## View Latest
 ```mermaid
 sequenceDiagram
   actor User

@@ -1,5 +1,6 @@
 # Post (Create/Delete/View/Like/Bookmark)
 
+## Create
 ```mermaid
 sequenceDiagram
   actor User
@@ -15,6 +16,14 @@ sequenceDiagram
     Database-->>UserInterface: <ERR_CODE>
     UserInterface-->>User: <ERR_CODE, errorMessage>
   end
+```
+
+## Delete
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
 
   User ->>UserInterface: deletePost(post_id)
   UserInterface->>Database: deletePost(post_id)
@@ -25,6 +34,14 @@ sequenceDiagram
    Database-->>UserInterface: <ERR_CODE>
    UserInterface-->>User: <ERR_CODE, errorMessage>
   end
+```
+
+## View
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
 
   User ->>UserInterface: viewPost(post_id)
   UserInterface->>Database: viewPost(post_id)
@@ -36,6 +53,14 @@ sequenceDiagram
    Database-->>UserInterface: <ERR_CODE>
    UserInterface-->>User: <ERR_CODE, errorMessage>
   end
+```
+
+## Like
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
 
   User ->>UserInterface: likePost(post_id, value)
   UserInterface->>Database: likePost(user_id, post_id, value)
@@ -46,6 +71,14 @@ sequenceDiagram
    Database-->>UserInterface: <ERR_CODE>
    UserInterface-->>User: <ERR_CODE, errorMessage>
   end
+```
+
+## Bookmark
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
 
   User ->>UserInterface: bookmarkPost(post_id)
   UserInterface->>Database: bookmarkPost(user_id, post_id)
@@ -61,6 +94,7 @@ sequenceDiagram
 
 # Comment (Create/Delete/Like)
 
+## Create
 ```mermaid
 sequenceDiagram
   actor User
@@ -76,6 +110,14 @@ sequenceDiagram
     Database-->>UserInterface: <ERR_CODE>
     UserInterface-->>User: <ERR_CODE, errorMessage>
   end
+```
+
+## Delete
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
 
   User->>UserInterface: deleteComment(post_id, comment_id)
   UserInterface->>Database: deleteComment(post_id, comment_id)
@@ -86,12 +128,106 @@ sequenceDiagram
     Database-->>UserInterface: <ERR_CODE>
     UserInterface-->>User: <ERR_CODE, errorMessage>
   end
-  
+ ```
+## Like
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
   User ->>UserInterface: likeComment(post_id, comment_id, value)
   UserInterface->>Database: likeComment(user_id, post_id, comment_id, value)
   alt Success
    Database-->>UserInterface: <OK, comment_likes>
    UserInterface-->>User: displayCommentLikes(post_id, comment_id)
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+
+# Feed
+
+## View Latest
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant FeedController
+  participant Database
+
+  User ->>UserInterface: viewLatest(user_id)
+  UserInterface->>FeedController: fetchLatest(user_id)
+  FeedController->>Database: fetchLatest(user_id)
+  alt Success
+   Database-->>FeedController: <OK, latest>
+   FeedController-->>UserInterface: <latest>
+   UserInterface-->>User: displayLatestFeed(latest)
+  else Failure
+   Database-->>FeedController: <ERR_CODE>
+   FeedController-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+## View Following
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant FeedController
+  participant Database
+
+  User ->>UserInterface: viewFollowing(user_id)
+  UserInterface->>FeedController: fetchFollowing(user_id)
+  FeedController->>Database: fetchFollowing(user_id)
+  alt Success
+   Database-->>FeedController: <OK, following>
+   FeedController-->>UserInterface: <following>
+   UserInterface-->>User: displayFollowingFeed(following)
+  else Failure
+   Database-->>FeedController: <ERR_CODE>
+   FeedController-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+
+# Community
+
+## Subscribe
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User ->>UserInterface: subscribeCommunity(user_id, community_id)
+  UserInterface->>Database: addSubscriber(user_id, community_id)
+  alt Success
+   Database-->>UserInterface: <OK>
+   UserInterface-->>User: Subscribed to community successfully.
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+
+## Unsubscribe
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User ->>UserInterface: unsubscribeCommunity(user_id, community_id)
+  UserInterface->>Database: removeSubscriber(user_id, community_id)
+  alt Success
+   Database-->>UserInterface: <OK>
+   UserInterface-->>User: Unsubscribed from community successfully.
   else Failure
    Database-->>UserInterface: <ERR_CODE>
    UserInterface-->>User: <ERR_CODE, errorMessage>

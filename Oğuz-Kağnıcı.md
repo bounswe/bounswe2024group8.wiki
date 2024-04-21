@@ -52,3 +52,37 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 
 </details>
+<details>
+  <summary><i>Week 5</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Created Mockups with @erselcanakcili |    3h |      Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Mockups) | [#45](https://github.com/bounswe/bounswe2024group8/issues/45)|
+</details>
+
+<details>
+  <summary><i>Week 6</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Revised Mockups and added missing features   |    2h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Mockups) |     None  |
+|    Added Summary and Evaluation of Tools and Processes sections to Milestone 1 Report   |    2h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)|  [#60](https://github.com/bounswe/bounswe2024group8/issues/60) and [#61](https://github.com/bounswe/bounswe2024group8/issues/61)  |
+
+</details>
+
+<details>
+  <summary><i>Week 9</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Added mobile mockups and matched mockups with scenarios  |    3h |      Updated [the page](https://github.com/bounswe/bounswe2024group8/wiki/Mockups) |     [#65](https://github.com/bounswe/bounswe2024group8/issues/65)|
+</details>
+
+<details>
+  <summary><i>Week 10</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Started creating sequence diagrams  |    4h |      Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams-Draft) |     [#70](https://github.com/bounswe/bounswe2024group8/issues/70)|
+</details>
+

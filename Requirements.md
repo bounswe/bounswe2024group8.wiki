@@ -70,6 +70,12 @@
         * 1.1.6.2.3 People who follow the user and the people the user follows.
         * 1.1.6.2.4 User's latest posts and comments.
 
+* 1.1.7 Searching
+
+    * 1.1.7.1 Users shall be able to search by semantic search.
+    * 1.1.7.2 Users shall be able to sort and filter posts with certain criteria.
+    * 1.1.7.3 Users shall be able to use Wikidata API to add tags to posts.
+
 ### 1.2 System Requirements
 
 * 1.2.1 Communities

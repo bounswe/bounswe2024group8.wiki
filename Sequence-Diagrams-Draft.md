@@ -1,4 +1,4 @@
-# Post (Create/Delete/View/Like/Bookmark)
+# Post
 
 ## Create
 ```mermaid
@@ -92,7 +92,7 @@ sequenceDiagram
 
 ```
 
-# Comment (Create/Delete/Like)
+# Comment
 
 ## Create
 ```mermaid
@@ -234,3 +234,44 @@ sequenceDiagram
   end
  
 ```
+
+# User Interactions
+
+## View User
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User ->>UserInterface: viewProfile(user_id)
+  UserInterface->>Database: fetchProfile(user_id)
+  alt Success
+   Database-->>UserInterface: <OK, details, posts, comments>
+   UserInterface-->>User: displayProfile(details, posts, comments)
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+
+## Follow User
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User ->>UserInterface: followUser(user_id)
+  UserInterface->>Database: followUser(user_id)
+  alt Success
+   Database-->>UserInterface: <OK, follower_count>
+   UserInterface-->>User: displayFollowers(follower_count)
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+

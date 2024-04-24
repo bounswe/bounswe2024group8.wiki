@@ -263,8 +263,8 @@ sequenceDiagram
   participant UserInterface
   participant Database
 
-  User ->>UserInterface: followUser(user_id)
-  UserInterface->>Database: followUser(user_id)
+  User ->>UserInterface: followUser(user_id, value)
+  UserInterface->>Database: followUser(user_id, value)
   alt Success
    Database-->>UserInterface: <OK, follower_count>
    UserInterface-->>User: displayFollowers(follower_count)
@@ -275,3 +275,42 @@ sequenceDiagram
  
 ```
 
+# Account
+
+## View Own Profile
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User ->>UserInterface: viewOwnProfile(user_id)
+  UserInterface->>Database: fetchOwnProfile(user_id)
+  alt Success
+   Database-->>UserInterface: <OK, details, posts, comments>
+   UserInterface-->>User: displayProfile(details, posts, comments)
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```
+
+## Edit Profile
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User ->>UserInterface: updateAttribute(user_id, attribute)
+  UserInterface->>Database: updateAttribute(user_id, attribute)
+  alt Success
+   Database-->>UserInterface: <OK, attribute>
+   UserInterface-->>User: displayAttribute(attribute)
+  else Failure
+   Database-->>UserInterface: <ERR_CODE>
+   UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+ 
+```

@@ -25,6 +25,7 @@
 - [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
 
 ## 📝Meeting Notes
+- [Meeting Notes 9 ‐ Apr 25th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-9%E2%80%90-Apr-25th)
 - [Meeting Notes 8 ‐ Apr 21st](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-8%E2%80%90-Apr-21st)
 - [Meeting Notes 7 ‐ Mar 12st](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-7-%E2%80%90-Apr-12nd)
 - [Meeting Notes 6 ‐ Mar 14th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-6-%E2%80%90-Mar-14th)

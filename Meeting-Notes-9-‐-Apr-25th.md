@@ -38,6 +38,7 @@
 | 1| Researching and learning required concepts for the product. (Frontend) | Ersel Çanakçılı & Dağhan Erdönmez|
 | 2| Research about Spring Boot authorization | Oğuz Kağnıcı |
 | 3| Mobile initialization | Onur Çerli & Eren Dönmez |
+| 4| Discord Channel Reorganization| Oğuz Kağnıcı |
 
 
 

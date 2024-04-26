@@ -314,3 +314,32 @@ sequenceDiagram
   end
  
 ```
+
+# Search
+```mermaid
+sequenceDiagram
+    participant User
+    participant UserInterface
+    participant WikidataAPI
+    participant Database
+    
+
+    User->>UserInterface: search(query)
+    UserInterface->>WikidataAPI: fetchKeywords(query)
+
+    alt Keywords
+     WikidataAPI-->>Database: searchDatabase(query, keywords)
+    else No Keywords
+     WikidataAPI-->>Database: searchDatabase(query)
+    end
+   
+    alt Success
+     Database-->>UserInterface: <OK, results>
+     UserInterface-->>User: displayResults(results)
+    else Failure
+     Database-->>UserInterface: <ERR_CODE>
+     UserInterface-->>User: <ERR_CODE, message>
+    end
+
+```
+

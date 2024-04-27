@@ -343,3 +343,4 @@ sequenceDiagram
 
 ```
 
+_Prepared By Oğuz Kağnıcı_

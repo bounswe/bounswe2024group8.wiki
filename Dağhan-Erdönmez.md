@@ -77,10 +77,32 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 </details>
 
 <details>
-  <summary><i>Week n</i></summary>
+  <summary><i>Week 8</i></summary>
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|    Creating Class Diagram  | 2.5h | We have created a Class Diagram that open for improvements | [#67](https://github.com/bounswe/bounswe2024group8/issues/67)
+|    Creating Class Diagram  | 2.5h | We have created a Class Diagram that open for improvements | [#67](https://github.com/bounswe/bounswe2024group8/issues/67) | 
+| Watching [React Tutorial](https://www.youtube.com/watch?v=CgkZ7MvWUAA&pp=ygUOcmVhY3QgdHV0b3JpYWw%3D) + Practice | 8h | I have learned basic React skills and understood its philosophy enough to start the project | [#63](https://github.com/bounswe/bounswe2024group8/issues/63)|
+
+</details>
+
+<details>
+  <summary><i>Week 9</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Creating Class Diagram  | 2.5h | We have created a Class Diagram that is open for improvements | [#67](https://github.com/bounswe/bounswe2024group8/issues/67)|
+| Watching a [React Tutorial](https://www.youtube.com/watch?v=SqcY0GlETPk&t=454s&pp=ygUOcmVhY3QgdHV0b3JpYWw%3D) | 2.5h | I felt I lacked some understanding so that cleared things up for me | [#63](https://github.com/bounswe/bounswe2024group8/issues/63) | 
+
+</details>
+
+<details>
+  <summary><i>Week 10</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Setup the frontend project and merge | 35 min | @erselcanakcili and I have a frontend project to work on | [#78](https://github.com/bounswe/bounswe2024group8/issues/78) |
+| Create the basic roughcast of the Home Page | 7h | Home Page is ready as a draft and ready to work on its details | [#81](https://github.com/bounswe/bounswe2024group8/issues/81) |
+| Create dummy content and users for visualization | 40 min | We now have a much better vision of what the webpage will look like | [#85](https://github.com/bounswe/bounswe2024group8/issues/85)
 
 </details>

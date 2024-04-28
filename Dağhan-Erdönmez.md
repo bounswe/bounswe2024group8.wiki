@@ -29,7 +29,9 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |  Setup the frontend project and merge | 35 min | @erselcanakcili and I have a frontend project to work on | [#78](https://github.com/bounswe/bounswe2024group8/issues/78) |
 | Create the basic roughcast of the Home Page | 7h | Home Page is ready as a draft and ready to work on its details | [#81](https://github.com/bounswe/bounswe2024group8/issues/81) |
-| Create dummy content and users for visualization | 40 min | We now have a much better vision of what the webpage will look like | [#85](https://github.com/bounswe/bounswe2024group8/issues/85)
+| Create dummy content and users for visualization | 40 min | We now have a much better vision of what the webpage will look like | [#85](https://github.com/bounswe/bounswe2024group8/issues/85)|
+| Edit navbar of the web app | 70 min | Navigation Bar is updated with new icons and design changes | [#91](https://github.com/bounswe/bounswe2024group8/issues/91)|
+| Create a great style for post actions | 50 min | Posts have reactive icons below them | [#92](https://github.com/bounswe/bounswe2024group8/issues/92) | 
 
 </details>
 

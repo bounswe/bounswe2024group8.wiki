@@ -32,6 +32,7 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 | Create dummy content and users for visualization | 40 min | We now have a much better vision of what the webpage will look like | [#85](https://github.com/bounswe/bounswe2024group8/issues/85)|
 | Edit navbar of the web app | 70 min | Navigation Bar is updated with new icons and design changes | [#91](https://github.com/bounswe/bounswe2024group8/issues/91)|
 | Create a great style for post actions | 50 min | Posts have reactive icons below them | [#92](https://github.com/bounswe/bounswe2024group8/issues/92) | 
+| Code merge and conflict resolution | 1.5h | Merged two frontend branches, resolved their conflicts and debugged errors | [#93](https://github.com/bounswe/bounswe2024group8/issues/93) |
 
 </details>
 

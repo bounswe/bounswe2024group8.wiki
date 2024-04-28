@@ -49,7 +49,7 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
  <summary><i>Week 8</i></summary>
 
 |       Task Name      | Duration |        Result        | Issue of the task |
-|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:| 
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 | Watching [React Tutorial](https://www.youtube.com/watch?v=CgkZ7MvWUAA&pp=ygUOcmVhY3QgdHV0b3JpYWw%3D) + Practice | 8h | I have learned basic React skills and understood its philosophy enough to start the project | [#63](https://github.com/bounswe/bounswe2024group8/issues/63)|
 
 </details>

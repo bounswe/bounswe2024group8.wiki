@@ -86,3 +86,12 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 |    Started creating sequence diagrams  |    4h |      Created [the page](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams-Draft) |     [#70](https://github.com/bounswe/bounswe2024group8/issues/70)|
 </details>
 
+<details>
+  <summary><i>Week 11</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Finalized sequence diagrams  |    1h |      Edited [the page](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams-Draft) |     [#70](https://github.com/bounswe/bounswe2024group8/issues/70)|
+|    Implemented Wikidata and Post Services For Backend|     5h| Created [the branch](https://github.com/bounswe/bounswe2024group8/pull/111) | [#98](https://github.com/bounswe/bounswe2024group8/issues/98)
+</details>
+

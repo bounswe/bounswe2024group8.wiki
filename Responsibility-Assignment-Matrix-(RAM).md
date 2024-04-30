@@ -34,9 +34,9 @@ Legend:
 |Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | 🟡     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Customer Milestone 1 Report|    🔴    |    ⬜    |     🟡     |    ⬜    | 🟡     |    🟡      |    ⬜      |    ⬜      |    🟡      |
 |Creating Class Diagram|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟡     |    🟡      |    ⬜      |    ⬜      |    🔴      |
-|Create Use Case Diagram|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Creating Sequence Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
-|Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Create Use Case Diagram|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Sequence Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    🔵      |
+|Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Login,Registration, And Home Pages For Mobile|    ⬜    |    ⬜    |     🔵     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Login,Registration, And Home  Pages For Web|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
 |Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
@@ -44,6 +44,6 @@ Legend:
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
 |Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
-|Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    |   🟡  |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
-|Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
-|Deploy Frontend|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    |   🟢  |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
+|Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Deploy Frontend|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔴      |

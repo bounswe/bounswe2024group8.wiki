@@ -33,7 +33,7 @@ Legend:
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴      |    🔵      |
 |Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | 🟡     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
 |Creating Customer Milestone 1 Report|    🔴    |    ⬜    |     🟡     |    🟡    | 🟡     |    🟡      |    🟡      |    🟡      |    🟡      |
-|Creating Class Diagram|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟡     |    🟡      |    🔵      |    ⬜      |    🔴      |
+|Creating Class Diagram|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    🟡      |    🔵      |    ⬜      |    🔴      |
 |Create Use Case Diagram|    ⬜    |    ⬜    |     ⬜     |    🔴    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    🔴      |    ⬜      |    🔵      |
 |Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    🟡      |    🟡      |    🔴      |

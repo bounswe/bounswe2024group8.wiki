@@ -26,20 +26,20 @@ Legend:
 |Creating Meeting Notes Template|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Research Related To Upcoming Project|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🟡      |
 |Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
-|Create Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🔴      |
+|Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🔴      |
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡      |    ⬜      |    ⬜      |    🔵      |
 |Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
-|Create a Project|    ⬜    |    ⬜    |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Creating Customer Milestone 1 Report|    ⬜    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🟡      |
-|Creating Class Diagram|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🔴      |
+|Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Customer Milestone 1 Report|    🔴    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🟡      |
+|Creating Class Diagram|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🔴      |
 |Create Use Case Diagram|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
 |Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Login,Registration, And Home Pages For Mobile|    ⬜    |    ⬜    |     🔵     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Login,Registration, And Home  Pages For Web|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
-|Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
-|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
+|Login,Registration, And Home  Pages For Web|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
+|Implement Wikidata Service|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
+|Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
 |Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
 |Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
-|Deploy Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Deploy Frontend|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |

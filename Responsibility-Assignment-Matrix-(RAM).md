@@ -25,7 +25,7 @@ Legend:
 |Create Research Page About a Github Repo|    🟡    |    ⬜    |     🟡     |    🟡    |  🟡    |   🟡      |    🟡      |    🟡      |    🟡      |
 |Creating Meeting Notes Template|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  ⬜    |     🟡      |    ⬜      |    ⬜      |    ⬜      |
 |Research Related To Upcoming Project|    🟡    |    ⬜    |     🟡     |    🟡    | ⬜    |     🟡      |    🟡      |    🟡      |    🟡      |
-|Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  🟡    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
+|Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  ⬜    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
 |Specify Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🔴      |
 |Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🟡      |
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |   🟡      |    🔴      |    ⬜      |    🔵      |

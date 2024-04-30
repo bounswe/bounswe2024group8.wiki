@@ -41,7 +41,7 @@ Legend:
 |Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Wikidata Service|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
+|Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
 |Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
 |Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    |   🟡  |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
 |Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    🔴      |

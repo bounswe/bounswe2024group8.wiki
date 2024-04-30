@@ -26,7 +26,8 @@ Legend:
 |Creating Meeting Notes Template|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🔴    |     🟡      |    ⬜      |    ⬜      |    ⬜      |
 |Research Related To Upcoming Project|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |     🟡      |    ⬜      |    ⬜      |    🟡      |
 |Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  🟡    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
-|Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🔴      |
+|Specify Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🔴      |
+|Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🟡      |
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |   🟡      |    ⬜      |    ⬜      |    🔵      |
 |Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢   |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔵      |

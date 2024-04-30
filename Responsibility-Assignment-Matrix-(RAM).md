@@ -44,6 +44,6 @@ Legend:
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |
 |Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
 |Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    🟡    | ⬜    |    🟡      |    ⬜      |    🟡      |    ⬜      |
-|Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    |   🟢  |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
-|Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
-|Deploy Frontend|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
+|Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Deploy Frontend|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |

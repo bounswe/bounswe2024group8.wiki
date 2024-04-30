@@ -33,3 +33,13 @@ You can contact me at edonmez2001@gmail.com.
 
 ### Week 6
 - Wrote the challenges section in the Milestone 1 Report.
+
+### Week 9
+- Created a wiki page that contains information about Git, and some useful Git commands
+- Created a use case diagram for the project
+
+### Week 10
+- Followed a React Native tutorial to learn more about the framework
+- Added a main menu to the mobile app
+- Added a dropdown menu in the registration page of the mobile app to allow the user to choose their team
+- Integrated the mobile app with the deployed backend

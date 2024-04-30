@@ -31,7 +31,7 @@ Legend:
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡      |    🔴      |    ⬜      |    🔵      |
 |Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    🟡    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    🟡      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴      |    🔵      |
-|Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | 🟡     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
+|Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
 |Creating Customer Milestone 1 Report|    🔴    |    ⬜    |     🟡     |    🟡    | 🟡     |    🟡      |    🟡      |    🟡      |    🟡      |
 |Creating Class Diagram|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    🟡      |    🔵      |    ⬜      |    🔴      |
 |Create Use Case Diagram|    ⬜    |    ⬜    |     ⬜     |    🔴    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |

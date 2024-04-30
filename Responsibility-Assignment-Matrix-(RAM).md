@@ -10,36 +10,36 @@ Legend:
 |MEETINGS|       |        |         |        |    |         |        |         |         |
 |Meeting#1|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢     |    ⬜      |    ⬜      |    🟢      |
 |Meeting#2|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
-|Meeting#3|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🟢      |
-|Meeting#4|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢     |    ⬜      |    ⬜      |    🟢      |
+|Meeting#3|    🟢    |    ⬜    |     🟢     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🟢      |
+|Meeting#4|    🟢    |    ⬜    |     🟢     |    ⬜    | ⬜    |    🟢     |    ⬜      |    ⬜      |    🟢      |
 |Meeting#5|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
-|Meeting#6|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
+|Meeting#6|    🟢    |    ⬜    |     🟢     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
 |Meeting#7|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟢      |    ⬜      |    ⬜      |    🟢      |
-|Meeting#8|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
-|Meeting#9|    🟢    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
+|Meeting#8|    ⬜    |    ⬜    |     🟢     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
+|Meeting#9|    🟢    |    ⬜    |     🟢     |    ⬜    | ⬜    |    🟢      |    ⬜      |    ⬜      |    🟢      |
 |TASKS|       |        |         |        |    |         |        |         |         |
-|Modify labels to enhance issue management|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🟡      |
+|Modify labels to enhance issue management|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🟡      |
 |Create template page for meeting plan|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create a Custom Sidebar For The Wiki|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create a Personal Introduction Page|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🟡      |
-|Create Research Page About a Github Repo|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡      |    ⬜      |    ⬜      |    🟡      |
+|Create a Personal Introduction Page|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🟡      |
+|Create Research Page About a Github Repo|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |   🟡      |    ⬜      |    ⬜      |    🟡      |
 |Creating Meeting Notes Template|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Research Related To Upcoming Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🟡      |
+|Research Related To Upcoming Project|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🟡      |
 |Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
 |Create Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🔴      |
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡      |    ⬜      |    ⬜      |    🔵      |
 |Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
-|Create a Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Creating Customer Milestone 1 Report|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🟡      |
+|Create a Project|    ⬜    |    ⬜    |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Customer Milestone 1 Report|    ⬜    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🟡      |
 |Creating Class Diagram|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    🔴      |
 |Create Use Case Diagram|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
 |Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
-|Login,Registration, And Home Pages For Mobile|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Login,Registration, And Home Pages For Mobile|    ⬜    |    ⬜    |     🔵     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Login,Registration, And Home  Pages For Web|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
 |Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
-|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
+|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
 |Dockerize The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      | 
 |Deploy Backend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Deploy Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |

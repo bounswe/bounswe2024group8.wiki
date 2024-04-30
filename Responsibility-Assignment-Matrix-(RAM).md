@@ -23,7 +23,7 @@ Legend:
 |Create a Custom Sidebar For The Wiki|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create a Personal Introduction Page|    🟡    |    ⬜    |     🟡     |    🟡    |  🟡    |   🟡     |    🟡      |    🟡      |    🟡      |
 |Create Research Page About a Github Repo|    🟡    |    ⬜    |     🟡     |    🟡    |  🟡    |   🟡      |    🟡      |    🟡      |    🟡      |
-|Creating Meeting Notes Template|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🔴    |     🟡      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Meeting Notes Template|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  ⬜    |     🟡      |    ⬜      |    ⬜      |    ⬜      |
 |Research Related To Upcoming Project|    🟡    |    ⬜    |     🟡     |    🟡    | ⬜    |     🟡      |    🟡      |    🟡      |    🟡      |
 |Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  🟡    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
 |Specify Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🔴      |

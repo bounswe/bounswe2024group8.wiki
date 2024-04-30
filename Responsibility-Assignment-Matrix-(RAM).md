@@ -29,7 +29,7 @@ Legend:
 |Specify Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🔴      |
 |Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    ⬜      |    🟡      |
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |   🟡      |    ⬜      |    ⬜      |    🔵      |
-|Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢   |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢   |    ⬜      |    ⬜      |    ⬜      |    🟡      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    ⬜      |    ⬜      |    🔵      |
 |Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | 🟡     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Customer Milestone 1 Report|    🔴    |    ⬜    |     🟡     |    ⬜    | 🟡     |    🟡      |    ⬜      |    ⬜      |    🟡      |

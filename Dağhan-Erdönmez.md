@@ -34,6 +34,9 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 | Create a great style for post actions | 50 min | Posts have reactive icons below them | [#92](https://github.com/bounswe/bounswe2024group8/issues/92) | 
 | Code merge and conflict resolution | 1.5h | Merged two frontend branches, resolved their conflicts and debugged errors | [#93](https://github.com/bounswe/bounswe2024group8/issues/93) |
 |Login and Sign Up pages CSS overhaul | 2h | Login and Sign Up pages have a new look. Also some components are updated and redesigned | [#95](https://github.com/bounswe/bounswe2024group8/issues/95) | 
+|Debugging and merging branches | 2.5h | Successful merge of the branches with conflicts resolved. | [#124](https://github.com/bounswe/bounswe2024group8/issues/124) | 
+| Implementing Wikidata Search in Frontend | 5h | Wikidata search requests and response handling is implemented | [#125](https://github.com/bounswe/bounswe2024group8/issues/125), [#126](https://github.com/bounswe/bounswe2024group8/issues/126) ,[#127](https://github.com/bounswe/bounswe2024group8/issues/127) | 
+| Fixing search result page bugs | 1.5h | Most of the bugs are debugged and only some edge cases remain broken | [#132](https://github.com/bounswe/bounswe2024group8/issues/132)
 
 
 </details>

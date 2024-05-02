@@ -12,6 +12,7 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams-Draft)
 - [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
 - [RAM](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM))
+- [Milestone 2 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)
 
 
 ## 🔍Research

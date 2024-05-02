@@ -51,4 +51,16 @@ TODO
 
 # 2 Contributions by Team Members
 
-TODO (each member should have their own subsection, subsections should be sorted by last name)
+| Member | Contribution |
+|----------|----------|
+| [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)  |  |
+| [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)   | |
+| [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot)   | |
+| [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez) | |
+|  [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)| |
+| [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)   | |
+| [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)   |Throughout the period between First and Second Milestone, I initially started by updating [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups) and adding Mobile ones based on the TA feedback. I also matched mockups with scenarios, which was also mentioned in the TA feedback (Corresponding Issue: [#65](https://github.com/bounswe/bounswe2024group8/issues/65)). Then, I created [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams-Draft), while maintaining the correspondence between other diagrams and our design decisions(Corresponding Issue: [#70](https://github.com/bounswe/bounswe2024group8/issues/70)). Afterwards, I was assigned to backend team for the implementation of the project. Therefore I have started learning more about Wikidata, SPARQL and Spring Boot (Corresponding Issue: [#75](https://github.com/bounswe/bounswe2024group8/issues/75)). We have then started implementing the backend of the project with [Yekta](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul) (Corresponding Issue: [#72](https://github.com/bounswe/bounswe2024group8/issues/72)). I have written Wikidata and Post service classes and created Feed, Create Post and Search endpoints (Corresponding Issue: [#98](https://github.com/bounswe/bounswe2024group8/issues/98)). I have than written a [README](https://github.com/bounswe/bounswe2024group8/blob/dev/application/README.md) about how to build and deploy our app (Corresponding Issue: [#137](https://github.com/bounswe/bounswe2024group8/issues/137)). I was also among the presentation team during the demo session. I have provided an overview of our app and I have briefly explained our backend and container structure for the current version. I finally created the [tagged release](https://github.com/bounswe/bounswe2024group8/releases/tag/Group8-Practice-App-Release-v0.1) and filled out the remaining tasks in our [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM)). I have attended all 9 scheduled meetings and many other spontaneous online and offline meetings during the implementation process.|
+| [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)   | |
+|[Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)   | |
+
+

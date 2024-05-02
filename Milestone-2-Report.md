@@ -22,7 +22,7 @@ The backend is deployed at https://fanatic-backend-bjbpof6jaq-oa.a.run.app/, and
 
 ### 1.3.1 Instructions for building and deploying the application using Docker
 
-TODO
+We have created a README file as a guide for building and deploying the application that can be seen [here](https://github.com/bounswe/bounswe2024group8/blob/dev/application/README.md).
 
 ## 1.4 Internal links to the design diagrams
 
@@ -43,11 +43,21 @@ TODO
 TODO
 
 ## 1.8 Challenges encountered and strategies used to address them
+
+
 ### Front-end
 
 ### Back-end
 
 ### Mobile
+
+### Deployment
+
+Dockerization and deployment process was a challenging part of our implementation journey, as almost no one in our group had significant experience regarding those. We initially had difficulty in dividing the app in containers, since we were running Postgres database server client directly on our computers instead of an individual container. Then, after forming the container structure, we have encountered several problems during the deployment phase. We had a lot of trouble while trying to sign up to DigitalOcean due to credit card errors. Finally, after switching to GCP, we had minor problems regarding the request addresses. We solved these aforementioned problems by patiently learning about deployment practices and trying them.
+
+### Overall Difficulties
+
+By far, the most challenging difficulty we have faced is to synchronize and communicate. This problem created major inefficiencies during our implementation period, as all teams had to revise their implementations after facing inconsistencies between different layers and timing problems. We also had to modify our previous designs and ideas due to lack of detail, since it became quickly noticeable during the implementation. We have addressed these problems by arranging more meetings and communicating more instead of trying to overcome problems by ourselves. The other critical difficulty we had to overcome was to use git properly. Due to some erroneous commits and pull requests, we had to rollback 19 commits and do some of our work once again. We have also wasted time by trying to properly construct gitignore file, since we have accidentally uploaded unexpected files to our codebase. We again overcame this problem by increasing our communication when committing or merging our work.
 
 # 2 Contributions by Team Members
 

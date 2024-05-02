@@ -43,8 +43,11 @@ TODO
 TODO
 
 ## 1.8 Challenges encountered and strategies used to address them
+### Front-end
 
-TODO
+### Back-end
+
+### Mobile
 
 # 2 Contributions by Team Members
 

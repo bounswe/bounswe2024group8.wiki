@@ -73,6 +73,8 @@ Overall we are satisfied with our practices and choices of apps and it is safe t
 
 ### 1.8.1 Front-end
 
+At first glance, we thought that creating few pages with React can't be hard even if we don't have a significant experience in the web development. When we started implementing our login, sign up and, home pages realized that our css files can affect other pages even if we don't import them in that page. Another challenge we faced was synchronization. Since we develop our pages concurrently, changes in the other pages was not known until they're reflected in our repository. So we tackled that issue by constantly communicating. 
+
 ### 1.8.2 Back-end
 
 ### 1.8.3 Mobile

@@ -124,5 +124,6 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |    Deployed backend, frontend and database to GCP    |    4h |    Deployed links: [1](https://frontend-bjbpof6jaq-oa.a.run.app/) [2](https://fanatic-backend-bjbpof6jaq-oa.a.run.app/)   |     [#136](https://github.com/bounswe/bounswe2024group8/issues/136)|
 |    Help frontend to run backend and use Postman    |    1h |    Took a brief meeting with some of them and explained them the use of Postman and Spring boot  |     None|
 |    Wrote the backend challenges part in MS2 Report    |    1h |    Added needed parts to [Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)   |     [#142](https://github.com/bounswe/bounswe2024group8/issues/142)|
+|    Helped Oguz to write documentation of deployment and dockerization    |    0.5h |    Resulted in [file](https://github.com/bounswe/bounswe2024group8/blob/dev/application/README.md)   |     None |
 
 </details>

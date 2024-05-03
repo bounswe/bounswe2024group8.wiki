@@ -122,5 +122,6 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |    Created Docker compose and Dockerfiles for backend, frontend and database    |    4h |    Created [docker-compose](https://github.com/bounswe/bounswe2024group8/blob/dev/application/docker-compose.yml) and other Dockerfiles [1](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/Dockerfile) [2](https://github.com/bounswe/bounswe2024group8/blob/dev/application/frontend/Dockerfile)  |     [#135](https://github.com/bounswe/bounswe2024group8/issues/135)|
 |    Deployed backend, frontend and database to GCP    |    4h |    Deployed links: [1](https://frontend-bjbpof6jaq-oa.a.run.app/) [2](https://fanatic-backend-bjbpof6jaq-oa.a.run.app/)   |     [#136](https://github.com/bounswe/bounswe2024group8/issues/136)|
+|    Wrote the backend challenges part in MS2 Report    |    1h |    Added needed parts to [Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)   |     [#142](https://github.com/bounswe/bounswe2024group8/issues/142)|
 
 </details>

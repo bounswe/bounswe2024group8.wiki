@@ -86,3 +86,41 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |    I have added personal contributions to the Milestone Report | 1h |Edited the [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)   |  [#54](https://github.com/bounswe/bounswe2024group8/issues/54)|
 |    Reviewed and edited the Roadmap | 0.5h | Edited the [Project roadmap](https://github.com/orgs/bounswe/projects/58/views/3)   |  [#53](https://github.com/bounswe/bounswe2024group8/issues/53)|
 </details>
+
+<details>
+  <summary><i>Week 9</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Lead and took part in creating the Class Diagrams    |    2h |      Created the [diagram](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams) |     [#67](https://github.com/bounswe/bounswe2024group8/issues/67)|
+</details>
+
+<details>
+  <summary><i>Week 10</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Refactored the Requirements in accordance with the feedback    |    0.5h |      Refactored the [page](https://github.com/bounswe/bounswe2024group8/wiki/Requirements) |     [#71](https://github.com/bounswe/bounswe2024group8/issues/71)|
+</details>
+
+<details>
+  <summary><i>Week 11</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Added Authorization and Authentication to backend    |    4h |      Created the [components](https://github.com/bounswe/bounswe2024group8/tree/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/config) |     [#99](https://github.com/bounswe/bounswe2024group8/issues/99)|
+|    Refactored the backend folder structure with new features    |    3h |      Refactored the backend code |     [#100](https://github.com/bounswe/bounswe2024group8/issues/100)|
+|    Applied Dependency Injection in backend structure    |    1h |      Refactored the backend code |     [#101](https://github.com/bounswe/bounswe2024group8/issues/101)|
+|    Implemented Post and User Models to backend with service, controller and repository layers    |    3h |      Added Models [User](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/model/User.java), [Post](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/model/Post.java) |     [#102](https://github.com/bounswe/bounswe2024group8/issues/102)|
+|    Added Global Exception Handling to backend to gracefully handle the exceptions    |    3h |      Added needed [configs](https://github.com/bounswe/bounswe2024group8/tree/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/exception) |     [#114](https://github.com/bounswe/bounswe2024group8/issues/114)|
+</details>
+
+<details>
+  <summary><i>Week 12</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Created Docker compose and Dockerfiles for backend, frontend and database    |    4h |    Created [docker-compose](https://github.com/bounswe/bounswe2024group8/blob/dev/application/docker-compose.yml) and other Dockerfiles [1](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/Dockerfile) [2](https://github.com/bounswe/bounswe2024group8/blob/dev/application/frontend/Dockerfile)  |     [#135](https://github.com/bounswe/bounswe2024group8/issues/135)|
+|    Deployed backend, frontend and database to GCP    |    4h |    Deployed links: [1](https://frontend-bjbpof6jaq-oa.a.run.app/) [2](https://fanatic-backend-bjbpof6jaq-oa.a.run.app/)   |     [#136](https://github.com/bounswe/bounswe2024group8/issues/136)|
+
+</details>

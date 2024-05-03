@@ -55,3 +55,22 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |  Make some research on writing scenarios for a project | 1h |  Made some research on what user scenarios should be like|
 | Create user scenarios | 2h | Created the [scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios) page and added 5 scenarios  |
 </details>
+
+<details>
+<summary><i>Week 9</i></summary>
+
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+|  Make some research on and learn react native | 10h | watched some tutorials, set up the environment to develop apps, the created example projects to try myself |
+| implement login and signup screens for mobile app | 6h | initialized the project, created the login and signup screens, tested the design for a few different devices, also made some research throughout this such as how to navigate between screens |
+</details>
+
+<details>
+<summary><i>Week 10</i></summary>
+
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+| integrate with backend | 10h | set up postgresql(it took a lot of time due to an error in installation), implemented the api communication with the backend for login and signup screens using axios, ran the backend app on local and first tested it with postman and then with the mobile app |
+| implement a feed screen to show posts and to let the user make a search | 10h | worked on the design of the feed page first, then added a post component for posts, then made some search on what component to use for showing posts and scrolling on the feed page, found flatlist useful for that and implemented the feed screen |
+</details>
+

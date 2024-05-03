@@ -61,7 +61,7 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 
 |     Task Name     | Duration |         Result         |
 |:-----------------:|:--------:|:----------------------:|
-|  Make some research on and learn react native | 10h | watched some tutorials, set up the environment to develop apps, the created example projects to try myself |
+|  Make some research on and learn react native | 10h | watched some tutorials, set up the environment to develop apps, then, created example projects to try myself |
 | implement login and signup screens for mobile app | 6h | initialized the project, created the login and signup screens, tested the design for a few different devices, also made some research throughout this such as how to navigate between screens |
 </details>
 

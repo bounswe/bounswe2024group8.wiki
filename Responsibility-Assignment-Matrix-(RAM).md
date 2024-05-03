@@ -39,7 +39,7 @@ Legend:
 |Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    🟡      |    🟡      |    🔴      |
 |Login,Registration, And Home Pages For Mobile|    ⬜    |    ⬜    |     🔵     |    🟡    | ⬜    |    ⬜      |    ⬜      |    🔴      |    ⬜      |
 |Login,Registration, And Home  Pages For Web|    🔴    |    🟡     |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
-|Semantic Search Implementation for Web|    🔴    |    🟡     |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
+|Semantic Search Implementation for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
 |Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |

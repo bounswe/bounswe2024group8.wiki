@@ -95,3 +95,13 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 |    Implemented Wikidata and Post Services For Backend|     5h| Created [the branch](https://github.com/bounswe/bounswe2024group8/pull/111) | [#98](https://github.com/bounswe/bounswe2024group8/issues/98)
 </details>
 
+
+<details>
+  <summary><i>Week 12</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|    Written a README on deployment and build    |    1h |    Created [file](https://github.com/bounswe/bounswe2024group8/blob/dev/application/README.md)  |     [#137](https://github.com/bounswe/bounswe2024group8/issues/137)|
+|    Wrote the tool evaluation part in MS2 Report    |    1h |    Added needed parts to [Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)   |     [#139](https://github.com/bounswe/bounswe2024group8/issues/139)|
+
+</details>

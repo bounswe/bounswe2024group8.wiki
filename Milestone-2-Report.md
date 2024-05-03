@@ -36,7 +36,9 @@ The GitHub Project Board can be found [here](https://github.com/orgs/bounswe/pro
 
 ## 1.6 Links to meeting notes specifically pertaining to the practice application
 
-TODO
+- [Meeting Notes 7](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-7-%E2%80%90-Apr-12nd) (Apr 12)
+- [Meeting Notes 8](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-8%E2%80%90-Apr-21st) (Apr 21)
+- [Meeting Notes 9](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-9-%E2%80%90-Apr-25th) (Apr 25)
 
 ## 1.7 Lessons learned from the evaluation of tools and processes used for team management
 

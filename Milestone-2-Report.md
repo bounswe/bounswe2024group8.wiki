@@ -8,7 +8,7 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 
 ### 1.1.2 Status
 
-TODO
+Currently, the design and initial implementation phases of the project have been completed. The class, use-case, and sequence diagrams have been prepared. Both the backend and the frontend have been deployed (at the URLs found in section 1.3). The web app has the login, registration, post creation, and semantic search features implemented. The mobile app has the login and registration features implemented.
 
 ## 1.2 URL to the GitHub code repository and the specific release tag
 

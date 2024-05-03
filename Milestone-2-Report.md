@@ -78,6 +78,15 @@ Overall we are satisfied with our practices and choices of apps and it is safe t
 At first glance, we thought that creating few pages with React can't be hard even if we don't have a significant experience in the web development. When we started implementing our login, sign up and, home pages realized that our css files can affect other pages even if we don't import them in that page. Another challenge we faced was synchronization. Since we develop our pages concurrently, changes in the other pages was not known until they're reflected in our repository. So we tackled that issue by constantly communicating. 
 
 ### 1.8.2 Back-end
+In the development of our backend using Spring Boot, our team faced several significant challenges due to varying levels of experience with the framework and backend development in general and lack of communication.
+   * **Learning Curve with Spring Boot:**
+Given that most team members were new to Spring Boot, initially progressing with the framework's complexities was difficult. To handle this, Yekta, who had substantial experience with Spring Boot, took the lead in preparing the basic code structure and skeleton. This approach not only accelerate our initial development phase but also created a reference framework that enabled other team members to learn and contribute more effectively by example.
+   * **Inadequate Initial .gitignore Configuration:**
+We initially overlooked the proper configuration of the .gitignore file for our backend environment. This oversight led to issues with repository management, as unnecessary files were being tracked and updated. The team had to revert commits and restructure our repository management strategy to ensure a cleaner and more efficient workflow.
+   * **Implementation of Security Features:**
+Another significant challenge was implementing mandatory features such as Authorization and Global Exception Handling. The complexity of Spring Security requires these elements to be in place for the application to function. Yekta handled the basic integration of these components early in the development process, which was crucial for building a secure and robust application.
+   * **CORS Configuration Issues:** 
+During deployment, we encountered Cross-Origin Resource Sharing (CORS) errors, which were critical as they prevented the frontend from interacting properly with the backend. To address this, we adjusted our CORS policy to handle OPTIONS requests and let all of the header types to be sent, which resolved the immediate blocking issue. However, this solution resulted in a less secure backend. This security will be reinforced in the future.
 
 ### 1.8.3 Mobile
 

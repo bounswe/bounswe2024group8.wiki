@@ -75,7 +75,14 @@ Overall we are satisfied with our practices and choices of apps and it is safe t
 
 ### 1.8.1 Front-end
 
-At first glance, we thought that creating few pages with React can't be hard even if we don't have a significant experience in the web development. When we started implementing our login, sign up and, home pages realized that our css files can affect other pages even if we don't import them in that page. Another challenge we faced was synchronization. Since we develop our pages concurrently, changes in the other pages was not known until they're reflected in our repository. So we tackled that issue by constantly communicating. 
+At first glance, we thought that creating few pages with React can't be hard even if we don't have a significant experience in the web development. Our troubles mainly sourced from not familiar with frontend development paradigms. 
+
+* Dynamic structure of React was very hard to get used to and use effectively. We always found ourselves doing bad practiced implementations and we needed to go back and do updates on our previous codes. This frequent revisiting of code not only slowed our progress but also made it difficult to maintain consistency across different components.
+
+* We had trouble understanding some "weird" behavior of CSS because of lack of experience. When we started implementing our login, sign up, and home pages, we realized that our CSS files can affect other pages even if we don't import them in that page. This issue was particularly perplexing and led to unexpected styling conflicts that took time to debug and resolve.
+
+* Another challenge we faced was synchronization. Since we develop our pages concurrently, changes in the other pages were not known until they're reflected in our repository. So we tackled that issue by constantly communicating. This approach, while helpful, required us to invest extra effort in coordination and occasionally led to delays when merging our work.
+
 
 ### 1.8.2 Back-end
 In the development of our backend using Spring Boot, our team faced several significant challenges due to varying levels of experience with the framework and backend development in general and lack of communication.

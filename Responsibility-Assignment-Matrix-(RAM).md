@@ -43,7 +43,7 @@ Legend:
 |Creating Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Interactive Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
-|Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
+|Profile Settings Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |
 |Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
 |Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    🟡    | ⬜    |    🟡      |    ⬜      |    🟡      |    ⬜      |

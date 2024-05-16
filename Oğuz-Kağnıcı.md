@@ -105,3 +105,16 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 |    Wrote the tool evaluation part in MS2 Report    |    1h |    Added needed parts to [Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)   |     [#139](https://github.com/bounswe/bounswe2024group8/issues/139)|
 
 </details>
+
+<details>
+  <summary><i>Week 14</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Implement Reactions    |    4h |  Created [Reaction](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/model/Reaction.java), [ReactionRequest](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/payload/ReactionRequest.java), [ReactionResponse](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/payload/ReactionResponse.java), [ReactionRepository](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/repository/ReactionRepository.java) classes.  |     [#144](https://github.com/bounswe/bounswe2024group8/issues/144)|
+|    Implement Comments    |    3h |    Created [CommentService](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/service/CommentService.java), [CommentController](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/controller/CommentController.java), [CommentRepository](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/repository/CommentRepository.java) classes.|     [#149](https://github.com/bounswe/bounswe2024group8/issues/149)|
+|  Improve Wikidata Semantic Browsing Features  | 1.5h    |    Modified [WikidataService](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/main/java/com/example/fanaticbackend/service/WikidataService.java)   | [#148](https://github.com/bounswe/bounswe2024group8/issues/148)|
+|Implemented Unit Tests For CommentService|  1h   |  Created [Tests](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/test/java/com/example/fanaticbackend/service/CommentServiceTest.java)       |     [#173](https://github.com/bounswe/bounswe2024group8/issues/173) |
+|Write Milestone 3 Report |  1h  |      |    |
+
+</details>

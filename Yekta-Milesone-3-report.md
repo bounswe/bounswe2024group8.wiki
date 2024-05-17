@@ -1,4 +1,4 @@
-## [Yekta Eren Ercul]
+## [Yekta Eren Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
 
 ### Summary Of My Work For The Last Milestone
 In the final milestone of our project, I focused on enhancing the backend functionalities and refining the user experience in our application.

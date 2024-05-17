@@ -4,6 +4,7 @@
 
 ## 🛠️Project
 
+- [Final Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Final-Milestone-Report)
 - [Milestone 2 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)
 - [RAM](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM))
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)

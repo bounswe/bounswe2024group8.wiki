@@ -1,12 +1,56 @@
-# Executive Summary
+# 1 Executive Summary
 
-## Summary of the project and current status
+## 1.1 Summary of the project and current status
 
-### Summary
+### 1.1.1 Summary
 
 Our project is to create a vibrant and interactive discussion forum dedicated to the Turkish Football League, "Süper Lig." By integrating features like team based communities, personalized user profiles, and content-sharing capabilities, our platform caters specifically to football fans. Utilizing the Wikidata API and semantic browsing, we aim to significantly enhance the search functionality within the app, allowing users to find information and content more efficiently and intuitively. Users can register and personalize their accounts, engage with others by creating or interacting with posts and comments within their favorite team's community, and enjoy a rich social experience around their football passion. Key functionalities include account management, community subscriptions, and interactive posting with options for images, tags, and emotional reactions. Our aim is to enhance the social media landscape for Süper Lig enthusiasts, offering a web and mobile application that centralizes fan discussions, fosters community spirit, and keeps fans connected with the latest in football, all within a team focused environment.
 
-### Status
+### 1.1.2 Status
+
+## 1.2 URL To
+
+### 1.2.1 GitHub Code Repository
+https://github.com/bounswe/bounswe2024group8/tree/main
+
+### 1.2.2 Release Tag
+https://github.com/bounswe/bounswe2024group8/releases/tag/Group8-Practice-App-Release-v0.2
+
+### 1.2.3 Application deployed using Docker
+ - Backend: https://fanatic-backend-bjbpof6jaq-oa.a.run.app/
+ - Frontend: https://frontend-bjbpof6jaq-oa.a.run.app/
+
+### 1.2.4 Link to the APK file for mobile application
+https://drive.google.com/file/d/1RakdBe-3GqBkslnBlcJThm6xkVibOb0j/view?usp=sharing
+
+### 1.2.5 Documented API
+
+### 1.2.6 Final SRS
+
+### 1.2.7 Final Design Diagrams
+
+### 1.2.8 Project Plan (including RAM)
+
+### 1.2.9 Meeting Notes
+ - [Meeting Notes 10](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-10-%E2%80%90-May-10th) (Meeting pertaining development for the final milestone)
+ - [Meeting Notes 9](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-9-%E2%80%90-Apr-25th)
+ - [Meeting Notes 8](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-8-%E2%80%90-Apr-21st)
+ - [Meeting Notes 7](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-7-%E2%80%90-Apr-12th)
+ - [Meeting Notes 6](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-6-%E2%80%90-Mar-14th)
+ - [Meeting Notes 5](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-5-%E2%80%90-Mar-11th)
+ - [Meeting Notes 4](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Mar-7th)
+ - [Meeting Notes 3](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-3-%E2%80%90-Mar-3rd)
+ - [Meeting Notes 2](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Feb-22nd)
+ - [Meeting Notes 1](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-1-%E2%80%90-Feb-18th)
+
+## 1.3 Instructions for building and deploying the application using Docker
+We have created a README file as a guide for building and deploying the application that can be seen [here](https://github.com/bounswe/bounswe2024group8/blob/main/application/README.md).
+
+## 1.4 Test Information
+
+## 1.5 Challenges encountered and strategies we used to address them
+
+## 1.6 Lessons learned (reflections)
 
 
 
@@ -14,8 +58,7 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 
 
 
-
-# Contributions by Team Members
+# 2 Contributions by Team Members
 
 #### [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-Çanakçılı)
 

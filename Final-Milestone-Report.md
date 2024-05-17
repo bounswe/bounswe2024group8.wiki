@@ -204,7 +204,7 @@ Finally, I  implemented unit tests for the comment service, ensuring nothing une
 
 
 #### Important Pull Requests
-As mentioned [above](https://github.com/bounswe/bounswe2024group8/wiki/_new#important-pull-requests), we have carried out the whole development process in contact with [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul) to gain more speed and efficiency, as we were lacking people on our team. Therefore, all of our push and merge actions were in seamless coordination. Hence, I also do not have any pull requests for the final milestone.
+As mentioned [above](https://github.com/bounswe/bounswe2024group8/wiki/Final-Milestone-Report#important-pull-requests), we have carried out the whole development process in contact with [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul) to gain more speed and efficiency, as we were lacking people on our team. Therefore, all of our push and merge actions were in seamless coordination. Hence, I also do not have any pull requests for the final milestone.
 
 #### Wiki Documentation
 I have actively participated in all of our scheduled meetings and took notes in [7th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-7-%E2%80%90-Apr-12nd) and [10th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-10-%E2%80%90-May-10th). Furthermore, I have created the [final SRS] for this milestone.

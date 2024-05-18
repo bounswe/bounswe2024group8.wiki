@@ -458,6 +458,26 @@ In the final milestone of our project, the focus was on strengthening the web pa
   }; 
 - **Change Profile Photo**: 
   - Added functionality for users to change their profile photos, enhancing user personalization.
+  ```javascript
+const handleProfilePictureUpload = async () => {
+    if (!selectedFile) return;
+    const id = localStorage.getItem("id");
+    const formData = new FormData();
+    formData.append("profilePicture", selectedFile);
+
+    try {
+      await axios.put(`${import.meta.env.VITE_API_URL}/api/v1/users/${id}/profile-picture`, formData, {
+        headers: {
+          Authorization: `Bearer ${localStorage.getItem("authToken")}`,
+          "Content-Type": "multipart/form-data",
+        },
+      });
+      alert("Profile picture updated successfully!");
+    } catch (error) {
+      console.error("Error updating profile picture", error);
+      alert("Error updating profile picture");
+    }
+  };
 
 ### Relevant Issue
 

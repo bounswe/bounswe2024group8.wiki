@@ -58,6 +58,8 @@ We have created a README file as a guide for building and deploying the applicat
 
 ## 1.5 Challenges encountered and strategies we used to address them
 
+As we approached the date of the final milestone, the biggest challenge we encountered as a team was about planning and the distribution of tasks. Even though we had done some planning about tasks before the second milestone, it eventually turned out that we were too optimistic about the amount of work that could be done. As exams and project deadlines from other classes piled up for most of our members, we realized that we couldn't implement everything that we conceptualized in the initial requirements document, and had to make some choices about which features to drop.
+
 ## 1.6 Lessons learned (reflections)
 
 As a team, we learned about the importance of effective communication and collaboration. We realized that having clear and regular communication channels significantly improves the development process. We also learned to adapt and pivot our strategies when encountering unexpected challenges. The integration of various technologies, such as the Wikidata API for enhanced search functionalities and Docker for deployment, taught us valuable technical skills and problem solving approaches. Additionally, we gained insights into user experience design and the importance of careful testing to ensure a smooth and reliable application performance. Overall, this project enhanced our teamwork, technical abilities, and adaptability in a dynamic development environment.

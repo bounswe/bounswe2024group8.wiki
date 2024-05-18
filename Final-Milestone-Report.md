@@ -26,6 +26,7 @@ https://drive.google.com/file/d/1RakdBe-3GqBkslnBlcJThm6xkVibOb0j/view?usp=shari
 ### 1.2.5 Documented API
 
 ### 1.2.6 Final SRS
+Here is the [link](https://github.com/bounswe/bounswe2024group8/wiki/Final-Software-Requirements) to our Final Software Requirement Specifications
 
 ### 1.2.7 Final Design Diagrams
 

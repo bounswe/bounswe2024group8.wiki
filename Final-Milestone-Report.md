@@ -116,6 +116,25 @@ I initially started with updating our register screen which was previously takin
 <details>
   <summary><I>Contributions</i></summary>
 
+### Summary of my work
+In the time between the second and third milestones, firstly, I implemented a main menu for the post creation page in the mobile app ([#167](https://github.com/bounswe/bounswe2024group8/issues/167)). I then connected the feed page (which was initially filled with static placeholder posts) to the backend so that we could fetch and display posts from our database ([#171](https://github.com/bounswe/bounswe2024group8/issues/171)). I also helped Deniz, who implemented a post creation page, to connect it to the backend. After our implementation phase was done, I gathered the features implemented by all members of the mobile team and merged them all into our main development branch, while dealing with conflicts. I also generated an APK file to be included in our final milestone deliverable ([#182](https://github.com/bounswe/bounswe2024group8/issues/182)). Finally, I updated the project's use case diagram to comply with the features implemented in our final release ([#190](https://github.com/bounswe/bounswe2024group8/issues/190)), and filled out section 1.5 in this report ([#189](https://github.com/bounswe/bounswe2024group8/issues/189)).
+
+### Important Issues
+- [Connect mobile feed to backend](https://github.com/bounswe/bounswe2024group8/issues/171)
+- [Implement toggle menu for post creation mobile page](https://github.com/bounswe/bounswe2024group8/issues/167)
+- [Generate APK for mobile app](https://github.com/bounswe/bounswe2024group8/issues/182)
+
+### Important PRs
+- [Connect feed to backend](https://github.com/bounswe/bounswe2024group8/pull/172)
+- [Merge mobile posts branch into main mobile branch](https://github.com/bounswe/bounswe2024group8/pull/181)
+- [Merge final mobile branch into main](https://github.com/bounswe/bounswe2024group8/pull/183)
+
+### Wiki documentation
+- [Final Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Final-Use-Case-Diagram)
+
+### Challenges faced
+The biggest challenge I personally faced was about time management when we approached the final milestone. Unfortunately I had other deadlines very close to the final milestone date, so I had to divide my time among those, and work very long hours for a few days. Even though this was a very tiring experience, it made me realize that I had to have more conservative expectations of how much work I can complete in a limited time window, especially while working on a collaborative project such as this one.
+
 </details>
 
 

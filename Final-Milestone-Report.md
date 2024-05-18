@@ -59,7 +59,7 @@ We have created a README file as a guide for building and deploying the applicat
 
 ## 1.6 Lessons learned (reflections)
 
-
+As a team, we learned about the importance of effective communication and collaboration. We realized that having clear and regular communication channels significantly improves the development process. We also learned to adapt and pivot our strategies when encountering unexpected challenges. The integration of various technologies, such as the Wikidata API for enhanced search functionalities and Docker for deployment, taught us valuable technical skills and problem solving approaches. Additionally, we gained insights into user experience design and the importance of careful testing to ensure a smooth and reliable application performance. Overall, this project enhanced our teamwork, technical abilities, and adaptability in a dynamic development environment.
 
 
 

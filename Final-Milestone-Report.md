@@ -8,6 +8,10 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 
 ### 1.1.2 Status
 
+### 1.1.3 Description of the basic functionality
+
+It can be seen [here](https://github.com/bounswe/bounswe2024group8/wiki/Basic-Functionality-Exhibition-via-Scenarios)
+
 ## 1.2 URL To
 
 ### 1.2.1 GitHub Code Repository

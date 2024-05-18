@@ -413,5 +413,34 @@ All of my other Unit tests followed this pattern.
 
 <details>
   <summary><I>Contributions</i></summary>
+# Milestone Summary
+
+## Web Enhancements and User Experience Refinement
+
+In the final milestone of our project, the focus was on strengthening the web part of our application. Below are the key tasks completed:
+
+---
+
+### API Requests
+
+- **Learning and Implementation**: 
+  - Gained proficiency in making API requests, an essential skill for enhancing frontend-backend communication.
+
+### Settings Page Creation
+
+- **Complete Creation**: 
+  - Created the settings page from scratch, focusing on both functionality and design to improve user experience.
+
+### New Features Implementation
+
+- **Change Password**: 
+  - Implemented the change password feature, allowing users to update their passwords securely.
+- **Change Profile Photo**: 
+  - Added functionality for users to change their profile photos, enhancing user personalization.
+
+### Relevant Issue
+
+- **Issue**: [Issue #150](https://github.com/bounswe/bounswe2024group8/issues/150)
+
 
 </details>

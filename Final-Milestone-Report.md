@@ -483,6 +483,23 @@ All of my other Unit tests followed this pattern.
 <details>
   <summary><I>Contributions</i></summary>
 
+#### Summary Of My Work For The Last Milestone
+
+After attending the meetings and taking note of what our mobile app misses, I tried to distribute the tasks by writing them down to our group chat. Unfortunately no one responded to my messages, so I started doing some tasks on my own. I completed the settings page by adding change password, delete account and change profile picture features. I then completed the create post page by adding a tags modal and a community checkbox. I then created a profile page for all users where they can follow eachother, see their posted, liked, disliked and bookmarked posts. Finally I implemented comment interactions by creating a comment component(like dislike bookmark). I implemented all of these features with proper functions which I thought we will use when we're connecting the app to backend.(Check [mobile posts branch commit history](https://github.com/bounswe/bounswe2024group8/commits/mobile-posts/) to see all features.) Only page missing was the community page and I asked our team members to do it. After our back end server became ready, I spent hours trying to connect our app to the backend. But I kept getting a network error and couldn't solve it. Unfortunately my personal computer was the issue and I couldn't connect our application to backend which was the easiest thing out of all.
+
+#### Important Issues
+(These issues were opened after our second milestone.)
+
+- [Create the public profile page - #147](https://github.com/bounswe/bounswe2024group8/issues/147)
+- [Complete The Settings Page - #146](https://github.com/bounswe/bounswe2024group8/issues/146)
+- [Implement tag selection modal and global checkbox - #145](https://github.com/bounswe/bounswe2024group8/issues/145)
+
+#### Important Pull Requests
+
+- I did not make any pull requests since I branched after most changes and continued commiting on these branches for a long time. 
+
+#### [My Wiki Documentation](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
+
 </details>
 
 

@@ -74,3 +74,12 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 | implement a feed screen to show posts and to let the user make a search | 10h | worked on the design of the feed page first, then added a post component for posts, then made some search on what component to use for showing posts and scrolling on the feed page, found flatlist useful for that and implemented the feed screen |
 </details>
 
+<details>
+<summary><i>Week 12</i></summary>
+
+|     Task Name     | Duration |         Result         |
+|:-----------------:|:--------:|:----------------------:|
+| update register screen to comply with the backend | 1h | updated the register screen and also any other components affected by the update|
+| add a community screen | 2h | designed a screen for the communities and made the backend connection |
+</details>
+

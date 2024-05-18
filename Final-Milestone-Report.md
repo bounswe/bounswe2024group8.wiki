@@ -435,6 +435,27 @@ In the final milestone of our project, the focus was on strengthening the web pa
 
 - **Change Password**: 
   - Implemented the change password feature, allowing users to update their passwords securely.
+  ```javascript
+  const handlePasswordChange = async () => {
+    if (!newPassword) return;
+    console.log(localStorage.getItem("authToken"));
+    const id = localStorage.getItem("id");
+    try {
+      await axios.put(
+        `${import.meta.env.VITE_API_URL}/api/v1/users/${id}/change-password?password=${newPassword}`,{},
+        {
+          headers: {
+            Authorization: `Bearer ${localStorage.getItem("authToken")}`,
+          },
+        }
+      );
+      alert("Password updated successfully!");
+      setNewPassword("");
+    } catch (error) {
+      console.error("Error updating password:", error);
+      alert("Error updating password");
+    }
+  }; 
 - **Change Profile Photo**: 
   - Added functionality for users to change their profile photos, enhancing user personalization.
 

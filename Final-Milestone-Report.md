@@ -35,6 +35,7 @@ Here is the [link](https://github.com/bounswe/bounswe2024group8/wiki/Final-Softw
 ### 1.2.7 Final Design Diagrams
 - [Final Class Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Final-Class-Diagrams) updated according to our final deliverable.
 - [Final Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Final-Use-Case-Diagram) updated according to our final deliverable.
+- [Final Sequence Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Final-Sequence-Diagrams) updated according to our final deliverable.
 
 ### 1.2.8 Project Plan (including RAM)
 Here is the [link](https://github.com/orgs/bounswe/projects/58/views/3) to our Project Plan on GitHub Roadmap.

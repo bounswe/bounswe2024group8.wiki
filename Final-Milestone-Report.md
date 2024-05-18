@@ -72,6 +72,25 @@ We have created a README file as a guide for building and deploying the applicat
 <details>
   <summary><I>Contributions</i></summary>
 
+#### Summary Of My Work For The Last Milestone
+
+In the final milestone of our project, I focused on adding new features and making fix-updates on the mobile project according to the updated version of the backend as I was a member of the mobile development team.
+
+I initially started with updating our register screen which was previously taking username, password, email and team information to register a user as stated in the requirements we prepared before. Then, we as group 8 decided to take email, password, first name, last name and team information for registration and backend was updated accordingly. So, I updated the design and backend integration for the register screen and also updated any other parts of the mobile app that is affected by the update on registration operation (Corresponding issue[#151](https://github.com/bounswe/bounswe2024group8/issues/151)). Afterwards, I continued with the creation of a new screen for showing community information and posts related to the corresponding community. I designed a screen and made backend connection but I was not able to finish both the design and backend integration as I was not able to focus on the project thanks to other projects and some personal issues and as backend was still working and making changes on the related endpoint(Corresponding issue: [#153](https://github.com/bounswe/bounswe2024group8/issues/153)). Other than that, I tried to help the mobile team with their problems and made minor bug-fixes and changes on the project.
+
+#### Important Issues
+
+**(Note: I only have 2 issues since the customer milestone2 as I was not able to work on the project enough.)**
+
+- [Create community screen - #153](https://github.com/bounswe/bounswe2024group8/issues/153)
+- [Update register screen - #151](https://github.com/bounswe/bounswe2024group8/issues/151)
+
+#### Important Pull Requests
+
+- I did not make any pull request since the customer milestone 2 because I worked on a newly created branch(mobile-community) out of our mobile branch and merged it on local with the dev to get the backend updates and then pushed it to the repo. We ,as the mobile development team, made a pr after finalizing the development for updating the mobile in our main branch and Eren was the one making the pr. So, I did not make any pr.
+
+#### You can view my [Wiki Documentation](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli) by clicking the link.
+
 </details>
 
 #### [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-Çot)

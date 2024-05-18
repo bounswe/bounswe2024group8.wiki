@@ -235,6 +235,83 @@ All of my other Unit tests followed this pattern.
 <details>
   <summary><I>Contributions</i></summary>
 
+#### Summary of My Work for The Last Milestone
+
+Since the 2nd Milestone, I have worked on adding new features to the frontend matching with the new features added to the backend.
+
+First of all, I have converted our static feed which was shown in the 2nd Milestone demo into a [dynamic feed](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/Feed.tsx) which sends a request to get the feed from the backend and displays them as a list of individual [post objects](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/Post.tsx). 
+
+I have also added a comment feature to the posts, where users can [comment to posts](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/AddComment.tsx) which they are allowed to do so(by our restriction system) and [view other comments](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/Comment.tsx) made by other users. Again, communication with API endpoints and processing the data accordingly are implemented by me.
+
+Another critical feature I have implemented is user profile pages which can be seen [here](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/ProfileOuter.tsx) and [here](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/Profile.tsx). On a profile page, visitors can view the user's information and their posts displayed in a feed format. Receiving the information from the backend is also implemented by me.
+
+I have helped my teammates fixed the [settings page](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/Settings.tsx) and especially its bugs caused because of its [CSS](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/components/Settings.css).
+
+I have written all of our CSS files (or fixed the draft versions made by my teammate). But that was not a flaw of [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1). It was just how we decided to do it in the first place considering our skill varieties.
+
+I have also made updates to our [interfaces](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/interfaces/postInterface.ts) and [storage system](https://github.com/bounswe/bounswe2024group8/blob/main/application/frontend/src/storage/storage.ts) according to changes made in other files.
+
+I have also numerous other changes to previously implemented files (pages/components) to encapsulate newly added features which can be seen via my commits.
+
+#### Important Issues
+* [Create profile page | #154](https://github.com/bounswe/bounswe2024group8/issues/154) Implementation of a profile page where users can see posts and information of other users or themselves. Also includes requesting data from backend and processing it in a way that can be used by the frontend.
+* [Create a comment section for the posts | #169](https://github.com/bounswe/bounswe2024group8/issues/169) Implementation of the whole comment system on the frontend.
+* [Fix CSS inconsistencies and bugs [General] | #178](https://github.com/bounswe/bounswe2024group8/issues/178) Fixing bugs, visual improvements to the CSS of the community section, settings and sidebars.
+
+#### Important pull requests
+I don't have a meaningful pull request in the time frame between the 2nd and Final Milestones. The reason is, in our project Backend and Frontend teams have always worked in separate branches where there were no intersecting file changes. So as the frontend team, we have always been able to simply merge their improvements to our branch without any conflicts. On the other hand, inside the frontend team, Ersel Çanakçılı and I were always in touch via Discord. We have always shared the tasks such that we were never working on the same files. So again, we were always able to just merge our changes immediately via creating a commit to our frontend development branch. Having this said, I have a really [unnecessary pull request](https://github.com/bounswe/bounswe2024group8/pull/170) where I just created and accepted it myself, as there were no conflicts.
+
+
+#### API
+I have not really implemented an API function myself as I was working on the frontend. However I can share a code snippet where I send a request to an API endpoint implemented by our backend team. 
+
+Here is a function that handles commenting on a post action:
+
+```typescript
+const handleAddComment = (commentText: string) => {
+    const body = {
+      postId: props.id,
+      text: commentText,
+    };
+
+    axios
+      .post(`${import.meta.env.VITE_API_URL}/api/v1/posts/comment`, body, {
+        headers: {
+          Authorization: `Bearer ${localStorage.getItem("authToken")}`,
+        },
+      })
+      .then((response) => {
+        const newComment: Comment = {
+          commentId: response.data.id, 
+          text: commentText,
+          user: {
+            id: 1, 
+            firstName: response.data.user.firstName,
+            lastName: response.data.user.lastName,
+            profilePicture: response.data.user.profilePicture,
+          },
+          likes: 0,
+          dislikes: 0,
+          createdAt: new Date().toISOString(),
+          reactionType: "NONE",
+        };
+        setComments([newComment, ...comments]);
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+
+    console.log(`New comment for post ${props.id}:`, commentText);
+};
+```
+#### Significant Other Work
+* For the most part, I have created the scenario data for our demo. i.e. Creating new accounts, posting on those accounts in a way that can exhibit the features that we have added.
+* Even though I was in a fairly passive position, I have accompanied my teammates during the deployment process.
+* I have communicated with the backend team to help them spot mistakes or add new features by describing what we need in frontend in terms of API endpoints.
+
+#### Challenges Face During the Implementation
+By far the most challenging part was not being able to predict what I will need in the future phase of the development. This was because of me being inexperienced with React and its unique features that I am not familiar at all from regular programming languages I know. I always knew what to implement and had a way of doing it in my mind, but most of the time I was just wrong about the implementation method or there were way more easy/efficient methods to do it. This made me lose so much time and spend so much unnecessary effort.
+
 </details>
 
 

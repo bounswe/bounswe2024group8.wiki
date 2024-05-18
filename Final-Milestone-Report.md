@@ -431,11 +431,6 @@ I have actively participated in all of our scheduled meetings and took notes in 
 
 ```
 
-
-
-#### Significant Other Works
-I assisted Yekta with the final milestone deployment and branch management. Then, I prepared a high level presentation flow for our demo session with various example scenarios and I was the main spokesperson during the demo. Finally, I have created the final release of our project that can be found [here](https://github.com/bounswe/bounswe2024group8/releases/tag/Group8-Practice-App-Release-v0.2) and written the API documentation that can be found [here](https://github.com/bounswe/bounswe2024group8/blob/main/application/api-doc.yml).
-
 #### Unit Tests 
 After receiving a brief introduction to unit tests from Yekta, I have created unit tests for CommentService class with one-to-one correspondence to ones by Yekta.
 
@@ -507,6 +502,13 @@ public class CommentServiceTest {
     }
 ```
 All of my other Unit tests followed this pattern.
+
+#### Significant Other Works
+I assisted Yekta with the final milestone deployment and branch management. Then, I prepared a high level presentation flow for our demo session with various example scenarios and I was the main spokesperson during the demo. Finally, I have created the final release of our project that can be found [here](https://github.com/bounswe/bounswe2024group8/releases/tag/Group8-Practice-App-Release-v0.2) and written the API documentation that can be found [here](https://github.com/bounswe/bounswe2024group8/blob/main/application/api-doc.yml).
+
+#### Challenges Faced
+The biggest challenge that I have faced for this milestone was obviously the amount of worked I had to do. Due to the lack of communication among our team, we could not divide tasks into equal parts and me and few of my team mates had to put a huge effort for this project. Besides, that lack of experience regarding backend development and java spring specifically made me struggle a little.
+
 </details>
 
 #### [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ulaş-Poyraz)

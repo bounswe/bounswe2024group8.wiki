@@ -53,4 +53,45 @@ Posted my [research](https://github.com/bounswe/bounswe2024group8/wiki/Android-S
 
 </details>
 
+<details>
+<summary><i>Week 6</i></summary>
 
+Created our project, distrubuted the issues to their corrosponding field, filled the road-map.
+
+</details>
+
+<details>
+<summary><i>Week 9</i></summary>
+
+Distributed the start-up tasks and started working on the mobile application. 
+
+</details>
+
+<details>
+<summary><i>Week 10</i></summary>
+
+Created post interactions(Like, dislike, bookmark).
+Created a proper post creation screen that accommodates our requirements.
+Created a post screen which the user can comment and see other comments. Connected it to the unfinished backend server.
+Created the first version of our settings screen.  
+
+</details>
+
+<details>
+<summary><i>Week 11</i></summary>
+
+Tried to distribute our remaining tasks but failed.
+Finished our settings page by implementing "change profile photo", "change password" and "delete account" features.
+
+</details>
+
+<details>
+<summary><i>Week 12</i></summary>
+
+Created public profile pages for users where they can see eachothers information,
+follow eachother, see their posted,liked,disliked and bookmarked posts.
+
+Added comment interactions(like,dislike,bookmark).
+Tried to connect everything to backend but failed because of my personal computer. 
+
+</details>

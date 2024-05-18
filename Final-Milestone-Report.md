@@ -459,7 +459,7 @@ In the final milestone of our project, the focus was on strengthening the web pa
 - **Change Profile Photo**: 
   - Added functionality for users to change their profile photos, enhancing user personalization.
   ```javascript
-const handleProfilePictureUpload = async () => {
+  const handleProfilePictureUpload = async () => {
     if (!selectedFile) return;
     const id = localStorage.getItem("id");
     const formData = new FormData();
@@ -478,7 +478,6 @@ const handleProfilePictureUpload = async () => {
       alert("Error updating profile picture");
     }
   };
-
 ### Relevant Issue
 
 - **Issue**: [Issue #150](https://github.com/bounswe/bounswe2024group8/issues/150)

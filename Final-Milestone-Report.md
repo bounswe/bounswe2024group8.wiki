@@ -30,6 +30,7 @@ https://drive.google.com/file/d/1RakdBe-3GqBkslnBlcJThm6xkVibOb0j/view?usp=shari
 ### 1.2.7 Final Design Diagrams
 
 ### 1.2.8 Project Plan (including RAM)
+Here is the [link](https://github.com/orgs/bounswe/projects/58/views/3) to our Project Plan on GitHub Roadmap.
 
 ### 1.2.9 Meeting Notes
  - [Meeting Notes 10](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-10-%E2%80%90-May-10th) (Meeting pertaining development for the final milestone)

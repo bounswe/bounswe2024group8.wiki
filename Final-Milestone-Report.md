@@ -29,6 +29,7 @@ https://drive.google.com/file/d/1RakdBe-3GqBkslnBlcJThm6xkVibOb0j/view?usp=shari
 Here is the [link](https://github.com/bounswe/bounswe2024group8/wiki/Final-Software-Requirements) to our Final Software Requirement Specifications
 
 ### 1.2.7 Final Design Diagrams
+[Final Class Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Final-Class-Diagrams) updated according to our final deliverable.
 
 ### 1.2.8 Project Plan (including RAM)
 Here is the [link](https://github.com/orgs/bounswe/projects/58/views/3) to our Project Plan on GitHub Roadmap.

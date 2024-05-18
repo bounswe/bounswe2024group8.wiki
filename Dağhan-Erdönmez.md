@@ -23,6 +23,20 @@ If you would like to get in touch with me, you can reach me at daghan.erdonmez@s
 ## Weekly Effort Report
 
 <details>
+ <summary><i>Week 12</i></summary>
+
+|       Task Name      | Duration |        Result        | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Create a Profile Page | 3h | We have a profile page where required data is shown | [#154](https://github.com/bounswe/bounswe2024group8/issues/154)|
+| Create a comment section for the posts | 4h | Posts can receive posts and users can view them | [#169](https://github.com/bounswe/bounswe2024group8/issues/169) | 
+| Fix CSS bugs and style inconsistency | 2.5h | CSS of many pages are updated or fixed | [#178](https://github.com/bounswe/bounswe2024group8/issues/178) | 
+| Updating the project plan | 20 min | Project plan at GitHub Roadmap updated | [#185](https://github.com/bounswe/bounswe2024group8/issues/185) | 
+| Create a descriptive page about the application. | 50 min | Page is prepared | [#186](https://github.com/bounswe/bounswe2024group8/issues/186) | 
+| Update UML Class Diagram According to our final deliverable. | 70 min | Updated the Class Diagram and added to wiki | [#187](https://github.com/bounswe/bounswe2024group8/issues/187) | 
+
+</details>
+
+<details>
  <summary><i>Week 10</i></summary>
 
 |       Task Name      | Duration |        Result        | Issue of the task |

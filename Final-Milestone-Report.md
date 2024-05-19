@@ -77,6 +77,23 @@ As a team, we learned about the importance of effective communication and collab
 <details>
   <summary><I>Contributions</i></summary>
 
+#### Summary Of My Work For The Last Milestone
+
+After the 2nd Milestone , we started to discuss where we are and what  should we do to satisfy our requirements.
+
+After we had a meeting for the last milestone, [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez) and me shared the frontend task. Dağhan started to create a profile page for users and I started to implement community pages for each team in our application[[#152](https://github.com/bounswe/bounswe2024group8/issues/152)]. I created a community page template then using this template I created communities. Also I added an icon to the navigation bar to allow users to navigate to their favorite team’s community page.
+
+Since all users are allowed to see all the communities in our application, we needed to enable them to access these communities. Because of that, I created a simple community sidebar to our feed page and added all the communties’ links here[[#166](https://github.com/bounswe/bounswe2024group8/issues/166)].
+
+After we had done with these tasks, we had a conversation with [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez) and shared the remaining tasks. Dağhan started to implement commenting to posts and I started to implement like,dislike and bookmark features to our posts. I initially communicated with the backend team to clearly understand how these features are implemented in the backend then started implementing it. Also in our application users can like or dislike someone else’s comments so I implemented this feature which was similar to like or dislike a post[[#179](https://github.com/bounswe/bounswe2024group8/issues/179)].
+
+
+#### Important Issues
+1. **Issue [#152](https://github.com/bounswe/bounswe2024group8/issues/152) - Create Community Page**: Implementation of community page for each team in the application which includes posts of the users that are members of the community and the community header which describes the community.
+2. **Issue [#166](https://github.com/bounswe/bounswe2024group8/issues/166) -Implement Community Sidebar**: İmplementation of a sidebar to the feed page which allows users to visit all the communities in the application.
+3. **Issue [[#179](https://github.com/bounswe/bounswe2024group8/issues/179)]. -Implement Comment Like Dislike**: İmplementation of the like,dislike functions to both the posts and comments. Users can react both posts and comments if the post or the comment is shared in the their community or shared globally. Users can also bookmark a post.
+
+
 </details>
 
 #### [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-Çerli)

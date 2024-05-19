@@ -44,7 +44,7 @@ Legend:
 |Creating Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Interactive Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
-|Profile Settings Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
+|Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |
 |Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
 |Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    🟡    | ⬜    |    🟡      |    ⬜      |    🟡      |    ⬜      |
@@ -52,13 +52,13 @@ Legend:
 |Deploy Backend|    ⬜    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
 |Deploy Frontend|    🟡    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
 |Implement Like,Dislike,Bookmark In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    ⬜      |
-|Implement Like,Dislike,Bookmark In Mobile|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Like,Dislike,Bookmark In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Like,Dislike,Bookmark In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Comment Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    ⬜      |
-|Implement Comment Feature In Mobile|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Comment Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Comment Feature In Frontend|   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create User or Unit Tests |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    ⬜      |
 |Update Design,SRS,Project Plan |   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    ⬜      |

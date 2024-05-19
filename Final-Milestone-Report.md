@@ -122,6 +122,79 @@ After we had done with these tasks, we had a conversation with [Dağhan Erdönme
 3. **Issue [[#179](https://github.com/bounswe/bounswe2024group8/issues/179)]. -Implement Comment Like Dislike**: İmplementation of the like,dislike functions to both the posts and comments. Users can react both posts and comments if the post or the comment is shared in the their community or shared globally. Users can also bookmark a post.
 
 
+#### Important Pull Requests
+
+Since we almost work as 4-5 people and 2 poeple in frontend, we were always in contact via discord and whatsapp with [Dağhan](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez), [Yekta](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul) and [Oğuz](https://github.com/bounswe/bounswe2024group8/wiki/O%C4%9Fuz-Ka%C4%9Fn%C4%B1c%C4%B1). All the merges handled by them so I dont have a pull request for the Milestone 3.
+
+
+#### Wiki Documentation
+
+I have participated almost all the meeting and took meeting notes when it is my turn. Also with Yekta and Oğuz, we created [class diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams). Lastly, I kept our [RAM](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM)) up to date.
+
+
+#### API
+
+I haven’t implemented an API function but since I’m in the frontend team we used the API functions implemented by our backend team. Here is a example function that implements the liking functionality.
+```
+const handleLike = () => {
+   
+      console.log(comment.reactionType);
+      console.log(comment.commentId);
+      if (reaction === "LIKE") {
+        axios
+          .post(
+            `${import.meta.env.VITE_API_URL}/api/v1/posts/comment/${comment.commentId}/react?reactionType=NONE`,{},
+    
+            {
+              headers: {
+                Authorization: `Bearer ${localStorage.getItem("authToken")}`,
+              },
+            }
+          )
+          .then((response) => {
+            setReaction("NONE");
+            console.log("like basılıydı tekrar tıkladık basılı değil");
+            setLikeCount(response.data.likes); // Decrement like count if unliking
+            setDislikeCount(response.data.dislikes);
+          })
+          .catch((error) => {
+            console.log("unlike error");
+          });
+      } else {
+        axios
+          .post(
+            `${import.meta.env.VITE_API_URL}/api/v1/posts/comment/${comment.commentId}/react?reactionType=LIKE`,{},
+            {
+              headers: {
+                Authorization: `Bearer ${localStorage.getItem("authToken")}`,
+              },
+            }
+          )
+          .then((response) => {
+            console.log("like çalıştıXX");
+            setReaction("LIKE");
+            setLikeCount(response.data.likes); // Increment like count if liking
+            setDislikeCount(response.data.dislikes);
+          })
+          .catch((error) => {
+            console.log("like error");
+          });
+      }
+    
+  };
+```
+
+#### Significant Other Works
+
+Other than implementing frontend, I was responsible for keeping the RAM up to date. Also, throughout the project, I was in contact with backend and Dağhan to present the application in its best form possible.
+
+
+#### Challenges Faced
+
+Since I was not experienced enough in the frontend devolopment and haven’t used React before understanding its structure and working principles took most of my time when I tried to create pages for the application. After I understood the effects of using states and hooks of React I did my best to implement our frontend but still I need to do practice. Also being in a project with 10 people and communicating effectively was harder than I expected.
+
+
+
 </details>
 
 #### [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-Çerli)

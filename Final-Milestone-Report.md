@@ -153,7 +153,6 @@ const handleLike = () => {
           )
           .then((response) => {
             setReaction("NONE");
-            console.log("like basılıydı tekrar tıkladık basılı değil");
             setLikeCount(response.data.likes); // Decrement like count if unliking
             setDislikeCount(response.data.dislikes);
           })

@@ -741,8 +741,6 @@ In the final milestone of our project, the focus was on strengthening the web pa
 </details>
 
 
-### Honor Code Statements
-
 ## Honor Code Statements
 
 ### Oğuz Kağnıcı

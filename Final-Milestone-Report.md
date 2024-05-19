@@ -352,6 +352,8 @@ const handleAddComment = (commentText: string) => {
     console.log(`New comment for post ${props.id}:`, commentText);
 };
 ```
+I have implemented many HTTP request functions like this one, as frontend is always in communication with backend to receive data.
+
 #### Significant Other Work
 * For the most part, I have created the scenario data for our demo. i.e. Creating new accounts, posting on those accounts in a way that can exhibit the features that we have added.
 * Even though I was in a fairly passive position, I have accompanied my teammates during the deployment process.

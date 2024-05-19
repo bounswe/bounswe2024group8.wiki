@@ -86,6 +86,12 @@ We have created a README file as a guide for building and deploying the applicat
 
 ## 1.4 Test Information
 There is no limitation to test our app. You can signup with a valid email and a password, then choose your favorite team once and for all. After that you can enjoy all you can. You can share a post in your community's page, comment on other posts in your community, put reactions to these posts and communities as well. There is just one limitation: If you try to react or comment to any other post shared in a different community you will see you are not allowed. This is intentional. That is the main focus here to gather fanatics in one place and heat up the togetherness of the team they love. However if you want to heat up the rivalry between your enemy teams you can always have a chance to share your post globally. This way every user regardless which team they fancy can comment and react on this post. So while using our app you can feel the heat of rivalry and feeling of being a famly with a bunch of strangers to the most extend.
+
+Here are couple credentials to enjoy our website, if you do not want to create an account for yourselves:
+- E-Mail: daghan@gmail.com Password: test | Fan of Fenerbahçe
+- E-Mail: ersel@gmail.com  Password: test | Fan of Galatasaray
+- E-Mail: oguz@gmail.com   Password: 123123 | Fan of Fenerbahçe
+
 ## 1.5 Challenges encountered and strategies we used to address them
 
 As we approached the date of the final milestone, the biggest challenge we encountered as a team was about planning and the distribution of tasks. Even though we had done some planning about tasks before the second milestone, it eventually turned out that we were too optimistic about the amount of work that could be done. As exams and project deadlines from other classes piled up for most of our members, we realized that we couldn't implement everything that we conceptualized in the initial requirements document, and had to make some choices about which features to drop.

@@ -7,6 +7,32 @@
 Our project is to create a vibrant and interactive discussion forum dedicated to the Turkish Football League, "Süper Lig." By integrating features like team based communities, personalized user profiles, and content-sharing capabilities, our platform caters specifically to football fans. Utilizing the Wikidata API and semantic browsing, we aim to significantly enhance the search functionality within the app, allowing users to find information and content more efficiently and intuitively. Users can register and personalize their accounts, engage with others by creating or interacting with posts and comments within their favorite team's community, and enjoy a rich social experience around their football passion. Key functionalities include account management, community subscriptions, and interactive posting with options for images, tags, and emotional reactions. Our aim is to enhance the social media landscape for Süper Lig enthusiasts, offering a web and mobile application that centralizes fan discussions, fosters community spirit, and keeps fans connected with the latest in football, all within a team focused environment.
 
 ### 1.1.2 Status
+Currently, we have finalized the overall structure with the exception of couple requirements from our [first SRS](https://github.com/bounswe/bounswe2024group8/wiki/Requirements). Main features we have not implemented were Tags, Delete posts/comments, Follow and Notifications. Furthermore, our web app is completely up-to-date and provides all features to users. Mobile app on the other hand could not be finished within the given period and therefore lacks several features. Removed/Missing Requirements from our first design are:
+
+#### Account
+- 1.1.1.2.2 Users shall be able to recover their account if they have forgotten their password.
+- 1.1.2.1.3 Users shall be able to change their username once a month.
+#### Community
+- 1.1.3.1 Users shall be able to subscribe or unsubscribe to any community.
+
+#### Post
+- 1.1.4.3 Users shall be able to add tags to their own posts.
+- 1.1.4.7 Users shall be able to tag other users in the post.
+
+#### Comment
+- 1.1.5.3 Users shall be able to tag other users in the comment.
+- 1.1.5.4 Users shall be able to reply a comment with their comment.
+
+#### Profile
+- 1.1.6.2.3 People who follow the user and the people the user follows.
+
+#### Notifications
+- 1.2.3.1 Users shall be notified when one of the following happens:
+- 1.2.3.1.1 They are tagged in a post or a comment.
+- 1.2.3.1.2 One of their posts or comments has been liked.
+- 1.2.3.1.3 A new comment has been written to one of their posts.
+- 1.2.3.1.4 A new reply has been given to one of their comments.
+
 
 ### 1.1.3 Description of the basic functionality
 

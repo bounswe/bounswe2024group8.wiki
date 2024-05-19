@@ -43,7 +43,7 @@ Legend:
 |Semantic Search Implementation for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
 |Creating Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Interactive Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
-|Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
+|Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    🟡    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |
 |Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
@@ -58,9 +58,9 @@ Legend:
 |Implement Comment Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Comment Feature In Frontend|   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    🟡    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create User or Unit Tests |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    ⬜      |
-|Update Design,SRS,Project Plan |   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    ⬜      |
+|Update Design,SRS,Project Plan |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    ⬜      |    🟡      |    ⬜      |    ⬜      |
 |Create Scenarios For The Demo Session |   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜     |    🔴      |    ⬜      |    ⬜      |
-|Create Customer Milestone 3 Report |   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜     |    🟡     |    ⬜      |    ⬜      |
+|Create Customer Milestone 3 Report |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    ⬜     |    🟡     |    ⬜      |    ⬜      |

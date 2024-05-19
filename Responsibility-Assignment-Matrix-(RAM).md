@@ -53,14 +53,14 @@ Legend:
 |Deploy Frontend|    🟡    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Implement Like,Dislike,Bookmark In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Like,Dislike,Bookmark In Mobile|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Like,Dislike,Bookmark In Frontend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Like,Dislike,Bookmark In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Comment Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Comment Feature In Mobile|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Comment Feature In Frontend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Comment Feature In Frontend|   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Settings Feature In Frontend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Settings Feature In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create User or Unit Tests |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Update Design,SRS,Project Plan |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create Scenarios For The Demo Session |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create Customer Milestone 3 Report |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Update Design,SRS,Project Plan |   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Create Scenarios For The Demo Session |   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Create Customer Milestone 3 Report |   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |

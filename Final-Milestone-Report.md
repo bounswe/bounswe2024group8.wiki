@@ -171,7 +171,6 @@ const handleLike = () => {
             }
           )
           .then((response) => {
-            console.log("like çalıştıXX");
             setReaction("LIKE");
             setLikeCount(response.data.likes); // Increment like count if liking
             setDislikeCount(response.data.dislikes);

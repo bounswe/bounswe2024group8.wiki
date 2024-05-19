@@ -458,6 +458,9 @@ I have implemented many HTTP request functions like this one, as frontend is alw
 * Even though I was in a fairly passive position, I have accompanied my teammates during the deployment process.
 * I have communicated with the backend team to help them spot mistakes or add new features by describing what we need in frontend in terms of API endpoints.
 
+#### My Wiki Page and Personal Effort Table
+[Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Dağhan-Erdönmez)
+
 #### Challenges Face During the Implementation
 By far the most challenging part was not being able to predict what I will need in the future phase of the development. This was because of me being inexperienced with React and its unique features that I am not familiar at all from regular programming languages I know. I always knew what to implement and had a way of doing it in my mind, but most of the time I was just wrong about the implementation method or there were way more easy/efficient methods to do it. This made me lose so much time and spend so much unnecessary effort.
 

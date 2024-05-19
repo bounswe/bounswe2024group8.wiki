@@ -2,7 +2,7 @@ Legend:
 - 🔴 Lead 
 - 🟡 Contributed
 - 🟢 Attended
-- 🔵 Reviewed
+- 🔵 Reviewed   
 - ⬜ No contribution
 
 | Task               | [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez) | [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola) | [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz) | [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez) |[Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot) | [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1) | [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/O%C4%9Fuz-Ka%C4%9Fn%C4%B1c%C4%B1) |[Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli) |[Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul) |
@@ -51,16 +51,16 @@ Legend:
 |Dockerize The Project|    ⬜    |     🟡     |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡      |    ⬜      |    🔴      | 
 |Deploy Backend|    ⬜    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
 |Deploy Frontend|    🟡    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
-|Implement Like,Dislike,Bookmark In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    ⬜      |
+|Implement Like,Dislike,Bookmark In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🟡🔵      |
 |Implement Like,Dislike,Bookmark In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Like,Dislike,Bookmark In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Comment Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    ⬜      |
+|Implement Comment Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
 |Implement Comment Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Comment Feature In Frontend|   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Settings Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Implement Settings Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    🟡    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Implement Settings Feature In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create User or Unit Tests |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    ⬜      |
-|Update Design,SRS,RAM,Project Plan |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    🟡      |    🟡      |    ⬜      |    ⬜      |
+|Create User or Unit Tests |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
+|Update Design,SRS,RAM,Project Plan |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    🟡      |    🟡      |    ⬜      |    🟡      |
 |Create Scenarios For The Demo Session |   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡     |    🔴      |    ⬜      |    ⬜      |
-|Create Customer Milestone 3 Report |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    🟡    |    🟡     |    ⬜      |    ⬜      |
+|Create Customer Milestone 3 Report |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    🟡    |    🟡     |    ⬜      |    🟡      |

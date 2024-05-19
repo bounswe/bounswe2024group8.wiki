@@ -281,7 +281,7 @@ Security enhancements included implementing a change password functionality, whi
 
 I also refactored the posts to support image uploads, enhancing the content creation experience, as documented in issue [#162](https://github.com/bounswe/bounswe2024group8/issues/162). Furthermore, I added functionality to retrieve bookmarked posts, improving the user's ability to manage content, which can be reviewed in issue [#163](https://github.com/bounswe/bounswe2024group8/issues/163) however front part couldn't finish this part so it is just an endpoint for now.
 
-Lastly, I  implemented unit tests for user and post services, ensuring robust and error-free functionalities. These tests are crucial for maintaining code quality and can be explored further in issues [#164](https://github.com/bounswe/bounswe2024group8/issues/164) and [#165](https://github.com/bounswe/bounswe2024group8/issues/165).
+Lastly, I  implemented unit tests for user and post services, ensuring robust and error-free functionalities. These tests are crucial for maintaining code quality and can be explored further in issues [#164](https://github.com/bounswe/bounswe2024group8/issues/164) and [#165](https://github.com/bounswe/bounswe2024group8/issues/165). And finally for the Milestone I have written the Test information regarding the issue [#193](https://github.com/bounswe/bounswe2024group8/issues/193) and updated our requirements in accordance with what we achieved [#192](https://github.com/bounswe/bounswe2024group8/issues/192) .
 
 
 #### Important Issues

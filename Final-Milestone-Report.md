@@ -91,6 +91,7 @@ Here are couple credentials to enjoy our website, if you do not want to create a
 - E-Mail: daghan@gmail.com Password: test | Fan of Fenerbahçe
 - E-Mail: ersel@gmail.com  Password: test | Fan of Galatasaray
 - E-Mail: oguz@gmail.com   Password: 123123 | Fan of Fenerbahçe
+- E-Mail: sivasfan@gmail.com Password: test | Fan of Sivasspor
 
 ## 1.5 Challenges encountered and strategies we used to address them
 

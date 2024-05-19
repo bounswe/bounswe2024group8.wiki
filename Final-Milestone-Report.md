@@ -66,6 +66,7 @@ Here is the [link](https://github.com/bounswe/bounswe2024group8/wiki/Final-Softw
 
 ### 1.2.8 Project Plan (including RAM)
 Here is the [link](https://github.com/orgs/bounswe/projects/58/views/3) to our Project Plan on GitHub Roadmap.
+
 Here is the [link](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM)) to our Responsibility Assignment Matrix
 
 ### 1.2.9 Meeting Notes

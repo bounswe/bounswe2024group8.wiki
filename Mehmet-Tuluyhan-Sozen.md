@@ -31,7 +31,7 @@ My greatest hobbies are sports and cinema. I am in Film Studies Certificate prog
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-| Create Wiki Page | 15 min | [Link](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen) |  |
+| Create Wiki Page | 15 min | [Link](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen) | [Issue #195](https://github.com/bounswe/bounswe2024group8/issues/195) |
 
 </details>
 

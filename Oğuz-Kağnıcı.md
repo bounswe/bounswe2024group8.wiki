@@ -18,7 +18,11 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 - LinkedIn: [Oğuz Kağnıcı](https://www.linkedin.com/in/oğuz-kağnıcı-72a070256/)
 
-## Weekly Effort Report
+## Weekly Effort Reports
+
+---
+<details>
+  <summary><I>CmpE 352 Weekly Effort Reports</i></summary>
 
 <details>
   <summary><i>Week 1</i></summary>
@@ -117,4 +121,5 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 |Implemented Unit Tests For CommentService|  1h   |  Created [Tests](https://github.com/bounswe/bounswe2024group8/blob/dev/application/fanatic-backend/src/test/java/com/example/fanaticbackend/service/CommentServiceTest.java)       |     [#173](https://github.com/bounswe/bounswe2024group8/issues/173) |
 |Write Milestone 3 Report |  1h  |      |    |
 
+</details>
 </details>

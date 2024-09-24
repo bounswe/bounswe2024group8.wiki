@@ -4,6 +4,36 @@
 
 ## 🛠️Project
 
+## 🔍Research
+
+
+## 📁Assignments
+
+
+## 📝Meeting Notes
+
+
+## 👥Team Members
+- [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot)
+- [Dağhan Erdönmez](https://github.com/bounswe/bounswe2024group8/wiki/Da%C4%9Fhan-Erd%C3%B6nmez)
+- [Ceylanberk Tola](https://github.com/bounswe/bounswe2024group8/wiki/Ceylanberk-Tola)
+- [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
+- [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
+- [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
+- [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
+- [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
+- [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
+
+## 📄Templates
+- [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template)
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template)
+
+## ⚽️ 352 Material
+<details>
+  <summary><I>352 Material</i></summary>
+
+## 🛠️Project
+
 - [Final Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Final-Milestone-Report)
 - [Milestone 2 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)
 - [RAM](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM))
@@ -56,8 +86,3 @@
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template)
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Note-Template)
-
-## ⚽️ 352 Project
-<details>
-
-<\details> 

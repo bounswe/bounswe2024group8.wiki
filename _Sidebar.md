@@ -83,6 +83,8 @@
 - [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 - [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
 - [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
+- [Huseyin Turker Erdem](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem)
+- [Mehmet Tuluyhan Sozen](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2024group8/wiki/Team-Members-Template)

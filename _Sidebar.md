@@ -5,7 +5,7 @@
 ## 🛠️Project
 
 ## 🔍Labs
-
+- [Lab 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-1-Report)
 
 ## 📁Assignments
 

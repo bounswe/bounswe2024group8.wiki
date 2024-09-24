@@ -2,6 +2,7 @@
 | :------- | :--------- | :--- | :----------- |
 |Discord|Weekly Meeting|Thursdays at 20.00|All Group Members|
 |Whatsapp|Instant messaging & Decision making|Any time|All Group Members|
+|Labs|Weekly Meeting & Implementation|Tuesdays at 15.00|All Group Members|
 
 ***
 

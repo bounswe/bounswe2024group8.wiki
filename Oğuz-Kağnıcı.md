@@ -18,7 +18,7 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 - LinkedIn: [Oğuz Kağnıcı](https://www.linkedin.com/in/oğuz-kağnıcı-72a070256/)
 
-## Weekly Effort Reports
+## Weekly Effort Report
 
 ---
 <details>

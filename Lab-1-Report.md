@@ -1,7 +1,7 @@
 ## Table of Contents
 * [1 Executive Summary](#1-executive-summary)
     * [1.1 Summary of project and overall status](#11-summary-of-project-and-overall-status)
-        * [1.1.1 Summary](#111-summary)
+
     * [1.2 Decision-making and Assessment](#13-decision-making-and-assessment)
         * [1.2.1 Domain Choice](#131-domain-choice)
         * [1.2.2 Meeting Schedules and Documentation](#134-meeting-schedules-and-documentation)
@@ -15,9 +15,9 @@
 
 Meeting Notes of Lab 1 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-1-%E2%80%90-Sep-24).
 
-### 1.1.1 Summary
 
-As Group 8, our project is an information exchange forum for enthusiasts. As of Lab 1, we have not selected our domain yet. However, every member has been assigned to a role like following:
+
+As Group 8, our project is an information exchange forum for enthusiasts. As of Lab 1, we have not selected our domain yet. However, every member has been assigned to a role as following:
 
 Backend:
 - [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)

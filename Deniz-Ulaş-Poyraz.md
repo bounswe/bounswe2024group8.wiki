@@ -4,7 +4,7 @@ I'm a computer engineering student at Bogazici University and I am currently in 
 ## Technical Skills
 
 - Java/Python/C/C++/C#
-- Front End Frameworks: Familar with React JS, Slightly Familar with Angular
+- Front End Frameworks: Familiar with React JS, Slightly Familiar with Angular
 - Backend: Familiar with PHP,Django,NextJS Slightly Familiar with ASP.net 
 - Arduino Programming
 

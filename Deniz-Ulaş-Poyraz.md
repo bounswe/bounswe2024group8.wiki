@@ -22,7 +22,11 @@ Outside of my college courses, I am interested in robotics, PCB design, integrat
 If you would like to get in touch with me, you can reach me at [deniz.poyraz@std.bogazici.edu.tr](mailto:deniz.poyraz@std.bogazici.edu.tr).
 
 
-## CMPE 352 Weekly Effort Report
+## Weekly Effort Report
+
+<details>
+
+<summary><i>CMPE 352</i></summary>
 
 <details>
 <summary><i>Week 1</i></summary>
@@ -93,4 +97,5 @@ follow eachother, see their posted,liked,disliked and bookmarked posts.
 Added comment interactions(like,dislike,bookmark).
 Tried to connect everything to backend but failed because of my personal computer. 
 
+</details>
 </details>

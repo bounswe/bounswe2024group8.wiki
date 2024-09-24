@@ -1,14 +1,13 @@
 # About Me
 
-I'm a computer engineering student at Bogazici University and I am currently in my third year.
+I'm a computer engineering student at Bogazici University and I am currently in my fourth year.
 ## Technical Skills
 
-- Java 
-- Python
-- PHP
+- Java/Python/C/C++/C#
+- Front End Frameworks: Familar with React JS, Slightly Familar with Angular
+- Backend: Familiar with PHP,Django,NextJS Slightly Familiar with ASP.net 
 - Arduino Programming
-- C/C++
-- C#
+
 
 ## Personal Projects and Interests
 Outside of my college courses, I am interested in robotics, PCB design, integrated circuits and machine learning. I usually design and make use of electronic circuits when I'm creating personal projects.
@@ -23,7 +22,7 @@ Outside of my college courses, I am interested in robotics, PCB design, integrat
 If you would like to get in touch with me, you can reach me at [deniz.poyraz@std.bogazici.edu.tr](mailto:deniz.poyraz@std.bogazici.edu.tr).
 
 
-## Weekly Effort Report
+## CMPE 352 Weekly Effort Report
 
 <details>
 <summary><i>Week 1</i></summary>

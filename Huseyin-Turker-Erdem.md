@@ -30,7 +30,7 @@ I am interested in different kinds of games such as chess, basketball, video gam
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-| Create Wiki Page | 15 min | [Link](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin_Turker_Erdem) |  |
+| Create Wiki Page | 15 min | [Link](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem) |  |
 
 </details>
 

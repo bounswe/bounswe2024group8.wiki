@@ -1,6 +1,6 @@
 # About Me
 
-I am a junior computer engineering student at Bogazici University. I have experience on backend development. I work as Software Engineering Intern at Borusan Logistics. I have some experience in cybersecurity and game development, but these are not areas I want to work in in the future.
+I am a senior computer engineering student at Bogazici University. I have experience on backend development. I work as Software Engineering Intern at Borusan Logistics and Siemens. I have some experience in cybersecurity and game development, but these are not areas I want to work in in the future.
 
 ## Technical Skills
 
@@ -10,6 +10,7 @@ I am a junior computer engineering student at Bogazici University. I have experi
 - Java
 
 ## Work Experience
+- Working Student, Siemens, Feb 2023
 - SWE Intern, Borusan Logistics, Feb 2022
 
 ## Interests

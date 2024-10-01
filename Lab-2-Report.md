@@ -1,115 +1,172 @@
-TO BE UPDATED - draft
-
+Meeting Notes of Lab 2 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1).
 
 ## Table of Contents
+
 * [1 Executive Summary](#1-executive-summary)
 
-    * [1.1 Design of the Project](#11-decisions-about-the-design)
+    * [1.1 Design of the Project](#11-design-of-the-project)
 
         * [1.1.1 Domain Choice](#111-domain-choice)
 
-        * [1.1.2 Post Types](#112-meeting-schedules-and-documentation)
+        * [1.1.2 Post Types](#112-post-types)
 
-            * [1.1.2.1 Visual Post](#1121-wiki-organization)
-            * [1.1.2.2 Text-Only Post](#1122-)
+            * [1.1.2.1 Visual Posts](#1121-visual-posts)
+            * [1.1.2.2 Text-Only Posts](#1122-text-only-posts)
 
-        * [1.1.3 Feautures](#113-wiki-organization)
+        * [1.1.3 Features](#113-features)
 
-            * [1.1.3.1 Like-Dislike](#1131-wiki-organization)
-            * [1.1.3.1 Post](#1131-wiki-organization)
-            * [1.1.3.1 Tournaments/Contests](#113-wiki-organization)
-            * [1.1.3.1 Comments](#113-wiki-organization)
-            * [1.1.3.1 P](#1131-)
-            * [1.1.3.1 ](#1131-)
+            * [1.1.3.1 User Register](#1131-user-register)
+            * [1.1.3.2 User Login](#1132-user-login)
+            * [1.1.3.3 Posts](#1133-posts)
+            * [1.1.3.4 Like-Dislike](#1134-like-dislike)
+            * [1.1.3.5 Comments](#1135-comments)
+            * [1.1.3.6 Bookmarks](#1136-bookmarks)
+            * [1.1.3.7 Search](#1137-search)
+            * [1.1.3.8 Follow](#1138-follow)
+            * [1.1.3.9 Challenge Other Visual Posts](#1139-challenge-other-visual-posts)
 
-follow
-register
-login
---extra pass recovery
-reply as post - clash challenge compete
-bookmark
-search 
+        * [1.1.4 W3C Standard Choice](#114-w3c-standard)
 
-posts having tags
+        * [1.1.5 Name Choice for the App](#115-name-choice-for-the-app)
 
-app name 3Discussed
+    * [1.2 Concepts and Discussions About the Project](#12-concepts-and-discussions-about-the-project)
 
+        * [1.2.1 Tournaments](#121-tournaments)
 
+        * [1.2.2 User Scores](#122-user-scores)
 
+        * [1.2.3 Tags](#123-tags)
 
-        * [1.1.3.1 Concepts/Discussions](#1131-)
+        * [1.2.4 Categories](#124-categories)
 
-            * [1.1.3.1 Tournaments/Contests](#1131-)
+        * [1.2.5 Semantic Search](#124-semantic-search)
 
+* [2 Project Plan](#2-project-plan)
 
+    * [2.1 Roadmap](#21-roadmap)
 
+    * [2.2 Requirements](#22-requirements)
 
+    * [2.3 Issues](#23-issues)
 
-    * [1.2 Methods of the Project Plan](#11-decisions-about-the-design)
+    * [2.4 Elicitation Questions](#24-elicitation-questions)
 
-* [2 ](#2-)
+    * [2.5 Tech Stack](#25-tech-stack)
 
 
 # 1 Executive Summary
 
-## 1.1 Summary of project and overall status
+## 1.1 Design of the Project
 
-Meeting Notes of Lab 1 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-1-%E2%80%90-Sep-24).
+In this section, the details of the design of the project is included.
 
+### 1.1.1 Domain Choice
 
+As Group 8, our topic is to build a forum-like platform on a specific domain, such as football, chess, racing, etc. We decided our domain as 3D models, including from 3D animation videos to 3D printing blueprints. 
 
-As Group 8, our project is an information exchange forum for enthusiasts. As of Lab 1, we have not selected our domain yet. However, every member has been assigned to a role as following:
+### 1.1.2 Post Types
 
-Backend:
-- [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
-- [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
-- [Tuluyhan Sözen](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
+Our platform will have 2 kinds of posts in it.
 
-Frontend:
-- [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-Çanakçılı)
-- [Hüseyin Türker Erdem](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem)
-- [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ulaş-Poyraz)
+#### 1.1.2.1 Visual Posts
 
-Mobile:
-- [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-Çerli)
-- [Eren Dönmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
-- [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-Sönmez)
+Visual posts define all types of posts that has a data file, other than the text. These posts will build the ideas shared by the community.
 
+#### 1.1.2.1 Text-Only Posts
 
-Furthermore, new members introduced themselves and created their personal pages. Their page can be found above.
+This kind of posts will be used especially for discussions. People also should be able to ask questions to the community, which are not expected to have data files attached.
 
-Finally, we have archived our previous CmpE 352 Project, which can be found [here](https://github.com/bounswe/bounswe2024group8/tree/main/archive/application).
+### 1.1.3 Features
 
+#### 1.1.3.1 User Register
 
-## 1.2 Decision-making and Assessment
+Users should be able to create an account, using an email address.
 
-This section of our lab report outlines and evaluates the critical decisions and choices made throughout the development of our project. The focal points of this analysis include our conventions and methodologies pertaining to issue management, meetings, and wiki documentation.
+#### 1.1.3.2 User Login
 
-### 1.2.1 Domain Choice:
+Users should be able to login to the forum, so that they can be a part of the community.
 
-The selection of our project domain is a collaborative effort that will unfold over several discussions and meetings. Although we have considered various domains such as football and travel, we have not concluded our discussion in this lab, since some of our members was missing. Therefore, our final domain of choice is postponed to following days. 
+#### 1.1.3.3 Posts
 
+Posts can be shared by users of the community. The posts might be visual posts (by which the users share their ideas or productions to the community) or text-only posts (that helps users to navigate through, find or create ideas).
 
-### 1.2.2 Communication Plan:
+#### 1.1.3.4 Like-Dislike
 
-To maintain an organized approach to our meetings and lab sessions we have decided to select a different team member at each meeting and lab session to document the proceedings and formulate the action items.
+Users should be able to like or dislike posts, so that the posts can be rated with the number of likes and dislikes.
 
-Further details and schedule can be found in our [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
+#### 1.1.3.5 Comments
 
-### 1.2.3 Wiki Organization:
+The posts will have comments section, where the users can share their opinions about the post.
 
-We used the sidebar as a navigation aid, allowing users to quickly access different sections of the Wiki related to the project. We archived our work from CmpE 352 for convenience and a more organized view.
+#### 1.1.3.6 Bookmarks
 
+Since the objective of the platform is to receive and share ideas, the users might not utilize the idea that is shared on a post whenever they see. So, a user should be able to bookmark a post in order to utilize later.
 
-* Home serves as the main introduction and starting point of the Wiki, providing a quick summary and orientation to the project.
-* Project is where we keep the pages related to Milestones and upcoming projects
-* Research includes collected information and findings on various technical topics that support the project's development.
-* Assignments tracks specific tasks or deliverables assigned to team members over the course of the project.
-* Meeting Notes organizes the details of what was discussed during each team meeting, listed by date.
-* Team Members lists the names of individuals involved in the project, including their personalities and experiences.
-* Templates stores the frequently used page templates like Meeting Notes
+#### 1.1.3.7 Search
 
+Users might want to search an idea on the platform. So we want to implement a searching mechanism in the system so that a user shall find the ideas of specific things, such as toy cars.
+
+#### 1.1.3.8 Follow
+
+Users should be able to follow other users
+
+#### 1.1.3.9 Challenge Other Visual Posts
+
+Users might find some ideas insufficient or unsatisfactory. So if they have a brighter idea than the one they did not like, they can challenge them with another visual post, by sharing their own idea.
+
+### 1.1.4 W3C Standard Choice
+
+In the lab, we discussed about the W3C Standard and decided to talk about it in another meeting. We postponed this decision for now.
+
+### 1.1.5 Name Choice for the App
+
+We noticed that we have to find a name that represents our platform to name the application. We mentioned names like "3Design" and "3Discussed".
+
+## 1.2 Concepts and Discussions About the Project
+
+### 1.2.1 Tournaments
+
+We wanted to manage tournaments in the platform, in order to satisfy users' ambition. For now, we talked about organizing tournaments each week, where the posts will be ranked by likes and dislikes. We also want to build a reward system for the winners of the tournaments.
+
+### 1.2.2 User Scores
+
+Users with high number of likes, dislikes, shared posts, comments, and rewards from the tournaments will get score based on these attributes. So the platform will be a little ambitious place to get higher scores.
+
+### 1.2.3 Tags
+
+The posts will have tags, based on the context of the details of it. The user is supposed to add these tags. More details about the tags will be discussed in the future.
+
+### 1.2.4 Categories
+
+The posts will reside under specific categories, such as "3D Animation" category, or "3D Printing" category. We want to hold more than 10 categories.
+
+### 1.2.5 Semantic Search
+
+The platform is supposed to have the features of semantic search, just like CMPE352 project of Group 8 in Spring 2024. So, the users might navigate through the platform easily, find ideas they are asking for.
 
 # 2 Project Plan
 
-We will be using GitHub Project Roadmap to track our objectives and schedule. We have been using it to track our current issues but we have also planned and scheduled our future fundamental steps. You can inspect our roadmap [here](https://github.com/orgs/bounswe/projects/68/views/3). As of now, we have only included the design phase of the project.
+## 2.1 Roadmap
+
+Github Roadmap remains as our choice for project planning & tracking. We have been adding new items to our schedule on a regular basis and we will keep updating it once we proceed to implementation phase.
+
+## 2.2 Requirements
+
+We have prepared a draft for requirements and we are planning to deliver the final list in the following week.
+
+## 2.3 Issues
+
+We are constantly creating new issues based on our efforts and labeling them when necessary to sustain an organized environment. Furthermore, we associate those issues with our roadmap and milestones have a more precise plan. However, we could not make sure whether we should create issues that are assigned to multiple people or let everyone have their personal issues.
+
+## 2.4 Elicitation questions
+
+We are also planning to finalize our elicitaiton questions list after our meeting with the TA.
+
+## 2.5 Tech Stack
+
+We have decided to use Spring Boot for Backend and React for Frontend and Mobile platforms. Furthermore, we are planning to use Online 3D Viewer library for 3D file displaying purposes
+
+
+
+
+

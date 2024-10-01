@@ -28,15 +28,15 @@
 ## Discussion
 - Team decided on the domain: "Information sharing forum for 3D modeling and design".
 - Discussed possible technologies and [Online 3D Viewer](https://kovacsv.github.io/Online3DViewer/index.html) is selected as a candidate.
+- Discussion about the scope of the project.
 - Initial brainstorming on potential features to add to the forum.
 
 ## Action Items
 
 | # | Details | Assignee(s) | 
 | -- | -- | -- |
-| 1| Finalize the specific focus within the chosen domain. | All Team |
-| 2| Research and identify potential 3D viewing frameworks for mobile and front-end. | Mobile and Front-end Teams|
-| 3| Discussing new features to implement. | All Team |
-| 4| Meeting with one of the instructors for requirement elicitation. | All Team |
-| 5| Discussing W3 standards and selecting a suitable one. | All Team |
+| 1| Research and identify potential 3D viewing frameworks for mobile and front-end. [Mobile](https://github.com/bounswe/bounswe2024group8/issues/200) [Front-end](https://github.com/bounswe/bounswe2024group8/issues/201) | Mobile and Front-end Teams| 
+| 2| [Discussing new features to implement.](https://github.com/bounswe/bounswe2024group8/issues/199) | All Team |
+| 3| Meeting with one of the instructors for requirement elicitation. | All Team |
+| 4| [Discussing W3 standards and selecting a suitable one.](https://github.com/bounswe/bounswe2024group8/issues/202) | All Team |
 

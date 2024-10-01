@@ -36,17 +36,17 @@
 
 ## 🛠️Project
 
-- [Final Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Final-Milestone-Report)
-- [Milestone 2 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-2-Report)
-- [RAM](https://github.com/bounswe/bounswe2024group8/wiki/Responsibility-Assignment-Matrix-(RAM))
-- [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
-- [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams-Draft)
-- [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
-- [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)
-- [Elicitation Questions](https://github.com/bounswe/bounswe2024group8/wiki/Elicitation-Questions)
-- [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
-- [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)
-- [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report)
+- [Final Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Final-Milestone-Report)
+- [Milestone 2 Report](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Milestone-2-Report)
+- [RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))
+- [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Use-Case-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Sequence-Diagrams-Draft)
+- [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Class-Diagrams)
+- [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Requirements)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Elicitation-Questions)
+- [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Mockups)
+- [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Scenarios)
+- [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Milestone-1-Report)
 
 
 ## 🔍Research

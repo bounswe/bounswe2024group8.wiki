@@ -50,29 +50,29 @@
 
 
 ## 🔍Research
-- [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
-- [Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group8/wiki/Research-%E2%80%90-Linked-Data-and-SPARQL)
-- [Web Application Development](https://github.com/bounswe/bounswe2024group8/wiki/Web-Application-Development)
-- [API Development and Utilization](https://github.com/bounswe/bounswe2024group8/wiki/API-Development-and-Utilization)
-- [Wikidata and Wikidata API](https://github.com/bounswe/bounswe2024group8/wiki/Wikidata-and-Wikidata-API)
-- [Mobile Application Development](https://github.com/bounswe/bounswe2024group8/wiki/Mobile-Application-Development)
-- [Android Studio](https://github.com/bounswe/bounswe2024group8/wiki/Android-Studio)
-- [Git](https://github.com/bounswe/bounswe2024group8/wiki/Git)
+- [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Assignment-1)
+- [Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Research-%E2%80%90-Linked-Data-and-SPARQL)
+- [Web Application Development](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Web-Application-Development)
+- [API Development and Utilization](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-API-Development-and-Utilization)
+- [Wikidata and Wikidata API](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Wikidata-and-Wikidata-API)
+- [Mobile Application Development](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Mobile-Application-Development)
+- [Android Studio](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Android-Studio)
+- [Git](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Git)
 
 ## 📁Assignments
-- [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/Assignment-1)
+- [Assignment 1](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Assignment-1)
 
 ## 📝Meeting Notes
-- [Meeting Notes 10 ‐ May 10th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-10-%E2%80%90-May-10th)
-- [Meeting Notes 9 ‐ Apr 25th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-9-%E2%80%90-Apr-25th)
-- [Meeting Notes 8 ‐ Apr 21st](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-8%E2%80%90-Apr-21st)
-- [Meeting Notes 7 ‐ Apr 12th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-7-%E2%80%90-Apr-12nd)
-- [Meeting Notes 6 ‐ Mar 14th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-6-%E2%80%90-Mar-14th)
-- [Meeting Notes 5 ‐ Mar 11th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-5-%E2%80%90-Mar-11st)
-- [Meeting Notes 4 - Mar 7th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Mar-7th)
-- [Meeting Notes 3 - Mar 3rd](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-3-%E2%80%90-Mar-3rd)
-- [Meeting Notes 2 - Feb 22nd](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Feb-22nd)
-- [Meeting Notes 1 - Feb 18th](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-1-%E2%80%90-Feb-18th)
+- [Meeting Notes 10 ‐ May 10th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-10-%E2%80%90-May-10th)
+- [Meeting Notes 9 ‐ Apr 25th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-9-%E2%80%90-Apr-25th)
+- [Meeting Notes 8 ‐ Apr 21st](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-8%E2%80%90-Apr-21st)
+- [Meeting Notes 7 ‐ Apr 12th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-7-%E2%80%90-Apr-12nd)
+- [Meeting Notes 6 ‐ Mar 14th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-6-%E2%80%90-Mar-14th)
+- [Meeting Notes 5 ‐ Mar 11th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-5-%E2%80%90-Mar-11st)
+- [Meeting Notes 4 - Mar 7th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-4-%E2%80%90-Mar-7th)
+- [Meeting Notes 3 - Mar 3rd](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-3-%E2%80%90-Mar-3rd)
+- [Meeting Notes 2 - Feb 22nd](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-2-%E2%80%90-Feb-22nd)
+- [Meeting Notes 1 - Feb 18th](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Meeting-Notes-1-%E2%80%90-Feb-18th)
 
 ## 👥Team Members
 - [Sezer Çot](https://github.com/bounswe/bounswe2024group8/wiki/Sezer-%C3%87ot)

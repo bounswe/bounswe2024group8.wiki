@@ -14,6 +14,7 @@
 ## 📝Meeting Notes
 
 - [Meeting Notes 1 - Sep 24](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-1-%E2%80%90-Sep-24)
+- [Meeting Notes 2 - Oct 1](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1)
 
 ## 👥Team Members
 

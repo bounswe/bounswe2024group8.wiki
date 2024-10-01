@@ -37,6 +37,6 @@
 | -- | -- | -- |
 | 1| Research and identify potential 3D viewing frameworks for mobile and front-end. [Mobile](https://github.com/bounswe/bounswe2024group8/issues/200) [Front-end](https://github.com/bounswe/bounswe2024group8/issues/201) | Mobile and Front-end Teams| 
 | 2| [Discussing new features to implement.](https://github.com/bounswe/bounswe2024group8/issues/199) | All Team |
-| 3| Meeting with one of the instructors for requirement elicitation. | All Team |
+| 3| [Writing Requirements](https://github.com/bounswe/bounswe2024group8/issues/204) | TBD |
 | 4| [Discussing W3 standards and selecting a suitable one.](https://github.com/bounswe/bounswe2024group8/issues/202) | All Team |
 

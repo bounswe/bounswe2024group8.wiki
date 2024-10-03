@@ -1,6 +1,6 @@
 ##  Welcome to the bounswe2024group8 wiki! 🚧
 
-## Our Project: 3Deesign
+## Our Project: 3Design
 
 We are developing a 3D model-themed inspirational discussion and idea-sharing platform, similar to Reddit and Pinterest. Users will have the opportunity to share their 3D models, which can be viewed through an integrated 3D viewer.
 

@@ -9,6 +9,7 @@ Currently I am a junior computer engineering student at Bogazici University.
 
 ## Work Experience
 - SWE Intern @ Mindsite, Summer 2023
+- SWE Intern @ Peak, Summer 2024
 
 ## Personal Projects and Interests
 Outside of my studies and work, I enjoy working on personal coding projects, such as web scraping and console emulation. Recently, I have been also learning basic system design philosophies and data science.
@@ -19,6 +20,32 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 - LinkedIn: [Oğuz Kağnıcı](https://www.linkedin.com/in/oğuz-kağnıcı-72a070256/)
 
 ## Weekly Effort Report
+
+<details>
+  <summary><i>Week 1</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Writing Lab 1 Report    |    1h    |           Written [the report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-1-Report)          |        [#196](https://github.com/bounswe/bounswe2024group8/issues/196)        |
+|      Archiving legacy documentation      |   0.5h   |           Collected old documentation under CmpE 352          |         [#197](https://github.com/bounswe/bounswe2024group8/issues/197)        |
+|Searching libraries for our domain|2h|Found [Online 3D Viewer](https://kovacsv.github.io/Online3DViewer/index.html) to use in our project|  [#198](https://github.com/bounswe/bounswe2024group8/issues/198)        |
+
+
+</details>
+
+
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Writing Requirements    |    1h    |           Updated [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements)          | [#204](https://github.com/bounswe/bounswe2024group8/issues/204) |
+|      Taking the meeting notes for this week      |   0.5h   |           Took [the notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-3-%E2%80%90-Oct-3)          | |
+|   Refactoring README    |    1h    |           Updated [README](https://github.com/bounswe/bounswe2024group8/blob/main/README.md)          | [#206](https://github.com/bounswe/bounswe2024group8/issues/206) |
+
+
+
+</details>
 
 ---
 <details>

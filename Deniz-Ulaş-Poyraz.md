@@ -25,6 +25,34 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 ## Weekly Effort Report
 
 <details>
+  <summary><i>Week 1</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Editing my wiki page    |    0.5h    |    Edited [my wiki](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)          |       |
+
+
+
+</details>
+
+
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Researching W3C Standards for our project   |    1h    |   Commented our options | [#202](https://github.com/bounswe/bounswe2024group8/issues/202) |
+|  Researching 3D Viewer Libraries |   1h   | Wrote a simple react component for a library.  | [#201](https://github.com/bounswe/bounswe2024group8/issues/201) |
+
+
+
+
+</details>
+
+---
+
+
+<details>
 
 <summary><i>CMPE 352</i></summary>
 

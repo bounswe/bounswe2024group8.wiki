@@ -1,4 +1,4 @@
-Meeting Notes of Lab 3 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-3-%E2%80%90-Oct-1).
+Meeting Notes of Lab 3 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Oct-8).
 
 ## Table of Contents
 

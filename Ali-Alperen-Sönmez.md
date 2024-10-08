@@ -10,3 +10,28 @@ Hello! My name is Ali Alperen Sönmez and I am currently a computer engineering 
 ### Contact
 * Email - [ali.sonmez@boun.edu.tr](mailto:ali.sonmez@boun.edu.tr)
 * LinkedIn - [Linkedin Account](https://www.linkedin.com/in/ali-alperen-s%C3%B6nmez-88541b1b6/)
+
+## Weekly Effort Report
+
+<details>
+  <summary><i>Week 1</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Creating my personal page    |    15 min    | [My wiki page](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez/)          |    [Issue](https://github.com/bounswe/bounswe2024group8/issues/195)   |
+
+
+
+</details>
+
+
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Taking and organizing meeting notes    |    30 min   | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1)          |    |
+
+
+</details>
+

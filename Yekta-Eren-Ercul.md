@@ -24,6 +24,10 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 ## Weekly Effort Report
 
+---
+<details>
+  <summary><I>CmpE 352 Weekly Effort Reports</i></summary>
+
 <details>
   <summary><i>Week 1</i></summary>
 

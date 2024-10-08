@@ -47,9 +47,8 @@
     * 1.1.3.2 Users shall be able to create posts or interact with posts in every category. (See "1.1.4 Posts")
 
 * 1.1.4 Posts 
-        TODO: Determine the name for showcase and discussion tabs
     * 1.1.4.1 Visual Posts
-        * 1.1.4.1.1 Users shall be able to create and interact visual posts in each category under Showcase Tab. (See "1.2.1 Categories")
+        * 1.1.4.1.1 Users shall be able to create and interact visual posts in each category under Gallery Tab. (See "1.2.1 Categories")
         * 1.1.4.1.2 Users shall be able to reply another visual post while creating one to start a Challenge.
         * 1.1.4.1.3 Users shall not be able to create a visual-post without adding a 3D file.
         * 1.1.4.1.4 Users shall be able to submit one Visual Post per Category per week to participate in Tournaments.
@@ -102,7 +101,7 @@
 
     * 1.2.1.1 System shall contain various categories dedicated to certain fields in 3D modeling.
     * 1.2.1.2 Categories shall not be deleted or created by users.
-    * 1.2.1.3 Categories shall have two tabs, namely Showcase and Discussions. TODO: Finalize the name
+    * 1.2.1.3 Categories shall have two tabs, namely Gallery and Discussions. 
     * 1.2.1.4 Categories shall include a leaderboard based on tournament points
 
 * 1.2.2 Posts

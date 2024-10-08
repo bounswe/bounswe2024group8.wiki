@@ -28,8 +28,8 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
-|   Rewriting the homepage   |    1h    |           Rewritten [the homepage](https://github.com/bounswe/bounswe2024group8/wiki)          |        [#196](https://github.com/bounswe/bounswe2024group8/issues/203)        |
-
+|   Rewriting the homepage   |    1h    |           Rewritten [the homepage](https://github.com/bounswe/bounswe2024group8/wiki)          |        [#203](https://github.com/bounswe/bounswe2024group8/issues/203)        |
+|   Updating the Requirements  |    2h    |           Added Tournament and Challenge requirements, and made some refactoring to [the page](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements)          |        [#204](https://github.com/bounswe/bounswe2024group8/issues/204)        |
 
 </details>
 

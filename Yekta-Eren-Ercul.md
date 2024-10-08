@@ -33,6 +33,15 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 
 </details>
 
+<details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Taking the meeting notes for Oct 8   |    1h    |          Added the [page](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Oct-8)          |        [#218](https://github.com/bounswe/bounswe2024group8/issues/218)        |
+
+
+</details>
 ---
 <details>
   <summary><I>CmpE 352 Weekly Effort Reports</i></summary>

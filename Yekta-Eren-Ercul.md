@@ -23,6 +23,15 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 - LinkedIn: [Yekta Ercul](https://www.linkedin.com/in/yektaercul/)
 
 ## Weekly Effort Report
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Rewriting the homepage   |    1h    |           Rewritten [the homepage](https://github.com/bounswe/bounswe2024group8/wiki)          |        [#196](https://github.com/bounswe/bounswe2024group8/issues/203)        |
+
+
+</details>
 
 ---
 <details>

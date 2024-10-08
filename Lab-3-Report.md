@@ -3,11 +3,17 @@ Meeting Notes of Lab 3 can be found [here](https://github.com/bounswe/bounswe202
 ## Table of Contents
 
 * [1 Executive Summary](#1-executive-summary)
+    
     * [1.1 Preparing for Customer Meeting and Milestone 2](#11-preparing-for-customer-meeting-and-milestone-2)
+   
     * [1.2 Key Concepts and Discussions](#12-key-concepts-and-discussions)
+
 * [2 Project Plan](#2-project-plan)
+    
     * [2.1 Roadmap and Milestones](#21-roadmap-and-milestones)
+    
     * [2.2 Milestone 2 Deliverables](#22-milestone-2-deliverables)
+    
     * [2.3 Technical Stack](#23-technical-stack)
 ---
 

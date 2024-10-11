@@ -11,3 +11,7 @@ Hunter has just received his new 3D printer and is excited to try out some desig
 * Guests shall be able to register using their unique e-mail address, unique username and password. (Requirement 1.1.1.1)
 * Users shall be able to login using their email address and password. (Requirement 1.1.2.1)
 * Users shall be able to recover their account if they have forgotten their password.(Requirement 1.1.2.2)
+### Related Mock-Ups
+![Web_login](https://github.com/user-attachments/assets/d1249dbb-a1b4-449f-81c0-eb9dd53665ba)
+![Mobile_login](https://github.com/bounswe/bounswe2024group8/assets/115665998/42315150-e012-4656-85fd-fffd90bfbc42)
+

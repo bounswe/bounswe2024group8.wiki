@@ -6,6 +6,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) 
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)
+- [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
 
 ## 🔍Labs
 - [Lab 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-1-Report)

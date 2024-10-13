@@ -19,6 +19,40 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 # Weekly Effort Report
 
 <details>
+  <summary><i>Week 1</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Domain discussions  |  2h  |  Attended lab meeting and discussed possible domains and specific features applicable to each domain  |  No related issue  |
+
+</details>
+
+<details>
+  <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Research on mobile app development  |  3h  |  Checked different ways of navigating between screens in react native apps; comparing stack navigator to expo-router, checking tab navigations, drawer navigations, etc.  |  No related issue  |
+
+</details>
+
+<details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Creating Use Case Diagrams  |  3h  |  Created the [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)  |  [#211](https://github.com/bounswe/bounswe2024group8/issues/211)  |
+|  Mobile project initialization  |  1h  |  Created the [expo project](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile/3Design/mobile) and pushed it to 3design_mobile branch  |  [#217](https://github.com/bounswe/bounswe2024group8/issues/217)  |
+|  Adding login screen to the mobile application  |  3h  |  Implemented the login screen taking the mockups into consideration  |  [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  |
+|  Adding sign up screen to the mobile application  |  2h  |  Created the register screen  applying similar design to the login screen  |  [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  |
+
+
+</details>
+
+---
+<details>
+  <summary><I>CmpE 352 Weekly Effort Reports</i></summary>
+<details>
 <summary><i>Week 1</i></summary>
 
 |     Task Name     | Duration |         Result         |

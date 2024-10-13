@@ -17,8 +17,26 @@ Hunter has just received his new 3D printer and is excited to try out some desig
 
 ## 2 - Creating and Interacting with Posts
 
-/* TODO */
+Diyar, a regular 3D designer, opens the app to explore the Gallery Tab. He decides to create a visual post, knowing he needs to upload a 3D file to proceed. After selecting a category, he attaches his latest design and submits it, aware that he can only submit one post per category per week if he wants to participate in tournaments. While browsing other visual posts, Diyar notices one that catches his attention. He decides to challenge the creator by replying with another visual post, sparking a friendly competition. Later, in the Discussions Tab, Diyar writes a simple text-only post, adding a few tags to organize it. He doesn’t attach any files, as they aren’t allowed with text-only posts. After posting, he checks out other posts, liking a few and bookmarking the ones he finds useful. Diyar writes a short comment on one post he enjoys, keeping it under the 250-character limit. He can't tag anyone or reply to other comments, but he gives a few comments likes and dislikes before logging out for the day.
 
+### Acceptance Criteria
+
+
+* Users shall be able to create and interact visual posts in each category under Gallery Tab. (Requirement 1.1.4.1.1)
+* Users shall be able to reply another visual post while creating one to start a Challenge. (Requirement 1.1.4.1.2)
+* Users shall not be able to create a visual-post without adding a 3D file. (Requirement 1.1.4.1.3)
+* Users shall be able to submit one Visual Post per Category per week to participate in Tournaments. (Requirement 1.1.4.1.4)
+* Users shall be able to create and interact text-only posts in each category under Discussions Tab. (Requirement 1.1.4.2.1)
+* Users shall not be able to create a text-only post with an attached file. (Requirement 1.1.4.2.2)
+* Users shall be able to add tags to their own posts. (Requirement 1.1.4.3)
+* Users shall be able to like, dislike and bookmark a post. (Requirement 1.1.4.4)
+* Users shall be able to write a comment to a post. (See "1.1.5 Comments") (Requirement 1.1.4.5)
+* Users shall not be able to tag other users in the post. Only way to reply other than commenting is by Challenge.  (Requirement 1.1.4.6)
+* Users shall be able to write comments to the posts. (Requirement 1.1.5.1)
+* Comments shall contain at most 250 characters. (Requirement 1.1.5.2)
+* Users shall not be able to tag other users in the comment. (Requirement 1.1.5.3)
+* Users shall not be able to reply a comment with their comment. (Requirement 1.1.5.4)
+* Users shall be able to like or dislike a comment. (Requirement 1.1.5.5)
 
 ## 3 - Tournaments
 

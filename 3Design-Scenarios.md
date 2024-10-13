@@ -17,6 +17,8 @@ Hunter has just received his new 3D printer and is excited to try out some desig
 
 ## 2 - Creating and Interacting with Posts
 
+### Scenario
+
 Diyar, a regular 3D designer, opens the app to explore the Gallery Tab. He decides to create a visual post, knowing he needs to upload a 3D file to proceed. After selecting a category, he attaches his latest design and submits it, aware that he can only submit one post per category per week if he wants to participate in tournaments. While browsing other visual posts, Diyar notices one that catches his attention. He decides to challenge the creator by replying with another visual post, sparking a friendly competition. Later, in the Discussions Tab, Diyar writes a simple text-only post, adding a few tags to organize it. He doesn’t attach any files, as they aren’t allowed with text-only posts. After posting, he checks out other posts, liking a few and bookmarking the ones he finds useful. Diyar writes a short comment on one post he enjoys, keeping it under the 250-character limit. He can't tag anyone or reply to other comments, but he gives a few comments likes and dislikes before logging out for the day.
 
 ### Acceptance Criteria
@@ -39,6 +41,8 @@ Diyar, a regular 3D designer, opens the app to explore the Gallery Tab. He decid
 * Users shall be able to like or dislike a comment. (Requirement 1.1.5.5)
 
 ## 3 - Tournaments
+
+### Scenario
 
 Munzur, driven by his competitive nature, opens the app with one clear goal in mind: to dominate the weekly tournaments. The app presents several categories, each offering a different theme for visual posts, and Munzur quickly scans through them, eager to participate. He selects multiple categories, each demanding a distinct creative submission, and prepares his visual posts for each one. Characters, animations, props—he’s ready for them all. With his submissions finalized, he confidently uploads a different visual post for each category, knowing that once they're in, there’s no going back. He can’t edit them, but that doesn’t faze him—he trusts his skills. Munzur checks the Tournament leaderboard, monitoring each category he’s entered. The leaderboard updates regularly, and he eagerly watches as his rank fluctuates, pushing him to strategize better for next week. He’s obsessed with the rankings, knowing that placing in the top three will earn him valuable experience points, which are crucial for leveling up his profile. His goal is to stay ahead of everyone else. As the week progresses, Munzur’s focus never wavers. The leaderboard is his battleground, and he’s determined to see his name climb to the top. Every time he ranks in the top three, his profile is updated with new tournament achievements. This isn’t just about the tournament, it’s about sending others a message. Satisfied with his efforts, Munzur occasionally deletes some of his past submissions, making room for future ones. He knows he can’t alter what’s already submitted, but that only pushes him to perfect his entries before the deadline hits. He’s always thinking ahead, anticipating the next opportunity to rise above his competition. The tournament has become Munzur’s obsession, and as he closes the app, his mind is already planning for next week’s challenge.
 

@@ -60,3 +60,22 @@ Munzur, driven by his competitive nature, opens the app with one clear goal in m
 * Users shall not be able to edit their Tournament submissions. (Requirement 1.1.8.6)
 * Users shall be able to delete their Tournament submissions. (Requirement 1.1.8.7)
 
+## 4 - Updating Profile
+
+### Scenario
+
+Simon, always focused on his online image, frequently logs into the app to tweak his profile. This week, he decides it’s time for a change, so he updates his profile picture to something more polished. He also changes his username, careful to pick something that feels fresh and appealing, knowing he can only do this once a month. He considers updating his password for added security, then logs out after making the changes. Though he’d love to adjust his tournament ranking to look more impressive, Simon knows there’s no way to alter those points—he has to earn them. He also wants to change his email address since he doesn't use the current one frequently but there is no way to do it. Satisfied with how his profile looks, he leaves the app, already planning his next update.
+
+### Acceptance Criteria
+
+* Users shall be able to update their password. (Requirement 1.1.2.1.1)
+* Users shall be able to log out of their account. (Requirement 1.1.2.1.2)
+* Users shall be able to change their username once a month. (Requirement 1.1.2.1.3)
+* Users shall be able to change their profile picture. (Requirement 1.1.2.1.4)
+* Users shall be able to delete their account. (Requirement 1.1.2.1.5)
+* Users shall not be able to change their e-mail address. (Requirement 1.1.2.2.1)
+* Users shall not be able to modify their Tournament points or rankings. (Requirement 1.1.2.2.2)
+
+### Related Mock-Ups
+![Web_profile](https://github.com/user-attachments/assets/ad03365b-ceb3-4f75-840d-66b65322f04b)
+![Mobile_profile](https://github.com/user-attachments/assets/f0eb7111-7092-45b2-92c5-98507e21227b)

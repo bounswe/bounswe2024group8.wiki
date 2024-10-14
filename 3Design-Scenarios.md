@@ -79,3 +79,16 @@ Simon, always focused on his online image, frequently logs into the app to tweak
 ### Related Mock-Ups
 ![Web_profile](https://github.com/user-attachments/assets/ad03365b-ceb3-4f75-840d-66b65322f04b)
 ![Mobile_profile](https://github.com/user-attachments/assets/f0eb7111-7092-45b2-92c5-98507e21227b)
+
+## 5 - Challenges
+### Scenario
+
+Ilker, a novice who has only recently entered the world of 3D modeling, has finished working on the model of a spaceship that he is very proud of. He logs into his 3Design account and creates a visual post using his spaceship model, with a description detailing the technical capabilities of the spaceship in the model. He logs out, eagerly awaiting likes and positive feedback to his post. When he logs in again the next day, to his surprise, he sees that the reaction of the community to his post has not been as good as he thought. Furthermore, in his feed, he sees that another user with the username Victor has posted a challenge to his original post with a spaceship model that is way more detailed than the original. In the text part of his challenge post, Victor has also lightly mocked Ilker for the many mistakes he has made in his original model. After seeing that this challenge post by Victor has many more likes than his original post, Ilker is hit with a reality check and realizes that he still has a lot to learn about 3D modeling.
+
+### Acceptance Criteria
+
+* Users shall be able to login using their e-mail address and password. (Requirement 1.1.1.2.1)
+* Users shall be able to log out of their account. (Requirement 1.1.2.1.2)
+* Users shall be able to create and interact visual posts in each category under Gallery Tab. (Requirement 1.1.4.1.1)
+* Users shall be able to reply another visual post while creating one to start a Challenge. (Requirement 1.1.4.1.2)
+* Users shall not be able to tag other users in the post. Only way to reply other than commenting is by Challenge. (Requirement 1.1.4.6)

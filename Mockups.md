@@ -48,6 +48,21 @@
 <img width="177" alt="Ekran Resmi 2024-10-08 16 26 23" src="https://github.com/user-attachments/assets/f0eb7111-7092-45b2-92c5-98507e21227b">
 
 
+# CREATE POST
 
+## Web
+<img width="753" alt="Ekran Resmi 2024-10-14 11 09 19" src="https://github.com/user-attachments/assets/309dcdc4-6eac-49ae-971c-30443d2520d1">
+
+
+## Mobile
+<img width="146" alt="Ekran Resmi 2024-10-14 11 13 23" src="https://github.com/user-attachments/assets/ef52be73-2b58-47f2-a0d6-8030f476872c">
+
+# TOURNAMENT
+
+## Web
+<img width="769" alt="Ekran Resmi 2024-10-14 11 21 46" src="https://github.com/user-attachments/assets/13459412-664d-42a5-81a9-5061b1af4a59">
+
+## Mobile
+<img width="150" alt="Ekran Resmi 2024-10-14 11 25 07" src="https://github.com/user-attachments/assets/e6b06035-74d9-4f4f-846d-2ff8d46a3294">
 
 _Prepared by Oğuz Kağnıcı_

@@ -40,6 +40,10 @@ Diyar, a regular 3D designer, opens the app to explore the Gallery Tab. He decid
 * Users shall not be able to reply a comment with their comment. (Requirement 1.1.5.4)
 * Users shall be able to like or dislike a comment. (Requirement 1.1.5.5)
 
+### Related Mock-Ups
+![Web_create](https://github.com/user-attachments/assets/309dcdc4-6eac-49ae-971c-30443d2520d1)
+![Web_interact](https://github.com/user-attachments/assets/3e6671c1-09d9-48b3-ab0b-bb2969c4190c)
+
 ## 3 - Tournaments
 
 ### Scenario

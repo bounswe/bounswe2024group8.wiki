@@ -42,7 +42,7 @@
 
 * 1.1.3 Categories (See "1.2.1 Categories")
 
-    * 1.1.3.1 Users shall be able to subscribe or unsubscribe to any category.
+    * 1.1.3.1 Users shall be able to follow or unfollow any category.
     * 1.1.3.2 Users shall be able to create posts or interact with posts in every category. (See "1.1.4 Posts")
 
 * 1.1.4 Posts 

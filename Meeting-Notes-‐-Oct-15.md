@@ -27,13 +27,18 @@
 
 ## Discussion
 - Team decided on the semantic search algorithm.
-- Team decides on the W3C standard(specification for spoken presentation in html)
+- Team decided on the W3C standard(specification for spoken presentation in html)
 - Team progressed the class diagram.
-- Team fixed some issues on Sequence Diagrams
+- Team descovered and fixed some issues on Sequence Diagrams
 - Team discussed some relations on the Use Case Diagram
 
 ## Action Items
 
 | # | Details | Assignee(s) | 
 | -- | -- | -- |
-| 1| 1 | 1 | 
+| 1| Deploy backend app to a server | Backend Team | 
+| 2| Deploy frontend app to a server | Frontend Team | 
+| 3| Deploy the mobile app as an apk | Mobile Team | 
+| 4| Get all apps ready for the first demo | Everyone |
+| 5| Fully understand our W3c standard | Mobile and Frontend Teams |
+| 6| Create the RAM and fill it | Everyone |

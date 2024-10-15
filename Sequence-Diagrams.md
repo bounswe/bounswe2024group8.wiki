@@ -417,7 +417,7 @@ sequenceDiagram
 
   alt Tournament Active
     TournamentController -->> UserInterface: <tournament_active>
-    UserInterface ->> Database: savePost(user_id, title, content, category, tournament_entry)
+    UserInterface ->> TournamentController: savePost(user_id, title, content, category, tournament_entry)
     alt Success
       Database -->> UserInterface: <OK>
       UserInterface -->> User: Post created and entered into tournament successfully.
@@ -427,7 +427,7 @@ sequenceDiagram
     end
   else Tournament Not Active
     TournamentController -->> UserInterface: <no_tournament>
-    UserInterface ->> Database: savePost(user_id, title, content, category)
+    UserInterface ->> TournamentController: savePost(user_id, title, content, category)
     alt Success
       Database -->> UserInterface: <OK>
       UserInterface -->> User: Post created but no active tournament.

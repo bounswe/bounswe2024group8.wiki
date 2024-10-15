@@ -65,14 +65,14 @@
 ## Mobile
 <img width="150" alt="Ekran Resmi 2024-10-14 11 25 07" src="https://github.com/user-attachments/assets/e6b06035-74d9-4f4f-846d-2ff8d46a3294">
 
-# Search
+# SEARCH
 
 ## Web
 <img width="742" alt="Ekran Resmi 2024-10-15 16 45 57" src="https://github.com/user-attachments/assets/89b0c86e-513f-4ad5-91c6-bd0b44f58633">
 
 ## Mobile
 
-# Challenge
+# CHALLENGE
 
 ## Web
 <img width="739" alt="Ekran Resmi 2024-10-15 16 46 29" src="https://github.com/user-attachments/assets/efb44721-15a7-4c4d-9306-e87a73946b16">

@@ -33,6 +33,8 @@
         * 1.1.2.1.3 Change their username once a month.
         * 1.1.2.1.4 Change their profile picture.
         * 1.1.2.1.5 Delete their account.
+        * 1.1.2.1.6 Follow other users.
+
 
     * 1.1.2.2 Users shall not be able to:
         * 1.1.2.2.1 Change their e-mail address.
@@ -128,7 +130,7 @@
 
     * 1.2.4.1 The system shall filter the posts by the user and shows the feed as the home page.
     * 1.2.4.2 The feed shall be refreshable.
-    * 1.2.4.3 The feed shall have two tabs one for followings' posts other for subscribed categories' posts.
+    * 1.2.4.3 The feed shall contain followed users' and categories' posts.
 
 * 1.2.5 Tournaments
 

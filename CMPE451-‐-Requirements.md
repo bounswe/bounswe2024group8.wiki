@@ -123,7 +123,7 @@
 * 1.2.3 Search and Filtering
 
     * 1.2.3.1 The system shall allow users to search posts, Categories and users by semantic searching.
-    * 1.2.3.3 The system shall keep the search history of every user for better searching experience.
+    * 1.2.3.2 The system shall keep the search history of every user for better searching experience.
          
 * 1.2.4 Feed
 

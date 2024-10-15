@@ -15,7 +15,7 @@
 - [x] Yekta Eren Ercul
 - [x] Oğuz Kağnıcı
 - [x] Deniz Ulaş Poyraz
-- [] Hüseyin Türker Erdem
+- [ ] Hüseyin Türker Erdem
 - [x] Ali Alperen Sönmez
 - [x] Tuluyhan Sözen
 

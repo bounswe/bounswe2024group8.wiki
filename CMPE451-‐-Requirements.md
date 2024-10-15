@@ -82,7 +82,7 @@
         * 1.1.6.2.4 User's latest posts and comments.
 
 * 1.1.7 Searching
-    TODO: Decide semantic search structure
+        * 1.1.7.1 Users shall be able to view related items to entered keywords while searching.
 
 * 1.1.8 Tournaments
 
@@ -129,6 +129,7 @@
 
     * 1.2.3.1 The system shall allow users to search posts, Categories and users by semantic searching.
     * 1.2.3.2 The system shall keep the search history of every user for better searching experience.
+    * 1.2.3.3 The system shall use Wikidata to perform semantic search.
          
 * 1.2.4 Feed
 

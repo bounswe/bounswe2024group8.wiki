@@ -442,4 +442,4 @@ sequenceDiagram
 ```
 
 
-_Prepared By Oğuz Kağnıcı_
+_Prepared By Oğuz Kağnıcı, Improved and Reviewed By Deniz Ulaş Poyraz_

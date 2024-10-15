@@ -186,36 +186,36 @@ sequenceDiagram
 
 # Category
 
-## Subscribe to Category
+## Follow
 ```mermaid
 sequenceDiagram
   actor User
   participant UserInterface
   participant Database
 
-  User ->>UserInterface: subscribe(category)
-  UserInterface->>Database: subscribe(user_id,category)
+  User ->>UserInterface: follow(category)
+  UserInterface->>Database: follow(user_id,category)
   alt Success
    Database-->>UserInterface: <OK>
-   UserInterface-->>User: Subscribed to the category successfully.
+   UserInterface-->>User: Followed category successfully.
   else Failure
    Database-->>UserInterface: <ERROR>
    UserInterface-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
-## Unsubscribe from Category
+## Unfollow
 ```mermaid
 sequenceDiagram
   actor User
   participant UserInterface
   participant Database
 
-  User ->>UserInterface: unSubscribe(category)
-  UserInterface->>Database: unSubscribe(user_id,category)
+  User ->>UserInterface: unfollow(category)
+  UserInterface->>Database: unfollow(user_id,category)
   alt Success
    Database-->>UserInterface: <OK>
-   UserInterface-->>User: Unsubscribed from the category successfully.
+   UserInterface-->>User: Unfollowed category successfully.
   else Failure
    Database-->>UserInterface: <ERROR>
    UserInterface-->>User: <ERR_CODE, errorMessage>

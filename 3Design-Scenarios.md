@@ -60,6 +60,10 @@ Munzur, driven by his competitive nature, opens the app with one clear goal in m
 * Users shall not be able to edit their Tournament submissions. (Requirement 1.1.8.6)
 * Users shall be able to delete their Tournament submissions. (Requirement 1.1.8.7)
 
+### Related Mock-Ups
+<img width="769" alt="Ekran Resmi 2024-10-14 11 21 46" src="https://github.com/user-attachments/assets/bfa6d3e9-2836-4a5e-a99d-e5f5126365a5">
+
+
 ## 4 - Updating Profile
 
 ### Scenario
@@ -93,6 +97,10 @@ Ilker, a novice who has only recently entered the world of 3D modeling, has fini
 * Users shall be able to reply another visual post while creating one to start a Challenge. (Requirement 1.1.4.1.2)
 * Users shall not be able to tag other users in the post. Only way to reply other than commenting is by Challenge. (Requirement 1.1.4.6)
 
+### Related Mock-Ups
+<img width="739" alt="Ekran Resmi 2024-10-15 16 46 29" src="https://github.com/user-attachments/assets/e92e2ddb-3bac-431a-80df-3067bd8e4e4f">
+
+
 ## 6 - Semantic Search and Filtering 
 ### Scenario
 John Doe, an enthusiastic 3D modeler known for his intricate medieval designs, logs into the platform with his credentials. He is particularly interested in finding a specific Visual Post related to "medieval armor" that he remembers seeing last week in the Character Design Category. To begin, John types "medieval armor" into the search bar and selects the "Character Design" Category. The search results display all relevant posts, including both Visual Posts and Text-Only Posts. John then filters the results to show only Visual Posts and clicks on a specific post to view more details. After checking it out, he returns to the search results and adjusts the filters to view posts tagged as "Tournament Entry." Finding a post that intrigues him, he bookmarks it and leaves a like on another. Finally, John clears the search and starts a new search for posts created by a user he follows, who specializes in medieval armor designs. He also verifies that his previous search for "medieval armor" is logged in the search history feature.
@@ -105,3 +113,7 @@ John Doe, an enthusiastic 3D modeler known for his intricate medieval designs, l
 * The feed shall be refreshable. (Requirement  1.2.4.2)
 The application shall respond to user interactions within a maximum of 2 seconds for at least 90% of requests. (Requirement  2.4.1)
 * The application architecture shall be designed to accommodate an increase in user traffic by at least 100% without significant degradation in performance, which includes both horizontal and vertical scaling strategies. (Requirement  2.4.2)
+
+
+### Related Mock-Ups
+<img width="742" alt="Ekran Resmi 2024-10-15 16 45 57" src="https://github.com/user-attachments/assets/d5896148-0f4b-404a-bd18-34003682fce0">

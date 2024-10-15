@@ -1,12 +1,12 @@
 # MEETING
 ## Details 
-📅 Date: 03/10/2024
+📅 Date: 08/10/2024
 
-📍 Location: Discord
+📍 Location: BM B Floor
 
-🕐 Duration: 20.00 - 21.00
+🕐 Duration: 15.00 - 17.00
 
-📝 Note Taker: Oğuz Kağnıcı
+📝 Note Taker: Yekta Eren Ercul
 
 ## 👥 Attendees:
 - [x] Ersel Çanaklı

@@ -8,6 +8,8 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
+
 
 ## 🔍Labs
 - [Lab 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-1-Report)

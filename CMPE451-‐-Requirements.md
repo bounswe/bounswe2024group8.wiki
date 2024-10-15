@@ -1,7 +1,6 @@
 
 ## Glossary
 * **User:** A person that has logged in using their e-mail address and password.
-* **System Admin:** An administrative user role that is assigned by the developer team.
 * **Visual Post:** A type of content that must include one of the supported 3d file formats along with optional title and text.
 * **Text-Only Post:** A type of content that must only contain text and title for discussion purposes.
 * **Category:** Pre-defined subgroups each dedicated to certain field in 3D modeling.
@@ -24,7 +23,7 @@
 
     * 1.1.1.2 Users shall be able to:
         * 1.1.1.2.1 Login using their e-mail address and password.
-        * 1.1.1.2.2 Recover their account if they have forgotten their password.
+
 
 * 1.1.2 Account Actions
 
@@ -73,7 +72,7 @@
 
 * 1.1.6 Profile
 
-    * 1.1.6.1 Users shall have a profile (personal page) visible to guests and users.
+    * 1.1.6.1 Users shall have a profile (personal page) visible to users.
     * 1.1.6.2 At the profile, other users shall be able to see:
         * 1.1.6.2.1 User's profile picture.
         * 1.1.6.2.2 User's Tournament points, rankings and achievements.

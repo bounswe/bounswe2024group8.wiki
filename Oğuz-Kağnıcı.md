@@ -162,4 +162,17 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 |Write Milestone 3 Report |  1h  |      |    |
 
 </details>
+
+
+Individual Contribution For Customer Milestone1
+
+
+Responsibilities:
+For this project, I will be working on backend and for the first milestone, I have been assigned various documentation tasks and several endpoint design/implementation work.
+
+Main Contributions:
+I have spent most of my time doing design and documentation work. At the start of the semester, I have started by archiving legacy and irrelevant wiki pages and refactoring some of them suitable to our new project. [#197](https://github.com/bounswe/bounswe2024group8/issues/197) Then, I have conducted a comprehensive research on which domain to choose and which external libraries can be utilized. [#198](https://github.com/bounswe/bounswe2024group8/issues/198) After we have decided our domain and moved on, I have written requirements, created sequence diagrams and mockups [#204](https://github.com/bounswe/bounswe2024group8/issues/204), [#215](https://github.com/bounswe/bounswe2024group8/issues/215), [#207](https://github.com/bounswe/bounswe2024group8/issues/207). Finally, I have written necessary SPARQL queries to implement semantic search feature using Wikidata and implemented create discussion post endpoint.
+
+
+
 </details>

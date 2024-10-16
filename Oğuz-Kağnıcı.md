@@ -47,6 +47,19 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 </details>
 
+<details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Updating Requirements    |    0.5h    |           Updated [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements)          |  |
+|      Creating Sequence Diagrams      |   3h   |           Created [Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)          | [#215](https://github.com/bounswe/bounswe2024group8/issues/215) |
+|   Creating Mockups    |    3h    |           Created [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)          | [#207](https://github.com/bounswe/bounswe2024group8/issues/207) |
+
+
+
+</details>
+
 ---
 <details>
   <summary><I>CmpE 352 Weekly Effort Reports</i></summary>

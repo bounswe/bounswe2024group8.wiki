@@ -42,10 +42,21 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |  Creating Use Case Diagrams  |  3h  |  Created the [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)  |  [#211](https://github.com/bounswe/bounswe2024group8/issues/211)  |
-|  Mobile project initialization  |  1h  |  Created the [expo project](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile/3Design/mobile) and pushed it to 3design_mobile branch  |  [#217](https://github.com/bounswe/bounswe2024group8/issues/217)  |
+|  Mobile project initialization  |  1h  |  Created the [expo project](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile/3Design/mobile) and pushed it to [3design_mobile](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile) branch  |  [#217](https://github.com/bounswe/bounswe2024group8/issues/217)  |
 |  Adding login screen to the mobile application  |  3h  |  Implemented the login screen taking the mockups into consideration  |  [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  |
 |  Adding sign up screen to the mobile application  |  2h  |  Created the register screen  applying similar design to the login screen  |  [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  |
 
+</details>
+
+<details>
+  <summary><i>Week 4</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Updating the use case diagram  |  15m  |  Updated the [use case diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram) after reviewing with the team at the lab  |  [#211](https://github.com/bounswe/bounswe2024group8/issues/211)  |
+|  Organizing the file structure for mobile project  |  1h  |  Updated the file structure, created new folders, files, moved some files to different directories, etc. and pushed it to [3design_mobile branch](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile)  |  [#236](https://github.com/bounswe/bounswe2024group8/issues/236)  |
+|  Create a side bar menu for category selection  |  3h  |  Added side bar menu to gallery and discussion screens, added a left menu button to toggle the side bar menu and pushed it to [3design_mobile](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile) branch  |  [#237](https://github.com/bounswe/bounswe2024group8/issues/237)  |
+|  Create a bottom tab bar menu to navigate between screens  |  3h  |  Added tab bar menu to select a screen to view, added feed, create-post, gallery, discussion and profile as tab bar menu options and also created the screen components to navigate for each menu option. Added relevant logos to menu options and removed the titles.  |  [#238](https://github.com/bounswe/bounswe2024group8/issues/238)  |
 
 </details>
 

@@ -110,8 +110,9 @@
         * 1.2.2.1.1 Visual Posts shall have a 3D file in one of the supported formats.
         * 1.2.2.1.2 Visual Posts shall be created under the Showcase Tab.
         * 1.2.2.1.3 Visual Posts submitted for Tournaments shall be marked accordingly.
-        * 1.2.2.1.4 3D files attached can be at most 10MB.
-        * 1.2.2.1.5 Text content can be at most 256 characters.
+        * 1.2.2.1.4 3D files attached shall be at most 10MB.
+        * 1.2.2.1.5 Text content shall be at most 256 characters.
+        * 1.2.2.1.6 3D Files shall be viewed in a dedicated window that allows interaction.
 
 
 

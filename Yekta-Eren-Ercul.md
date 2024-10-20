@@ -39,10 +39,26 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |   Taking the meeting notes for Oct 8   |    1h    |          Added the [page](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-4-%E2%80%90-Oct-8)          |        [#218](https://github.com/bounswe/bounswe2024group8/issues/218)        |
-
+|   Created most of the Class Diagram.   |    2h    |          Created the [page](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)          |        [#209](https://github.com/bounswe/bounswe2024group8/issues/209)       |
 
 </details>
+
+
+<details>
+  <summary><i>Week 4</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   In this week's meeting designed how we going to implement the semantic search structure and explain it to Oguz.   |    1h    |          Briefly explained in the [lab report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-Report-4)         |        [#219](https://github.com/bounswe/bounswe2024group8/issues/219)       |
+|   Created the backend. A basic runnable version of it.   |    2h    |          Created the basic rest api [in this pr](https://github.com/bounswe/bounswe2024group8/pull/235)          |        [#228](https://github.com/bounswe/bounswe2024group8/issues/228)       |
+|   Connected database to backend.   |    1h    |          Connected the db [in this pr](https://github.com/bounswe/bounswe2024group8/pull/239)         |        [#224](https://github.com/bounswe/bounswe2024group8/issues/224)       |
+|   Created signup endpoint for backend.   |    1h    |          Created the needed components [in this pr](https://github.com/bounswe/bounswe2024group8/pull/239)         |        [#221](https://github.com/bounswe/bounswe2024group8/issues/221)       |
+|   Created login endpoint for backend.   |    1h    |          Created the needed components [in this pr](https://github.com/bounswe/bounswe2024group8/pull/239)         |        [#225](https://github.com/bounswe/bounswe2024group8/issues/225)       |
+</details>
+
+
 ---
+
 <details>
   <summary><I>CmpE 352 Weekly Effort Reports</i></summary>
 

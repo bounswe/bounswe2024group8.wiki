@@ -62,6 +62,7 @@
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Mockups)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Scenarios)
 - [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Milestone-1-Report)
+- [Milestone1 Presentation Login - Create Account](https://github.com/bounswe/bounswe2024group8/wiki/Milestone1-Presentation-%E2%80%90-Login-and-Create-Account)
 
 
 ## 🔍Research

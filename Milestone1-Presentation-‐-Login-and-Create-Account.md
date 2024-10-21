@@ -50,7 +50,7 @@
 - **Action:** Elena Smith, an existing user, tries to create a new account.
 - **Details:** She enters her email `esmith1@gmail.com`, username `esmith1`, and a new password.
 - **Outcome:** Registration fails.
-- **System Response:** An error message displays: "Email 'esmith1@gmail.com' is already associated with an account."
+- **System Response:** An error message displays: "Email `esmith1@gmail.com` is already associated with an account."
 
 **2.2 Successful Login with Existing Credentials**
 

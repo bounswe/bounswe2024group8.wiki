@@ -9,6 +9,7 @@
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
+- [Milestone1 Presentation Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Milestone1-Presentation-%E2%80%90-Login-and-Create-Account)
 
 
 ## 🔍Labs
@@ -62,7 +63,6 @@
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Mockups)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Scenarios)
 - [Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-352-%E2%80%90-Milestone-1-Report)
-- [Milestone1 Presentation](https://github.com/bounswe/bounswe2024group8/wiki/Milestone1-Presentation-%E2%80%90-Login-and-Create-Account)
 
 
 ## 🔍Research

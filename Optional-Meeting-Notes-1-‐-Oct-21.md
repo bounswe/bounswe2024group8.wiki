@@ -39,7 +39,8 @@ Here's the revised version of your meeting notes with grammar and clarity improv
 
 | #  | Details                          | Assignee(s)      |  
 |----|----------------------------------|------------------|  
-| 1  | Prepare customer presentation     | Oğuz, Yekta      |  
+| 1  | Present customer presentation     | Oğuz, Yekta      |  
 | 2  | Clarify W3C standards compliance  | Deniz            |  
 | 3  | Deploy the mobile app as an APK   | Onur             |  
 | 4  | Ensure all apps are ready for demo| Everyone         |
+| 5  | Handling Deployment               | Türker           |

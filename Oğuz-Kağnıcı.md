@@ -178,7 +178,9 @@ Code-related significant issues:
 | :-----: | :---: | :-: |
 | Implement Wikidata Service | [#244](https://github.com/bounswe/bounswe2024group8/issues/244) | [#241](https://github.com/bounswe/bounswe2024group8/pull/241) |
 | Review Authentication Endpoints | | [#239](https://github.com/bounswe/bounswe2024group8/pull/239)|
+| Review Frontend PR | | [#250](https://github.com/bounswe/bounswe2024group8/pull/250)|
 | Deploy Backend for customer milestone | [#220](https://github.com/bounswe/bounswe2024group8/issues/220) | |
+
 
 Non-code-related significant issues:
 | Summary | Issue |

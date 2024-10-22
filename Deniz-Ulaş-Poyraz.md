@@ -49,6 +49,18 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 
 </details>
 
+<details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Initializing the frontend react project.  |    1h    |   Initilized the project and pushed it to git. | [#229](https://github.com/bounswe/bounswe2024group8/issues/229) |
+|  Creating a Login Page |   1h   | Created the login page. Made it ready for the backend connection. | [#226](https://github.com/bounswe/bounswe2024group8/issues/226) |
+|  Creating a Sign Up Page |   1h   | Created the registration page. Made it ready for the backend connection. | [#223](https://github.com/bounswe/bounswe2024group8/issues/223) |
+|  Creating Scenarios |   1.5h   | Wrote scenarios for User Registration and Login, Creating and Interacting with Posts, Tournaments, Updating Profile  | [#208](https://github.com/bounswe/bounswe2024group8/issues/208) |
+|  Contrubuting To Sequence Diagrams |   0.5h   | Reviewed the sequence diagrams created by Oğuz. Added the missing 2 diagrams.  | [#215](https://github.com/bounswe/bounswe2024group8/issues/215) |
+</details>
+
 ---
 
 

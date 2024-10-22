@@ -60,6 +60,20 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 </details>
 
+<details>
+  <summary><i>Week 4</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Prepare SPARQL queries and implement Wikidata Service    |    3h    |           Implemented [Service](https://github.com/bounswe/bounswe2024group8/blob/main/3Design/backend/threedesign/src/main/java/boun/group8/threedesign/service/WikidataService.java)          | [#244](https://github.com/bounswe/bounswe2024group8/issues/244)  |
+|      Creating Dockerfile for Backend     |   0.5h   |           Created [Dockerfile](https://github.com/bounswe/bounswe2024group8/blob/main/3Design/backend/Dockerfile)          | [#245](https://github.com/bounswe/bounswe2024group8/issues/245) |
+
+
+
+
+</details>
+
+
 ---
 <details>
   <summary><I>CmpE 352 Weekly Effort Reports</i></summary>

@@ -179,6 +179,8 @@ Code-related significant issues:
 | Implement Wikidata Service | [#244](https://github.com/bounswe/bounswe2024group8/issues/244) | [#241](https://github.com/bounswe/bounswe2024group8/pull/241) |
 | Review Authentication Endpoints | | [#239](https://github.com/bounswe/bounswe2024group8/pull/239)|
 | Review Frontend PR | | [#250](https://github.com/bounswe/bounswe2024group8/pull/250)|
+| Review Dockerfile for Frontend PR | | [#251](https://github.com/bounswe/bounswe2024group8/pull/251)|
+| Review Mobile PR | | [#252](https://github.com/bounswe/bounswe2024group8/pull/252)|
 | Deploy Backend for customer milestone | [#220](https://github.com/bounswe/bounswe2024group8/issues/220) | |
 
 
@@ -193,7 +195,7 @@ Non-code-related significant issues:
 | Creating mockups | [#207](https://github.com/bounswe/bounswe2024group8/issues/207) |
 
 Pull Requests:
-As mentioned above, I have reviewed the pull request regarding initialization and authentication endpoint implementation. [#239](https://github.com/bounswe/bounswe2024group8/pull/239) Then, I have implemented Wikidata service and created a pull request. [#244](https://github.com/bounswe/bounswe2024group8/issues/244)
+As mentioned above, I have reviewed the pull request regarding initialization and authentication endpoint implementation. [#239](https://github.com/bounswe/bounswe2024group8/pull/239) Then, I have implemented Wikidata service and created a pull request. [#244](https://github.com/bounswe/bounswe2024group8/issues/244). Finally, I have reviewed initial pull requests for mobile and frontend apps.
 
 Additional Information:
 I have also conducted a research about W3C standards and participated in all meetings. 

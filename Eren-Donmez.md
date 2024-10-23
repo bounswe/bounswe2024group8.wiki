@@ -19,28 +19,12 @@ Apart from schoolwork and professional endeavors, I am developing a script that 
 ## Contact
 You can contact me at edonmez2001@gmail.com.
 
-# Personal Effort - CMPE 352
+## Personal Effort - CMPE 451
 
-### Week 1
-- Created personal wiki page
-- Did research about various Github repositories. Documented my findings about the CPython repo on the wiki
-
-### Week 4
-- Conducted research about linked data and SPARQL. Documented my findings on the wiki
-
-### Week 5
-- Wrote the requirements elicitation questions wiki page
-- Added the glossary section to the requirements wiki page
-
-### Week 6
-- Wrote the challenges section in the Milestone 1 Report.
-
-### Week 9
-- Created a wiki page that contains information about Git, and some useful Git commands
-- Created a use case diagram for the project
-
-### Week 10
-- Followed a React Native tutorial to learn more about the framework
-- Added a main menu to the mobile app
-- Added a dropdown menu in the registration page of the mobile app to allow the user to choose their team
-- Integrated the mobile app with the deployed backend
+- Organized the wiki to prevent potential naming conflicts between CMPE 352 and CMPE 451 pages. Also organized the wiki sidebar. ([#194](https://github.com/bounswe/bounswe2024group8/issues/194), [#197](https://github.com/bounswe/bounswe2024group8/issues/197))
+- Evaluated the possible options and then selected the most viable one among the 3D model viewer libraries that could be used for the mobile app. ([#200](https://github.com/bounswe/bounswe2024group8/issues/200))
+- Contributed to creating the use-case diagrams. ([#211](https://github.com/bounswe/bounswe2024group8/issues/211))
+- Contributed to creating the initial expo project for the mobile app. ([#217](https://github.com/bounswe/bounswe2024group8/issues/217))
+- Prepared and submitted the Lab 4 Report. ([#234](https://github.com/bounswe/bounswe2024group8/issues/234))
+- Implemented the feed page for the mobile app. ([#240](https://github.com/bounswe/bounswe2024group8/issues/240))
+- Contributed to making the initial configuration to build an apk for the mobile app. ([#248](https://github.com/bounswe/bounswe2024group8/issues/248))

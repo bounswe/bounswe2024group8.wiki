@@ -22,7 +22,7 @@ Legend:
 |Discussion on W3C and W3C Standards|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🟡  |    ⬜      |    ⬜       |    🟡      |    ⬜       | 
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜      |    🔴      |    ⬜      |   ⬜      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Creating Class Diagrams|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟡     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Class Diagrams|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🔴     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Use Case Diagrams|    ⬜    |      |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    🔴      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |     ⬜     |     ⬜     |    ⬜    | ⬜     |    ⬜      |    🔴      |    ⬜      |    ⬜      |
 |Frontend Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🔵       |    ⬜      |    ⬜       | 

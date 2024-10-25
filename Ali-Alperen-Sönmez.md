@@ -19,6 +19,7 @@ Hello! My name is Ali Alperen Sönmez and I am currently a computer engineering 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |   Creating my personal page    |    15 min    | [My wiki page](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez/)          |    [Issue](https://github.com/bounswe/bounswe2024group8/issues/195)   |
+|   Revising the issue template    |    15 min    | [Commit](4cdfe1adba38237209fff1132d42a12eae88d063)   |
 
 
 
@@ -27,6 +28,39 @@ Hello! My name is Ali Alperen Sönmez and I am currently a computer engineering 
 
 <details>
   <summary><i>Week 2</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Taking and organizing meeting notes    |    30 min   | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1)          |    |
+
+
+</details>
+
+
+<details>
+  <summary><i>Week 3</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Taking and organizing meeting notes    |    30 min   | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1)          |    |
+
+
+</details>
+
+
+<details>
+  <summary><i>Week 4</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Taking and organizing meeting notes    |    30 min   | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1)          |    |
+
+
+</details>
+
+
+<details>
+  <summary><i>Week 5</i></summary>
 
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|

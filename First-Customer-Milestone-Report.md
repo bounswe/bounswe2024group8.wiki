@@ -72,8 +72,11 @@ To be filled
 
 ## 3.1 Diagrams
 
-For class diagrams, we utilized draw.io since it already had built-in objects we could use, making our job much easier. Additionally, we could work simultaneously in draw.io in a single project with our work partners, which was a huge advantage. 
-(To be filled by sequence and use case diagram asignees)
+For class diagrams, we utilized draw.io since it already had built-in objects we could use, making our job much easier. Additionally, we could work simultaneously in draw.io in a single project with our work partners, which was a huge advantage.
+
+For sequence diagrams, we have used GitHub editor with mermaid syntax, which was more than enough to create informative sequence diagrams for the scope of our project.
+
+(To be filled use case diagram asignees)
 
 ## 3.2 Communication Media
 

@@ -111,7 +111,7 @@ We are using React JS with webpack package bundler for our frontend application.
 
 ## 3.7 Mobile
 
-(To be filled)
+We are using React Native as the mobile framework, and we utilize Expo to simplify the development and build process. Both of these are widely regarded as very dependable options by the community, and it makes perfect sense for us to use this stack.
 
 ## 3.8 Cloud and Deployment
 

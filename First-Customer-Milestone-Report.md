@@ -177,7 +177,7 @@ The pull request concerning the mobile feed page implementation can be found her
 
 - Pull Requests:
 
-    I created pull request after I implemented feed page and post features [#242](https://github.com/bounswe/bounswe2024group8/pull/242). Also reviewed the pull request crated by my teammates [#243](https://github.com/bounswe/bounswe2024group8/pull/243).
+    I created pull request after I implemented feed page and post features [#242](https://github.com/bounswe/bounswe2024group8/pull/242). Also reviewed the pull request created by my teammates [#243](https://github.com/bounswe/bounswe2024group8/pull/243).
 
 - Additional Information:
 

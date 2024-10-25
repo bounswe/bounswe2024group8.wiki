@@ -19,28 +19,28 @@ Legend:
 |Specify Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |   ⬜     |    🟡     |    ⬜      |    🔴      |
 |Create Requirements Page For The Project|    🔵    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    🟡      |    ⬜      |    🟡      |
 |Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Discussion on W3C and W3C Standards|    🟢    |     ⬜      |     🟡     |    ⬜    |   🟡  |    ⬜      |    ⬜       |    🟡      |    ⬜       | 
+|Discussion on W3C and W3C Standards|    🟢    |     ⬜      |     🟡     |    ⬜    |   🟡  |    🟡     |    ⬜       |    🟡      |    ⬜       | 
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜      |    🔴      |    ⬜      |   🔵      |
 |Create User Scenarios|    ⬜    |    ⬜    |     🔴     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Class Diagrams|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟡     |    ⬜      |    ⬜      |    ⬜      |    🔴      |
-|Creating Use Case Diagrams|    ⬜    |   ⬜   |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    🔴      |    ⬜      |
+|Creating Use Case Diagrams|    ⬜    |   ⬜   |     ⬜     |    ⬜    | ⬜     |    🔵      |    ⬜      |    🔴      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |     ⬜     |     🟡     |    ⬜    | ⬜     |    ⬜      |    🔴      |    ⬜      |    ⬜      |
 |Frontend Initialization and First-Time Setup|    ⬜    |     ⬜      |     🔴     |    ⬜    |   ⬜  |    ⬜      |    🔵       |    ⬜      |    ⬜       | 
 |Backend Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    🔴       | 
 |Mobile App Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🔵       |    🔴     |    ⬜       | 
-|Evaluate and Select Optimal 3D Viewing Framework for Frontend|    ⬜    |     ⬜      |     🟡     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Evaluate and Select Optimal 3D Viewing Framework for Frontend|    ⬜    |     ⬜      |     🟡     |    ⬜    |   ⬜  |    🟡     |    ⬜       |    ⬜      |    ⬜       | 
 |Evaluate and Select Optimal 3D Viewing Framework for Mobile|    🔵    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🟡      |    ⬜       | 
 |Creating Database and Connecting it to Backend|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    🔴       | 
-|FE - Creating a Sign Up Page|    ⬜    |     ⬜      |     🔴     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|FE - Creating a Sign Up Page|    ⬜    |     ⬜      |     🔴     |    ⬜    |   ⬜  |    🟡       |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Creating a Sign Up Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🔴      |    ⬜       |
 |BE - Creating a Sign Up Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    🔴       |  
-|FE - Creating a Login Page|    ⬜    |     ⬜      |     🔴     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|FE - Creating a Login Page|    ⬜    |     ⬜      |     🔴     |    ⬜    |   ⬜  |    🟡      |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Creating a Login Page|    🔵    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🔴      |    ⬜       | 
 |BE - Creating a Login Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🔵  |    ⬜      |    ⬜       |    ⬜      |    🔴       | 
-|FE - Create Feed Page|    ⬜    |     ⬜      |     🟡     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|FE - Create Feed Page|    ⬜    |     ⬜      |     🟡     |    ⬜    |   ⬜  |    🔴     |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🔴      |    ⬜       | 
 |BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🟡  |    ⬜      |    🔴       |    ⬜      |    🔵       | 
-|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     🔵     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴       |    ⬜      |
+|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     🔵     |    ⬜    | ⬜    |    🟡     |    ⬜      |    🔴       |    ⬜      |
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |FE - For Home Page Add The Create Post Dialog|    ⬜    |     ⬜      |     🔴     |    ⬜    |    🔵  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    ⬜       |

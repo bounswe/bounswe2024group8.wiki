@@ -191,6 +191,41 @@ I have also conducted a research about W3C standards and participated in all mee
 
 
 ## [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
+- Responsibilities: In this project, I am working on development of the mobile application. For the first customer milestone, I was responsible for:
+
+  - Use Case Diagrams
+  - Mobile Project Initialization
+  - Login Screen Design and Backend Integration
+  - Register Screen and Backend Integration
+  - Creation of Feed, CreatePost, Gallery, Discussion and Profile Screens
+  - App Navigation Implementation For These Screens and Also For Categories Under Gallery and Discussion Screens
+
+- Main Contributions:
+
+  - I created the use case diagrams and asked for review from the team and the assistant at the lab and updated and completed it accordingly.
+  - As part of the mobile team, I initialized our react native-expo project and then created the login and register screens implementing the design, backend integration and the navigation between screens. Then, I created feed, createpost, gallery, discussion and profile screens and added bottom tab navigator to navigate between these five screens. I, then, added drawer navigator for gallery and discussion screens to let user choose category from sidebar menu in these screens. I also created the apk build for the application.
+
+- Code-related significant issues:
+
+  |                   Summary                    |                              Issue                               |                                                  Commit                                                 |                              PR                               |
+  | :------------------------------------------: | :--------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------: |
+  |        Mobile project initialization         |  [#217](https://github.com/bounswe/bounswe2024group8/issues/217) | [86afe40](https://github.com/bounswe/bounswe2024group8/commit/86afe40a159b1d6d9febe987a0e4be67e0c0d69d) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  |       Implementation Of Login Screen         | [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  | [d699e79](https://github.com/bounswe/bounswe2024group8/commit/d699e7993cba9d97782f680fcec5564e48de1e80) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  |       Implementation Of Signup Screen        |  [#222](https://github.com/bounswe/bounswe2024group8/issues/222) | [225df2d](https://github.com/bounswe/bounswe2024group8/commit/225df2d875a216ff32df893429dfd353c18f89b8) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  | Organizing File Structure OF Mobile Project  | [#236](https://github.com/bounswe/bounswe2024group8/issues/236)  | [4963b00](https://github.com/bounswe/bounswe2024group8/commit/4963b00656cea59a106f640df640c843965707c8) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  |      Implementation Of Bottom Tab Bar        | [#238](https://github.com/bounswe/bounswe2024group8/issues/238)  | [4963b00](https://github.com/bounswe/bounswe2024group8/commit/4963b00656cea59a106f640df640c843965707c8) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  |      Implementation Of Side Bar Menu         |  [#237](https://github.com/bounswe/bounswe2024group8/issues/237) | [4963b00](https://github.com/bounswe/bounswe2024group8/commit/4963b00656cea59a106f640df640c843965707c8) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  |  Backend Integration For Mobile Application  | [#246](https://github.com/bounswe/bounswe2024group8/issues/246)  | [850542c](https://github.com/bounswe/bounswe2024group8/commit/850542ceeefbcb9bb518765f51c5ef8ab248d602) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+  |        Building Apk File For Project         | [#248](https://github.com/bounswe/bounswe2024group8/issues/248)  | [87f2a16](https://github.com/bounswe/bounswe2024group8/commit/87f2a160eaed3695fa681549dcf6b3b42627e03d) | [#252](https://github.com/bounswe/bounswe2024group8/pull/252) |
+
+- Non-code-related significant issues:
+
+  |            Summary            |                              Issue                               |
+  | :---------------------------: | :--------------------------------------------------------------: |
+  | Creation Of Use Case Diagrams |  [#211](https://github.com/bounswe/bounswe2024group8/issues/211) |
+
+- Pull Requests:  
+   I have reviewed the pull request for 3d model viewer feature and addition of mock posts to feed screen [#247](https://github.com/bounswe/bounswe2024group8/pull/247). Then, after I finalized the mobile application implementation for the first customer application by building apk file for the application, I created pull request to merge our project files for mobile application to main branch [#252](https://github.com/bounswe/bounswe2024group8/pull/252).
 
 ## [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 

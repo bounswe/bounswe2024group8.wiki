@@ -120,6 +120,43 @@ We used Docker containers which are deployed on Google Cloud Platform (GCP) VM i
 # 4 Individual Contributions
 ## [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
 
+
+- Responsibilities:
+For this project until first Milestone, I focused on backend development, documentation, and creating class diagrams. Additionally, I contributed to the design of the semantic search structure and provided guidance to teammates.
+
+- Main Contributions:
+I started by rewriting the homepage [#203](https://github.com/bounswe/bounswe2024group8/issues/203) and updating requirements [#204](https://github.com/bounswe/bounswe2024group8/issues/204), which included adding the Tournament and Challenge requirements and refactoring. I also created and updated class diagrams [#209](https://github.com/bounswe/bounswe2024group8/issues/209). Moreover, I implemented a basic solid backend [#228](https://github.com/bounswe/bounswe2024group8/issues/228), connected the database [#224](https://github.com/bounswe/bounswe2024group8/issues/224), and created signup [#221](https://github.com/bounswe/bounswe2024group8/issues/221) and login [#225](https://github.com/bounswe/bounswe2024group8/issues/225) endpoints. And finally, I finalized how we are going to implement the semantic search for our backend [#219](https://github.com/bounswe/bounswe2024group8/issues/219) and explained it to Oguz for him to implement it in backend. My contributions helped establish a foundational structure for further development in backend.
+
+- Code-related significant issues:
+
+    | Summary | Issue | PR |
+    | :-----: | :---: | :-: |
+    | Created the backend | [#228](https://github.com/bounswe/bounswe2024group8/issues/228) | [#235](https://github.com/bounswe/bounswe2024group8/pull/235) |
+    | Connected database to backend | [#224](https://github.com/bounswe/bounswe2024group8/issues/224)| [#239](https://github.com/bounswe/bounswe2024group8/pull/239)|
+    | Created signup endpoint for backend | [#221](https://github.com/bounswe/bounswe2024group8/issues/221) | [#239](https://github.com/bounswe/bounswe2024group8/pull/239)|
+    | Created login endpoint for backend | [#225](https://github.com/bounswe/bounswe2024group8/issues/225) | [#239](https://github.com/bounswe/bounswe2024group8/pull/239)|
+    | Review Semantic Search Implementation | | [#241](https://github.com/bounswe/bounswe2024group8/pull/241)|
+
+
+- Non-code-related significant issues:
+
+    | Summary | Issue |
+    |:--------:|:--------:|
+    | Rewriting the homepage | [#203](https://github.com/bounswe/bounswe2024group8/issues/203) |
+    | Updating the Requirements | [#204](https://github.com/bounswe/bounswe2024group8/issues/204) |
+    | Taking the meeting notes for Oct 8 |  [#218](https://github.com/bounswe/bounswe2024group8/issues/218) |
+    | Creating Class Diagrams | [#209](https://github.com/bounswe/bounswe2024group8/issues/209) |
+    | Creating structure of semantic search | [#219](https://github.com/bounswe/bounswe2024group8/issues/219) |
+    | Created the Evaluation of Tools and Processes part in Milestone |
+
+
+- Pull Requests:
+I created a pull request for the basic REST API [#235](https://github.com/bounswe/bounswe2024group8/pull/235), integrated the database and authentication endpoints [#239](https://github.com/bounswe/bounswe2024group8/pull/239), and reviewed various backend components. No conflicts occurred during these pull requests, as they were tested and merged smoothly.
+
+- Additional Information:
+Participated actively in meetings, contributed to team discussions on backend architecture, and guided team members on implementing the semantic search feature.
+
+
 ## [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
 
 - Responsibilities:

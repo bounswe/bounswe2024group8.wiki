@@ -87,7 +87,7 @@ For class diagrams, we utilized draw.io since it already had built-in objects we
 
 For sequence diagrams, we have used GitHub editor with mermaid syntax, which was more than enough to create informative sequence diagrams for the scope of our project.
 
-(To be filled use case diagram asignees)
+For our use case diagrams, we used Draw.io, which provides sufficient resources to represent our use cases, actors, and the system as a whole.
 
 ## 3.2 Communication Media
 

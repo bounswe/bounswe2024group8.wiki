@@ -243,6 +243,7 @@ I mainly contributed to communication and organizational tasks. I also assisted 
 |            Summary             | Issue |                             PR/Commit                              |
 |:------------------------------:|:-----:|:------------------------------------------------------------------:|
 | Review Mobile Login Page Implementation |       | [Commit](https://github.com/bounswe/bounswe2024group8/commit/d699e7993cba9d97782f680fcec5564e48de1e80) |
+| Mobile Development Onboarding |       | [Issue](https://github.com/bounswe/bounswe2024group8/issues/255) |
 
 - **Non-code-related Significant Issues**
 

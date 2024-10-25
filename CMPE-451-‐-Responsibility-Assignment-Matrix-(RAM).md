@@ -44,5 +44,5 @@ Legend:
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |FE - For Home Page Add The Create Post Dialog|    ⬜    |     ⬜      |     🔴     |    ⬜    |    🔵  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    ⬜       |
-|Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | 🟡     |    ⬜      |    🟡      |    ⬜      |    🟡      |
+|Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | 🟡     |    🟡     |    🟡      |    ⬜      |    🟡      |
 

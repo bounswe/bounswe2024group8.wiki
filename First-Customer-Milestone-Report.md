@@ -408,5 +408,36 @@ I engaged in discussions regarding W3C standards, ensuring alignment with indust
 - Additional Information:
 I engaged in discussions regarding W3C standards and participated in all meetings. 
 
+## [Huseyin Turker Erdem](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem)
+- Responsibilities: In the project, I am working in the frontend team and completing tasks about the deployment of the project. For the first customer milestone, I was responsible for:
+
+  - W3C Standard Determination
+  - Sequence Diagrams
+  - Deployment of Frontend and Backend to the Cloud
+  - Frontend Initialization
+  - Frontend Signup Page
+  - Frontend Login Page
+  - Frontend Home Page
+  - Stable Docker Containerization
+
+- Main Contributions:
+
+  - I implemented some parts of the frontend project with the frontend team, one of which is connecting our frontend project to the already deployed backend (API).
+  - Other than the implementation of the frontend, I created a GCP environment for the deployment of backend and frontend. I also designed Dockerfiles accordingly.
+
+- Code-related significant issues:
+
+  |                   Summary                    |                              Issue                               |                                                  Commit                                                 |                              PR                               |
+  | :------------------------------------------: | :--------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------: |
+  |        API connection and Logout Implementation         | [#231](https://github.com/bounswe/bounswe2024group8/issues/231)  | [ba96f0a](https://github.com/bounswe/bounswe2024group8/commit/ba96f0a9595b759916511d42b4210f54ef399d45) | [#249](https://github.com/bounswe/bounswe2024group8/pull/249) |
+  |        Dockerfile Add/Update         | [#220](https://github.com/bounswe/bounswe2024group8/issues/220)  | [74d251f](https://github.com/bounswe/bounswe2024group8/commit/74d251fd70b6e4956c78b24e6ce23c3d4068700b) | [#251](https://github.com/bounswe/bounswe2024group8/pull/251) |
 
 
+- Non-code-related significant issues:
+
+  |            Summary            |                              Issue                               |
+  | :---------------------------: | :--------------------------------------------------------------: |
+  | Deployment of BE and FE to the cloud |  [#220](https://github.com/bounswe/bounswe2024group8/issues/220) |
+
+- Pull Requests:  
+   Since we did worked on the frontend project face-to-face in order to quickly prepare the necessary implementations, issues [#223](https://github.com/bounswe/bounswe2024group8/issues/223), [#226](https://github.com/bounswe/bounswe2024group8/issues/226) and [#229](https://github.com/bounswe/bounswe2024group8/issues/229) (which I was also assigned to) are coded and pushed by [Ersel Canakcili](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1) and [Deniz Ulas Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz). We checked each other's codes and pushed that into the main frontend branch, which is [3design_frontend](https://github.com/bounswe/bounswe2024group8/tree/3design_frontend). That is why i was not assigned any pull requests, because we focused on creating the tree of these branches at that time.

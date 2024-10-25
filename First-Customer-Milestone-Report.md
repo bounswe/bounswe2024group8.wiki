@@ -112,13 +112,13 @@ We used PostgreSQL because it integrates well with Spring Boot, offering reliabi
 
 ## [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
 
-Responsibilities:
+- Responsibilities:
 For this project, I will be working on backend and for the first milestone, I have been assigned various documentation tasks and several endpoint design/implementation work.
 
-Main Contributions:
+- Main Contributions:
 I have spent most of my time doing design and documentation work. At the start of the semester, I have started by archiving legacy and irrelevant wiki pages and refactoring some of them suitable to our new project. [#197](https://github.com/bounswe/bounswe2024group8/issues/197) Then, I have conducted a comprehensive research on which domain to choose and which external libraries can be utilized. [#198](https://github.com/bounswe/bounswe2024group8/issues/198) After we have decided our domain and moved on, I have written requirements, created sequence diagrams and mockups [#204](https://github.com/bounswe/bounswe2024group8/issues/204), [#215](https://github.com/bounswe/bounswe2024group8/issues/215), [#207](https://github.com/bounswe/bounswe2024group8/issues/207). Finally, I have written necessary SPARQL queries to implement semantic search feature using Wikidata and implemented WikiDataService, which will be used with search endpoint. [#244](https://github.com/bounswe/bounswe2024group8/issues/244)
 
-Code-related significant issues:
+- Code-related significant issues:
 | Summary | Issue | PR |
 | :-----: | :---: | :-: |
 | Implement Wikidata Service | [#244](https://github.com/bounswe/bounswe2024group8/issues/244) | [#241](https://github.com/bounswe/bounswe2024group8/pull/241) |
@@ -129,7 +129,7 @@ Code-related significant issues:
 | Deploy Backend for customer milestone | [#220](https://github.com/bounswe/bounswe2024group8/issues/220) | |
 
 
-Non-code-related significant issues:
+- Non-code-related significant issues:
 | Summary | Issue |
 | :-----: | :---: |
 | Archiving legacy documentation | [#197](https://github.com/bounswe/bounswe2024group8/issues/197) |
@@ -138,11 +138,12 @@ Non-code-related significant issues:
 | Writing requirements | [#204](https://github.com/bounswe/bounswe2024group8/issues/204) |
 | Creating sequence diagrams | [#215](https://github.com/bounswe/bounswe2024group8/issues/215) |
 | Creating mockups | [#207](https://github.com/bounswe/bounswe2024group8/issues/207) |
+| Writing first customer milestone report | [#254](https://github.com/bounswe/bounswe2024group8/issues/254) |
 
-Pull Requests:
+- Pull Requests:
 As mentioned above, I have reviewed the pull request regarding initialization and authentication endpoint implementation. [#239](https://github.com/bounswe/bounswe2024group8/pull/239) Then, I have implemented Wikidata service and created a pull request. [#244](https://github.com/bounswe/bounswe2024group8/issues/244). Finally, I have reviewed initial pull requests for mobile and frontend apps.
 
-Additional Information:
+- Additional Information:
 I have also conducted a research about W3C standards and participated in all meetings. 
 
 

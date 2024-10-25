@@ -355,7 +355,7 @@ I engaged in discussions regarding W3C standards, ensuring alignment with indust
     | :-----: | :---: | :-: |
     | Backend Development Onboarding | [#257](https://github.com/bounswe/bounswe2024group8/issues/257) | |
     | Review BE - Creating a Login Page | [#225](https://github.com/bounswe/bounswe2024group8/issues/225) | |
-    | Reviw BE - Implement WikidataService for Semantic Search | [#244] (https://github.com/bounswe/bounswe2024group8/issues/244) | |
+    | Reviw BE - Implement WikidataService for Semantic Search | [#244](https://github.com/bounswe/bounswe2024group8/issues/244) | |
     | Review Frontend PR |[#232](https://github.com/bounswe/bounswe2024group8/pull/232) | |
 
 - Non-code-related significant issues:

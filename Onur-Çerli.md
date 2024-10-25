@@ -44,7 +44,7 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |  Creating Use Case Diagrams  |  3h  |  Created the [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)  |  [#211](https://github.com/bounswe/bounswe2024group8/issues/211)  |
 |  Mobile project initialization  |  1h  |  Created the [expo project](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile/3Design/mobile) and pushed it to [3design_mobile](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile) branch  |  [#217](https://github.com/bounswe/bounswe2024group8/issues/217)  |
 |  Adding login screen to the mobile application  |  3h  |  Implemented the login screen taking the mockups into consideration  |  [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  |
-|  Adding sign up screen to the mobile application  |  2h  |  Created the register screen  applying similar design to the login screen  |  [#227](https://github.com/bounswe/bounswe2024group8/issues/227)  |
+|  Adding sign up screen to the mobile application  |  2h  |  Created the register screen  applying similar design to the login screen  |  [#222](https://github.com/bounswe/bounswe2024group8/issues/222)  |
 
 </details>
 
@@ -58,6 +58,16 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |  Create a side bar menu for category selection  |  3h  |  Added side bar menu to gallery and discussion screens, added a left menu button to toggle the side bar menu and pushed it to [3design_mobile](https://github.com/bounswe/bounswe2024group8/tree/3design_mobile) branch  |  [#237](https://github.com/bounswe/bounswe2024group8/issues/237)  |
 |  Create a bottom tab bar menu to navigate between screens  |  3h  |  Added tab bar menu to select a screen to view, added feed, create-post, gallery, discussion and profile as tab bar menu options and also created the screen components to navigate for each menu option. Added relevant logos to menu options and removed the titles.  |  [#238](https://github.com/bounswe/bounswe2024group8/issues/238)  |
 |  Connect mobile app to deployed backend  |  1h  |  I updated the login and signup handlers to make http request to the endpoints of our backend |  [#246](https://github.com/bounswe/bounswe2024group8/issues/246)  |
+
+</details>
+
+<details>
+  <summary><i>Week 5</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Build apk file for the application  | 10h |  Faced several problems, due to compatibility of some packages with expo but able to create the apk. There were also some design problems and also made necessary fixes and created the final apk, ready for the customer milestone 1. |  [#248](https://github.com/bounswe/bounswe2024group8/issues/248)  |
+|  Merge 3design_mobile branch into main  | 10m |  As the app is ready for customer milestone 1, we merged the project for the app into main branch.  | Related PR:  [#252](https://github.com/bounswe/bounswe2024group8/pull/252)   |
 
 </details>
 

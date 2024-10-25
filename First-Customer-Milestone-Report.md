@@ -32,7 +32,7 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 ### 1.1.2 Planned Changes
 Based on our experience during the design phase of the project, we have decided to modify our methods, as we have observed that there is an obvious room for improvement in certain fields. Hands down the most crucial topic that we have to develop is our communication routine. We weren't able to fully sustain in-team communication due to various problems, such as Discord ban. Furthermore, we are also planning to ramp up the development pace, since it is inevitable to encounter certain issues on the way, which is difficult to circumvent in a limited time. Finally, based on the feedback, we are going to populate the ways our users are rewarded. These ways include commenting to discussion posts, creating more designs and liking others' content.
 
-### 1.2 Summary of customer feedback and reflections
+## 1.2 Summary of customer feedback and reflections
 
 ### 1.2.1 Points System
 - **Current Issue**: The system currently awards only tournament points, which is seen as insufficient for recognizing a variety of user contributions.

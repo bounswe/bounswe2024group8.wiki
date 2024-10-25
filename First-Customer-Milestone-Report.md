@@ -115,7 +115,7 @@ We are using React Native as the mobile framework, and we utilize Expo to simpli
 
 ## 3.8 Cloud and Deployment
 
-(To be filled)
+We used Docker containers which are deployed on Google Cloud Platform (GCP) VM instances because of ease of stable version management, CI/CD processes and quality of these tools.
 
 # 4 Individual Contributions
 ## [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)

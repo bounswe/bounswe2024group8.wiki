@@ -63,7 +63,7 @@ Based on our experience during the design phase of the project, we have decided 
 |[Sequence Diagrams]()|To be filled|
 |[Class Diagrams]()|To be filled|
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|
-|[RAM]()|To be filled|
+|[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|To be filled|
 |[First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|
 |Deployed Backend|To be filled|
 |Deployed Frontend|To be filled|

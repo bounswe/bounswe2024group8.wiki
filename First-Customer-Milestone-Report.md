@@ -122,6 +122,33 @@ We are using React Native as the mobile framework, and we utilize Expo to simpli
 
 ## [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
 
+- Responsibilities:
+I am assigned to the mobile team, and up until this first milestone, I have been doing both research and documentation as well as mobile implementation. My contributions are detailed in the section below.
+
+- Main Contributions: At the start of the semester, I organized the wiki to prevent potential naming conflicts between CMPE 352 and CMPE 451 pages; and also organized the wiki sidebar ([#194](https://github.com/bounswe/bounswe2024group8/issues/194), [#197](https://github.com/bounswe/bounswe2024group8/issues/197)). Afterwards, I evaluated the possible options and then selected the most viable one among the 3D model viewer libraries that could be used for the mobile app ([#200](https://github.com/bounswe/bounswe2024group8/issues/200)), along with the testing and dummy implementation of said library. Regarding design, I contributed to creating the use-case diagrams ([#211](https://github.com/bounswe/bounswe2024group8/issues/211)). As far as implementation goes, I contributed to creating the initial expo project for the mobile app ([#217](https://github.com/bounswe/bounswe2024group8/issues/217)), implemented the 3D model viewer and the feed page for the mobile app ([#240](https://github.com/bounswe/bounswe2024group8/issues/240)), and contributed to making the initial configuration to build an apk for the mobile app ([#248](https://github.com/bounswe/bounswe2024group8/issues/248)). In addition to all these, I prepared and submitted the Lab 4 Report ([#234](https://github.com/bounswe/bounswe2024group8/issues/234)).
+
+- Code-related significant issues:
+
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Choose optimal 3D model viewer library for mobile | [#200](https://github.com/bounswe/bounswe2024group8/issues/200) | |
+| Mobile app initialization | [#217](https://github.com/bounswe/bounswe2024group8/issues/217) | |
+| Implement Feed Page | [#240](https://github.com/bounswe/bounswe2024group8/issues/240) | [#247](https://github.com/bounswe/bounswe2024group8/pull/247) |
+| Build APK | [#248](https://github.com/bounswe/bounswe2024group8/issues/248) | |
+
+
+- Non-code-related significant issues:
+
+| Summary | Issue |
+| :-----: | :---: |
+| Organize old wiki pages | [#194](https://github.com/bounswe/bounswe2024group8/issues/194) |
+| Organize wiki sidebar | [#197](https://github.com/bounswe/bounswe2024group8/issues/197) |
+| Create use-case diagram | [#211](https://github.com/bounswe/bounswe2024group8/issues/211) |
+| Write Lab 4 Report | [#234](https://github.com/bounswe/bounswe2024group8/issues/234) |
+
+- Pull Requests:
+The pull request concerning the mobile feed page implementation can be found here: [#247](https://github.com/bounswe/bounswe2024group8/pull/247)
+
 ## [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
 
 ## [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)

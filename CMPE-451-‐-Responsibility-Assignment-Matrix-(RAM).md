@@ -22,7 +22,7 @@ Legend:
 |Discussion on W3C and W3C Standards|    🟢    |     ⬜      |     ⬜     |    ⬜    |   🟡  |    ⬜      |    ⬜       |    🟡      |    ⬜       | 
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜      |    🔴      |    ⬜      |   🔵      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Creating Class Diagrams|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🔴     |    ⬜      |    ⬜      |    ⬜      |    🔴      |
+|Creating Class Diagrams|    🟡    |    ⬜    |     ⬜     |    ⬜    | 🟡     |    ⬜      |    ⬜      |    ⬜      |    🔴      |
 |Creating Use Case Diagrams|    ⬜    |      |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    🔴      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |     ⬜     |     ⬜     |    ⬜    | ⬜     |    ⬜      |    🔴      |    ⬜      |    ⬜      |
 |Frontend Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🔵       |    ⬜      |    ⬜       | 
@@ -39,7 +39,7 @@ Legend:
 |BE - Creating a Login Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🔵  |    ⬜      |    ⬜       |    ⬜      |    🔴       | 
 |FE - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🔴      |    ⬜       | 
-|BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🔵  |    ⬜      |    🔴       |    ⬜      |    🔵       | 
+|BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🟡  |    ⬜      |    🔴       |    ⬜      |    🔵       | 
 |Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴       |    ⬜      |
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |FE - For Home Page Add The Create Post Dialog|    ⬜    |     ⬜      |     ⬜     |    ⬜    |    🔵  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 

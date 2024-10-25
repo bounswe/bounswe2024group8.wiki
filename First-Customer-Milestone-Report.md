@@ -60,10 +60,10 @@ Based on our experience during the design phase of the project, we have decided 
 |[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|Completed|
 |[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|
 |[Weekly Meeting and Lab Notes](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
-|[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|To be filled|
+|[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|Completed|
 |[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|Completed|
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|
-|[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|To be filled|
+|[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|Completed|
 |[First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|
 |[Deployed Backend](http://34.32.80.70:3000/login)|Completed|
 |[Deployed Frontend](http://34.32.80.70:3000/login)|Completed|

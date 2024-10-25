@@ -15,14 +15,6 @@ Legend:
 |Meeting#5|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Meeting#6|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |TASKS|       |        |         |        |    |         |        |         |         |
-|Modify labels to enhance issue management|    🟡    |    ⬜    |     🟡     |    ⬜    |  🟡    |    🟡      |    🟡      |    🟡      |    🟡      |
-|Create template page for meeting plan|    ⬜    |   🟡   |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create a Custom Sidebar For The Wiki|    🔴    |    🟡   |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create a Personal Introduction Page|    🟡    |   🟡    |     🟡     |    🟡    |  🟡    |   🟡     |    🟡      |    🟡      |    🟡      |
-|Create Research Page About a Github Repo|    🟡   |    🟡   |     🟡     |    🟡    |  🟡    |   🟡      |    🟡      |    🟡      |    🟡      |
-|Creating Meeting Notes Template|    ⬜    |  🔴    |     ⬜     |    ⬜    |  ⬜    |     🟡      |    ⬜      |    ⬜      |    ⬜      |
-|Research Related To Upcoming Project|    🟡    |    🟡    |     🟡     |    🟡    | ⬜    |     🟡      |    🟡      |    🟡      |    🟡      |
-|Create Issue Templates|    ⬜    |    ⬜    |     ⬜     |    ⬜    |  ⬜    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
 |Specify Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🔴      |
 |Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🟡      |
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡      |    🔴      |    ⬜      |    🔵      |
@@ -42,21 +34,8 @@ Legend:
 |Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    🟡    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
 |Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |
-|Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
-|Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    🟡    | ⬜    |    🟡      |    ⬜      |    🟡      |    ⬜      |
-|Dockerize The Project|    ⬜    |     🟡     |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡      |    ⬜      |    🔴      | 
-|Deploy Backend|    ⬜    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
-|Deploy Frontend|    🟡    |     🟡     |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
-|Implement Like,Dislike,Bookmark In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🟡🔵      |
-|Implement Like,Dislike,Bookmark In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Like,Dislike,Bookmark In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    🔴      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Comment Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    🔵      |
-|Implement Comment Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Comment Feature In Frontend|   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Settings Feature In Backend|   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    🔴      |
-|Implement Settings Feature In Mobile|   ⬜    |     ⬜    |     🔴     |    🟡    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Implement Settings Feature In Frontend|   🟡    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Create User or Unit Tests |   ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡      |    ⬜      |    🔴      |
-|Update Design,SRS,RAM,Project Plan |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    🟡      |    🟡      |    ⬜      |    🟡      |
-|Create Scenarios For The Demo Session |   🔴    |     ⬜    |     ⬜     |    ⬜    | ⬜    |    🟡     |    🔴      |    ⬜      |    ⬜      |
-|Create Customer Milestone 3 Report |   🟡    |     ⬜    |     ⬜     |    🟡    | ⬜    |    🟡    |    🟡     |    ⬜      |    🟡      |
+|Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    ⬜      |
+|Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    🟡    | ⬜    |    🟡      |    ⬜      |    ⬜       |    ⬜      |
+|Dockerize The Project|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Deploy Backend|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Deploy Frontend|    ⬜     |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜        |    ⬜      |    ⬜       |

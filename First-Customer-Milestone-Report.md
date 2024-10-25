@@ -68,7 +68,7 @@ Based on our experience during the design phase of the project, we have decided 
 |Deployed Backend|To be filled|
 |Deployed Frontend|To be filled|
 |[Mobile Apk](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-1)|Completed |
-|Release Version|To be filled |
+|Release Version(https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-1)|To be filled |
 
 ## 2.2 Evaluation of the status of deliverables
 Although we were very quick and coordinated in the design phase, we slowed down a bit in the development phase. We concur that this is caused by communication issues and insufficient planning. Still, we have managed to complete all the significant deliverables during the time until the first customer milestone.

@@ -154,7 +154,7 @@ I have also conducted a research about W3C standards and participated in all mee
 
 ## [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 
-
+## [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
 
 
 

@@ -18,9 +18,9 @@ Legend:
 |Archiving Legacy Documentation|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Specify Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Create Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    ⬜      |    ⬜      |    ⬜      |
+|Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Discussion on W3C and W3C Standards|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜      |    ⬜      |    ⬜      |   ⬜      |
-|Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Class Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Use Case Diagrams|    ⬜    |      |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |

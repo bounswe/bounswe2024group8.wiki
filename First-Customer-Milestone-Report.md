@@ -32,17 +32,6 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 ### 1.1.2 Planned Changes
 Based on our experience during the design phase of the project, we have decided to modify our methods, as we have observed that there is an obvious room for improvement in certain fields. Hands down the most crucial topic that we have to develop is our communication routine. We weren't able to fully sustain in-team communication due to various problems, such as Discord ban. Furthermore, we are also planning to ramp up the development pace, since it is inevitable to encounter certain issues on the way, which is difficult to circumvent in a limited time. Finally, based on the feedback, we are going to populate the ways our users are rewarded. These ways include commenting to discussion posts, creating more designs and liking others' content.
 
-## 1.2 Summary of customer feedback and reflections
-# Points System 
-Current Issue: The system only awards tournament points, which is perceived as insufficient for recognizing diverse types of user contributions. 
-Suggested Improvement: Introduce additional point types that reward other forms of engagement, such as contributions to discussions, creating valuable content, or helping other users. This will encourage active participation and enhance user motivation. 
-# Notification System 
-Current Issue: Users currently need to check the site regularly to stay updated, which can lead to missed information. 
-Suggested Improvement: Implement a notification system that alerts users about events, new topics, and relevant updates. This feature should offer customizable notifications, allowing users to select what types of alerts they want to receive. 
-# Multimedia Support in Discussions 
-Current Issue: The discussion section lacks functionality for multimedia uploads, limiting the ways users can share information.
-Suggested Improvement: Enable multimedia uploads within discussions, allowing users to attach images, videos, and other file types. This enhancement would foster richer interactions and support users in sharing content more effectively.
-
 ### 1.2.1 Points System
 - **Current Issue**: The system currently awards only tournament points, which is seen as insufficient for recognizing a variety of user contributions.
 - **Suggested Improvement**: Introduce additional point types to reward other engagement forms, such as contributing to discussions, creating valuable content, and assisting other users. This addition would encourage active participation and increase user motivation.

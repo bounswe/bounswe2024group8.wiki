@@ -107,7 +107,7 @@ We used PostgreSQL because it integrates well with Spring Boot, offering reliabi
 
 ## 3.6 Frontend
 
-We are using React JS with webpack package bundler for our frontend application. React is currently the most popular library for frontend application and users create and publish several UI libraries, components for React. This makes it so much easier to make applications smooth and functional.
+We are using React JS with webpack package bundler for our frontend application. React is currently the most popular library for frontend applications. Users create and publish several UI libraries, components for React. This makes it so much easier to make applications smooth and functional.
 
 ## 3.7 Mobile
 

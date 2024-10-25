@@ -150,8 +150,10 @@
     * 1.2.5.6 The system shall award experience points to users based on their rankings, with additional points for the top three positions.
     * 1.2.5.7 The system shall display users' Tournament achievements on their Profiles.
 
-* 1.2.6 W3C Standards
-TODO: Determine which standard to implement and fill accordingly.
+* 1.2.6 Annotations
+    * 1.2.6.1 The system shall use annotations that comply with the W3C Web Annotation Data Model.
+    * 1.2.6.2 The system shall use annotations appearing in the form of a highlighted text.
+    * 1.2.6.3 The system shall allow annotations only in post bodies.
 
 ## 2. Non-Functional Requirements
 

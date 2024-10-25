@@ -15,27 +15,15 @@ Legend:
 |Meeting#5|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Meeting#6|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |TASKS|       |        |         |        |    |         |        |         |         |
-|Specify Requirements Page For The Project|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🔴      |
-|Create Requirements Page For The Project|    🔴    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡     |    ⬜      |    🟡      |    🟡      |
-|Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   🟡      |    🔴      |    ⬜      |    🔵      |
-|Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    🟡    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    🟡      |
-|Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴      |    🔵      |
-|Create a Project|    🟡    |    ⬜    |     🟡     |    ⬜    | ⬜     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
-|Creating Customer Milestone 1 Report|    🔴    |     🟡    |     🟡     |    🟡    | 🟡     |    🟡      |    🟡      |    🟡      |    🟡      |
-|Creating Class Diagram|    🟡    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    🟡      |    🔵      |    ⬜      |    🔴      |
-|Create Use Case Diagram|    ⬜    |      |     ⬜     |    🔴    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
-|Creating Sequence Diagrams|    ⬜    |     🟡     |     ⬜     |    ⬜    | ⬜     |    ⬜      |    🔴      |    ⬜      |    🔵      |
-|Implementing Backend for MVP|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |    ⬜      |    🟡      |    🟡      |    🔴      |
-|Login,Registration, And Home Pages For Mobile|    ⬜    |    ⬜    |     🔵     |    🟡    | ⬜    |    ⬜      |    ⬜      |    🔴      |    ⬜      |
-|Login,Registration, And Home  Pages For Web|    🔴    |    🟡     |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
-|Semantic Search Implementation for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    🟡     |    ⬜      |    ⬜      |    ⬜      |
-|Creating Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
-|Interactive Posts for Web|    🔴    |    ⬜     |     ⬜     |    ⬜    | ⬜    |    ⬜     |    ⬜      |    ⬜      |    ⬜      |
-|Post Sending Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    🟡    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
-|Profile Screen For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔵      |    ⬜      |
-|Post Interactions For Mobile|    ⬜    |    ⬜    |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🟡      |    ⬜     |
-|Implement Wikidata Service|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴      |    ⬜      |    ⬜      |
-|Connect Backend to Mobile and Frontend|    🔴    |    ⬜    |     🟡     |    🟡    | ⬜    |    🟡      |    ⬜      |    ⬜       |    ⬜      |
+|Specify Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    ⬜      |    ⬜      |    ⬜      |
+|Create Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    ⬜      |    ⬜      |    ⬜      |
+|Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜      |    ⬜      |    ⬜      |   ⬜      |
+|Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Class Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Use Case Diagrams|    ⬜    |      |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Creating Sequence Diagrams|    ⬜    |     ⬜     |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜       |    ⬜      |
 |Dockerize The Project|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
-|Deploy Backend|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Deploy Frontend|    ⬜     |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜        |    ⬜      |    ⬜       |
+|Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |

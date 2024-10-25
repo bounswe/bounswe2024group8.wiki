@@ -60,8 +60,8 @@ Based on our experience during the design phase of the project, we have decided 
 |[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|Completed|
 |[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|
 |[Weekly Meeting and Lab Notes]()|To be filled|
-|[Sequence Diagrams]()|To be filled|
-|[Class Diagrams]()|To be filled|
+|[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|To be filled|
+|[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|To be filled|
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|
 |[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|To be filled|
 |[First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|

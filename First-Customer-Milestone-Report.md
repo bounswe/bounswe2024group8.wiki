@@ -195,6 +195,48 @@ I have also conducted a research about W3C standards and participated in all mee
 ## [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 
 ## [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
+- **Responsibilities**
+
+For this project, I am working on mobile app development. For the first milestone, I was assigned organization and documentation tasks. As I am new to mobile development, JavaScript, and React Native, I did not contribute to code development for the first milestone but focused on learning the concepts.
+
+- **Main Contributions**
+
+I mainly contributed to communication and organizational tasks. I also assisted with documentation and design by creating documents and contributing to class diagrams.
+
+- **Code-related Significant Issues**
+
+|            Summary             | Issue |                             PR/Commit                              |
+|:------------------------------:|:-----:|:------------------------------------------------------------------:|
+| Review Mobile Login Page Implementation |       | [Commit](https://github.com/bounswe/bounswe2024group8/commit/d699e7993cba9d97782f680fcec5564e48de1e80) |
+
+- **Non-code-related Significant Issues**
+
+|                         Summary                          |                                         Issue                                          |
+|:-------------------------------------------------------:|:--------------------------------------------------------------------------------------:|
+| Revising Issue Template                                 | [Commit](https://github.com/bounswe/bounswe2024group8/commit/4cdfe1adba38237209fff1132d42a12eae88d063) |
+| Domain Research                                         | [#198](https://github.com/bounswe/bounswe2024group8/issues/198)                        |
+| Writing Release Description                             | [Pre-release](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-1) |
+| Enriching Methods of Classes and Revising Class Diagrams | [#215](https://github.com/bounswe/bounswe2024group8/issues/209)                        |
+| Writing Milestone Review Template                       | [#256](https://github.com/bounswe/bounswe2024group8/issues/256)                        |
+| Setting Optional Meeting and Taking Meeting Notes       | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Optional-Meeting-Notes-1-%E2%80%90-Oct-21) |
+| Taking Meeting Notes 2                                  | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-2-%E2%80%90-Oct-1) |
+| Creating Presentation 1 Scenarios                       | [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Milestone1-Presentation-%E2%80%90-Login-and-Create-Account) |
+| Created and organized a WhatsApp community for communication after Discord was blocked. |        |
+
+- **Pull Requests**
+
+I have reviewed two commits:
+
+1. I reviewed the code for the Login page and tested it: [Commit](https://github.com/bounswe/bounswe2024group8/commit/d699e7993cba9d97782f680fcec5564e48de1e80).
+2. I tested the APK on my Android device: [Commit](https://github.com/bounswe/bounswe2024group8/commit/87f2a160eaed3695fa681549dcf6b3b42627e03d).
+
+- **Additional Information**
+
+I have opened and reviewed several issues. The list of issues I reviewed includes:
+
+- Evaluate and Select Optimal 3D Viewing Framework for Mobile: [#200](https://github.com/bounswe/bounswe2024group8/issues/200)
+- Writing Requirements: [#204](https://github.com/bounswe/bounswe2024group8/issues/204)
+- Refactoring README in the Root Directory: [#206](https://github.com/bounswe/bounswe2024group8/issues/206)
 
 ## [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
 

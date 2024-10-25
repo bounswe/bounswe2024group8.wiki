@@ -62,12 +62,12 @@ Based on our experience during the design phase of the project, we have decided 
 |[Weekly Meeting and Lab Notes]()|To be filled|
 |[Sequence Diagrams]()|To be filled|
 |[Class Diagrams]()|To be filled|
-|[Use-Case Diagrams]()|To be filled|
+|[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|
 |[RAM]()|To be filled|
 |[First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|
 |Deployed Backend|To be filled|
 |Deployed Frontend|To be filled|
-|Mobile Apk|To be filled |
+|[Mobile Apk](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-1)|Completed |
 |Release Version|To be filled |
 
 ## 2.2 Evaluation of the status of deliverables

@@ -65,8 +65,8 @@ Based on our experience during the design phase of the project, we have decided 
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|
 |[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|To be filled|
 |[First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|
-|Deployed Backend|To be filled|
-|Deployed Frontend|To be filled|
+|[Deployed Backend](http://34.32.80.70:3000/login)|Completed|
+|[Deployed Frontend](http://34.32.80.70:3000/login)|Completed|
 |[Mobile Apk](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-1)|Completed |
 |[Release Version](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-1)|Completed |
 

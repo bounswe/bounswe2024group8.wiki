@@ -15,15 +15,33 @@ Legend:
 |Meeting#5|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Meeting#6|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |TASKS|       |        |         |        |    |         |        |         |         |
+|Archiving Legacy Documentation|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Specify Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    ⬜      |    ⬜      |    ⬜      |
 |Create Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜     |    ⬜      |    ⬜      |    ⬜      |
+|Discussion on W3C and W3C Standards|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Creating Mockups For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |   ⬜      |    ⬜      |    ⬜      |   ⬜      |
 |Prepare Requirements Elicitation Questions|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Create User Scenarios|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Class Diagrams|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Use Case Diagrams|    ⬜    |      |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
 |Creating Sequence Diagrams|    ⬜    |     ⬜     |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+|Frontend Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Backend Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Mobile App Initialization and First-Time Setup|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Evaluate and Select Optimal 3D Viewing Framework for Frontend|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Evaluate and Select Optimal 3D Viewing Framework for Mobile|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Creating Database and Connecting it to Backend|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜       |    ⬜      |
-|Dockerize The Project|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|FE - Creating a Sign Up Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|MB - Creating a Sign Up Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Creating a Sign Up Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       |  
+|FE - Creating a Login Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|MB - Creating a Login Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|BE - Creating a Login Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|FE - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|MB - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |
+

@@ -42,6 +42,7 @@ Legend:
 |BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🔵  |    ⬜      |    🔴       |    ⬜      |    ⬜       | 
 |Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴       |    ⬜      |
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
+|FE - For Home Page Add The Create Post Dialog|    ⬜    |     ⬜      |     ⬜     |    ⬜    |    🔵  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    ⬜       |
 |Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | 🟡     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
 

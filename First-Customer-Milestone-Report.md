@@ -229,6 +229,40 @@ I have also conducted a research about W3C standards and participated in all mee
 
 ## [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 
+- Responsibilities:
+For this semester, I will be working on the frontend application and for the first milestone, I have been assigned a few documentation tasks and several frontend component implementations.
+
+- Main Contributions:
+I have spent most of my time on implementation tasks. For the first week, I've just updated my wiki page and discussed our project domain. After we determined the project domain, I started researching about W3C standards [#202](https://github.com/bounswe/bounswe2024group8/issues/202) and 3D Viewer React libraries. I commented several options for the standards and I wrote a simple component for the 3D Library. The third week I created 4 scenarios for our project [#208](https://github.com/bounswe/bounswe2024group8/issues/208) , I reviewed and contributed to the sequence diagram created by Oğuz [#215](https://github.com/bounswe/bounswe2024group8/issues/215). I also initialized our frontend project [#229](https://github.com/bounswe/bounswe2024group8/issues/229) and implemented the main Login [#226](https://github.com/bounswe/bounswe2024group8/issues/208) and Sign Up [#223](https://github.com/bounswe/bounswe2024group8/issues/208) components. I made them compatible for backend integration and created several validation logics. For the forth week I took the meeting notes during our lab session. I also continued on developing the frontend app. I created the create post component [#232](https://github.com/bounswe/bounswe2024group8/issues/232), improved the home page [#231](https://github.com/bounswe/bounswe2024group8/issues/231) and completed the feed component [#231](https://github.com/bounswe/bounswe2024group8/issues/231).
+
+- Code-related significant issues:
+
+    | Summary | Issue | PR |
+    | :-----: | :---: | :-: |
+    | Researched and implemented a React 3D Viewer component | | |
+    |   Initializing the frontend react project  | [#229](https://github.com/bounswe/bounswe2024group8/issues/229) |  |
+    |  Creating a Login Page | [#226](https://github.com/bounswe/bounswe2024group8/issues/226) | |
+    |  Creating a Sign Up Page | [#223](https://github.com/bounswe/bounswe2024group8/issues/223) | |
+    | Creating post creation component   | [#232](https://github.com/bounswe/bounswe2024group8/issues/232)  | |
+    | Completing the Feed  |  [#231](https://github.com/bounswe/bounswe2024group8/issues/231)   | [p243](https://github.com/bounswe/bounswe2024group8/pull/243) |
+    | Improving the homepage  |   [#231](https://github.com/bounswe/bounswe2024group8/issues/231)   | [p243](https://github.com/bounswe/bounswe2024group8/pull/243) |
+    | Review PR from Türker | | [p249](https://github.com/bounswe/bounswe2024group8/pull/249) |
+    | Review PR from Ersel | | [p242](https://github.com/bounswe/bounswe2024group8/pull/242) |
+    
+
+
+- Non-code-related significant issues:
+
+    | Summary | Issue |
+    |:--------:|:--------:|
+    |  Researching W3C Standards |   [#202](https://github.com/bounswe/bounswe2024group8/issues/202) | 
+    |  Creating Scenarios |   [#208](https://github.com/bounswe/bounswe2024group8/issues/208) | 
+    |  Contrubuting To Sequence Diagrams |  [#215](https://github.com/bounswe/bounswe2024group8/issues/215) | 
+    |  Taking meeting notes |   | 
+
+- Pull Requests:
+I initialized our project and implemented the components alone at first, thats why I did not create new branches and I did not create any pull requests. After my other colleague also started coding I made this pull request [p243](https://github.com/bounswe/bounswe2024group8/pull/243) and right before the first demo I made this pull request [p250](https://github.com/bounswe/bounswe2024group8/pull/250) to merge our frontend branch into main. I also reviewed several feature PR requests and approved them.
+
 ## [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
 - **Responsibilities**
 

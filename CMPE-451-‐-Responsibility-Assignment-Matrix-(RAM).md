@@ -36,10 +36,10 @@ Legend:
 |BE - Creating a Sign Up Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       |  
 |FE - Creating a Login Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Creating a Login Page|    🔵    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🔴      |    ⬜       | 
-|BE - Creating a Login Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|BE - Creating a Login Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🔵  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |FE - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    🔴      |    ⬜       | 
-|BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🔴       |    ⬜      |    ⬜       | 
+|BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   🔵  |    ⬜      |    🔴       |    ⬜      |    ⬜       | 
 |Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴       |    ⬜      |
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    ⬜       |

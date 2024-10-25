@@ -248,22 +248,23 @@ In the first week, I focused on familiarizing myself with the team and adapting 
 I engaged in discussions regarding W3C standards, ensuring alignment with industry practices.  I contributed to the milestone report by documenting progress and team efforts.
 
 - Code-related significant issues:
-| Summary | Issue | PR |
-| :-----: | :---: | :-: |
 
-| Backend Development Onboarding | [#257](https://github.com/bounswe/bounswe2024group8/issues/257) | [257](https://github.com/bounswe/bounswe2024group8/pull/241) |
-| Review BE - Creating a Login Page | [#225](https://github.com/bounswe/bounswe2024group8/issues/225) | [225](https://github.com/bounswe/bounswe2024group8/pull/241) |
-| Reviw BE - Implement WikidataService for Semantic Search | | [#244](https://github.com/bounswe/bounswe2024group8/issues/244)|
-| Review Frontend PR | | [#232](https://github.com/bounswe/bounswe2024group8/pull/232)|
+    | Summary | Issue | PR |
+    | :-----: | :---: | :-: |
+    | Backend Development Onboarding | [#257](https://github.com/bounswe/bounswe2024group8/issues/257) | |
+    | Review BE - Creating a Login Page | [#225](https://github.com/bounswe/bounswe2024group8/issues/225) | |
+    | Reviw BE - Implement WikidataService for Semantic Search | [#244] https://github.com/bounswe/bounswe2024group8/issues/244) | |
+    | Review Frontend PR |[#232](https://github.com/bounswe/bounswe2024group8/pull/232) | |
 
 - Non-code-related significant issues:
-| Summary | Issue |
-| :-----: | :---: |
-| Cerating Scenarios | [#208](https://github.com/bounswe/bounswe2024group8/issues/208) |
-| Creating Class Diagrams | [#209](https://github.com/bounswe/bounswe2024group8/issues/209) |
-| Writing Lab Report 3 | [#216](https://github.com/bounswe/bounswe2024group8/issues/216) |
-| Domain Research |  [#198](https://github.com/bounswe/bounswe2024group8/issues/198) |
-| Writing first customer milestone report | [#254](https://github.com/bounswe/bounswe2024group8/issues/254) |
+
+    | Summary | Issue |
+    | :-----: | :---: |
+    | Cerating Scenarios | [#208](https://github.com/bounswe/bounswe2024group8/issues/208) |
+    | Creating Class Diagrams | [#209](https://github.com/bounswe/bounswe2024group8/issues/209) |
+    | Writing Lab Report 3 | [#216](https://github.com/bounswe/bounswe2024group8/issues/216) |
+    | Domain Research |  [#198](https://github.com/bounswe/bounswe2024group8/issues/198) |
+    | Writing first customer milestone report | [#254](https://github.com/bounswe/bounswe2024group8/issues/254) |
 
 - Additional Information:
 I engaged in discussions regarding W3C standards and participated in all meetings. 

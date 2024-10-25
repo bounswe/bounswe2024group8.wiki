@@ -151,6 +151,38 @@ The pull request concerning the mobile feed page implementation can be found her
 
 ## [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
 
+- Responsibilities:
+
+    I’m in the frontend team of our project. In this milestone, I was partially responsible for creating use case diagrams and implementing frontend features such as login, sign up, and feed.
+
+- Main Contributions:
+
+    We started our project discussing our domain. After writing requirements, I participated in the part of creating the use case diagrams [#211](https://github.com/bounswe/bounswe2024group8/issues/211). Then we started to implement our web page. Although I was mainly responsible for feed page and using 3d-viewer in our post [#231](https://github.com/bounswe/bounswe2024group8/issues/231) , I also helped and review the login [#226](https://github.com/bounswe/bounswe2024group8/issues/226) and sign up [#223](https://github.com/bounswe/bounswe2024group8/issues/223) implementations. Also I participated in searching suitable web standards for our project [#233](https://github.com/bounswe/bounswe2024group8/issues/233). At the end, I created RAM that covers the task until the milstone [#253](https://github.com/bounswe/bounswe2024group8/issues/253).
+
+- Code-related significant issues:
+
+    | Summary | Issue |
+    | :-----: | :---: |
+    | FE - Creating a Sign Up Page | [#223](https://github.com/bounswe/bounswe2024group8/issues/223) |
+    | FE - Creating a Login Page  | [#226](https://github.com/bounswe/bounswe2024group8/issues/226)| 
+    | FE - Make the home page display gallery and discussion posts| [#231](https://github.com/bounswe/bounswe2024group8/issues/231)| 
+
+- Non-code-related significant issues:
+
+    | Summary | Issue |
+    |:--------:|:--------:|
+    | Creating Use Case Diagrams | [#211](https://github.com/bounswe/bounswe2024group8/issues/211) |
+    | Researching applicable W3C standards | [#233](https://github.com/bounswe/bounswe2024group8/issues/233) |
+    | Creating RAM |  [#253](https://github.com/bounswe/bounswe2024group8/issues/253) |
+
+- Pull Requests:
+
+    I created pull request after I implemented feed page and post features [#242](https://github.com/bounswe/bounswe2024group8/pull/242). Also reviewed the pull request crated by my teammates [#243](https://github.com/bounswe/bounswe2024group8/pull/243).
+
+- Additional Information:
+
+    I attended most of the meetings and did my best to communicate effectively with my team.
+
 ## [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
 
 - Responsibilities:

@@ -3,6 +3,7 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
 ## 🛠️Project
+- [RAM]()
 - [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) 
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)

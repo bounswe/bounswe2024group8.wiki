@@ -1,6 +1,6 @@
 # About Me
 
-I am a senior computer engineering student at Bogazici University. I have experience on backend development. I work as Software Engineering Intern at Borusan Logistics and Siemens. I have some experience in cybersecurity and game development, but these are not areas I want to work in in the future.
+I am a senior computer engineering student at Bogazici University. I have experience on backend development. I work as Software Engineering Intern at Siemens. I have some experience in cybersecurity and game development, but these are not areas I want to work in in the future.
 
 ## Technical Skills
 

@@ -3,6 +3,7 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
 ## 🛠️Project
+- [First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)
 - [RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))
 - [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) 
 - [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)

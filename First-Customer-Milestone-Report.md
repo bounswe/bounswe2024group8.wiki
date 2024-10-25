@@ -59,7 +59,7 @@ Based on our experience during the design phase of the project, we have decided 
 |[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|Completed & Maintained|
 |[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|Completed|
 |[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|
-|[Weekly Meeting and Lab Notes]()|To be filled|
+|[Weekly Meeting and Lab Notes](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
 |[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|To be filled|
 |[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|Completed|
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|

@@ -33,7 +33,18 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 Based on our experience during the design phase of the project, we have decided to modify our methods, as we have observed that there is an obvious room for improvement in certain fields. Hands down the most crucial topic that we have to develop is our communication routine. We weren't able to fully sustain in-team communication due to various problems, such as Discord ban. Furthermore, we are also planning to ramp up the development pace, since it is inevitable to encounter certain issues on the way, which is difficult to circumvent in a limited time. Finally, based on the feedback, we are going to populate the ways our users are rewarded. These ways include commenting to discussion posts, creating more designs and liking others' content.
 
 ## 1.2 Summary of customer feedback and reflections
-To be filled
+
+### 1.2.1 Points System
+- **Current Issue**: The system currently awards only tournament points, which is seen as insufficient for recognizing a variety of user contributions.
+- **Suggested Improvement**: Introduce additional point types to reward other engagement forms, such as contributing to discussions, creating valuable content, and assisting other users. This addition would encourage active participation and increase user motivation.
+
+### 1.2.2 Notification System
+- **Current Issue**: Users must frequently check the site to stay updated, leading to potential missed information.
+- **Suggested Improvement**: Implement a customizable notification system to alert users about events, new topics, and updates. Users should be able to select preferred notification types, enhancing their experience and reducing the need for constant site checks.
+
+### 1.2.3 Multimedia Support in Discussions
+- **Current Issue**: The current discussion section lacks support for multimedia uploads, limiting users' ability to share information.
+- **Suggested Improvement**: Enable multimedia uploads in discussions, allowing attachments such as images, videos, and other file types. This enhancement would promote richer interactions and support users in sharing content more effectively.
 
 # 2 Deliverables
 

@@ -8,7 +8,16 @@
     * [2.1 Status of deliverables](#21-status-of-deliverables)
     * [2.2 Evaluation of the status of deliverables](#22-evaluation-of-the-status-of-deliverables)       
 * [3 Evaluation of Tools and Processes](#3-evaluation-of-tools-and-processes)
-* [4 Contribution Table](#4-contribution-table)
+    * [3.1 Diagrams](#31-diagrams)
+    * [3.2 Communication Media](#32-communication-media)
+    * [3.3 Project Plan](#33-project-plan)
+    * [3.4 Backend](#34-backend)
+    * [3.5 Database](#35-database)
+    * [3.6 Frontend](#36-frontend)
+    * [3.7 Mobile](#37-mobile)
+    * [3.8 Cloud and Deployment](#38-cloud-and-deployment)
+
+* [4 Individual Contributions](#4-individual-contributions)
 
 
 
@@ -23,6 +32,8 @@ Our project is to create a vibrant and interactive discussion forum dedicated to
 ### 1.1.2 Planned Changes
 Based on our experience during the design phase of the project, we have decided to modify our methods, as we have observed that there is an obvious room for improvement in certain fields. Hands down the most crucial topic that we have to develop is our communication routine. We weren't able to fully sustain in-team communication due to various problems, such as Discord ban. Furthermore, we are also planning to ramp up the development pace, since it is inevitable to encounter certain issues on the way, which is difficult to circumvent in a limited time. Finally, based on the feedback, we are going to populate the ways our users are rewarded. These ways include commenting to discussion posts, creating more designs and liking others' content.
 
+## 1.2 Summary of customer feedback and reflections
+To be filled
 
 # 2 Deliverables
 
@@ -37,12 +48,21 @@ Based on our experience during the design phase of the project, we have decided 
 |[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|Completed & Maintained|
 |[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|Completed|
 |[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|
-|[Research About Project](https://github.com/bounswe/bounswe2024group8/wiki/Research-About-Our-Project)|Completed|
-|[Weekly Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes)|Completed|
-|[Milestone 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Milestone-1-Report/)|Completed|
+|[Weekly Meeting and Lab Notes]()|To be filled|
+|[Sequence Diagrams]()|To be filled|
+|[Class Diagrams]()|To be filled|
+|[Use-Case Diagrams]()|To be filled|
+|[RAM]()|To be filled|
+|[First Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|
+|Deployed Backend|To be filled|
+|Deployed Frontend|To be filled|
+|Mobile Apk|To be filled |
+|Release Version|To be filled |
 
 ## 2.2 Evaluation of the status of deliverables
+Although we were very quick and coordinated in the design phase, we slowed down a bit in the development phase. We concur that this is caused by communication issues and insufficient planning. Still, we have managed to complete all the significant deliverables during the time until the first customer milestone.
 
+To be filled
 
 
 
@@ -50,16 +70,85 @@ Based on our experience during the design phase of the project, we have decided 
 
 # 3 Evaluation of Tools and Processes
 
-# 4 Contribution Table
+## 3.1 Diagrams
 
-| Member | Contribution |
-|----------|----------|
-|  [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)| |
-| [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez) | |
-| [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)  ||
-| [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)   |  |
-| [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)   | |
-| [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)   | |
+For class diagrams, we utilized draw.io since it already had built-in objects we could use, making our job much easier. Additionally, we could work simultaneously in draw.io in a single project with our work partners, which was a huge advantage. 
+(To be filled by sequence and use case diagram asignees)
+
+## 3.2 Communication Media
+
+We started with a special group on Discord as our main medium of communication, complemented by a single WhatsApp group. We also used Discord for meetings. After Discord was banned, we utilized WhatsApp communities to separate the special work groups into individual WhatsApp groups, managing them through a single community. Our meetings were then held on Google Meets.
+
+## 3.3 Project Plan
+
+We used GitHub Project and its roadmap functionality since it is very easy to connect them to issues opened, and we could organize them by date in the roadmap page, allowing us to see the future, past, and present progress and move accordingly.
+
+## 3.4 Backend
+
+We used Spring Boot as it is a trusted and well-built backend framework with great built-in libraries for authorization, organization, and more.
+
+## 3.5 Database
+
+We used PostgreSQL because it integrates well with Spring Boot, offering reliability, ACID compliance, and a strong support community. Its ability to handle complex queries and indexing also made it an ideal choice for our highly relational database structure.
+
+## 3.6 Frontend
+
+(To be filled)
+
+## 3.7 Mobile
+
+(To be filled)
+
+## 3.8 Cloud and Deployment
+
+(To be filled)
+
+# 4 Individual Contributions
+## [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
+
+## [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
+
+## [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
+
+## [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
+
+Responsibilities:
+For this project, I will be working on backend and for the first milestone, I have been assigned various documentation tasks and several endpoint design/implementation work.
+
+Main Contributions:
+I have spent most of my time doing design and documentation work. At the start of the semester, I have started by archiving legacy and irrelevant wiki pages and refactoring some of them suitable to our new project. [#197](https://github.com/bounswe/bounswe2024group8/issues/197) Then, I have conducted a comprehensive research on which domain to choose and which external libraries can be utilized. [#198](https://github.com/bounswe/bounswe2024group8/issues/198) After we have decided our domain and moved on, I have written requirements, created sequence diagrams and mockups [#204](https://github.com/bounswe/bounswe2024group8/issues/204), [#215](https://github.com/bounswe/bounswe2024group8/issues/215), [#207](https://github.com/bounswe/bounswe2024group8/issues/207). Finally, I have written necessary SPARQL queries to implement semantic search feature using Wikidata and implemented WikiDataService, which will be used with search endpoint. [#244](https://github.com/bounswe/bounswe2024group8/issues/244)
+
+Code-related significant issues:
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implement Wikidata Service | [#244](https://github.com/bounswe/bounswe2024group8/issues/244) | [#241](https://github.com/bounswe/bounswe2024group8/pull/241) |
+| Review Authentication Endpoints | | [#239](https://github.com/bounswe/bounswe2024group8/pull/239)|
+| Review Frontend PR | | [#250](https://github.com/bounswe/bounswe2024group8/pull/250)|
+| Review Dockerfile for Frontend PR | | [#251](https://github.com/bounswe/bounswe2024group8/pull/251)|
+| Review Mobile PR | | [#252](https://github.com/bounswe/bounswe2024group8/pull/252)|
+| Deploy Backend for customer milestone | [#220](https://github.com/bounswe/bounswe2024group8/issues/220) | |
+
+
+Non-code-related significant issues:
+| Summary | Issue |
+| :-----: | :---: |
+| Archiving legacy documentation | [#197](https://github.com/bounswe/bounswe2024group8/issues/197) |
+| Writing Lab 1 Report | [#196](https://github.com/bounswe/bounswe2024group8/issues/196) |
+| Domain Research |  [#198](https://github.com/bounswe/bounswe2024group8/issues/198) |
+| Writing requirements | [#204](https://github.com/bounswe/bounswe2024group8/issues/204) |
+| Creating sequence diagrams | [#215](https://github.com/bounswe/bounswe2024group8/issues/215) |
+| Creating mockups | [#207](https://github.com/bounswe/bounswe2024group8/issues/207) |
+
+Pull Requests:
+As mentioned above, I have reviewed the pull request regarding initialization and authentication endpoint implementation. [#239](https://github.com/bounswe/bounswe2024group8/pull/239) Then, I have implemented Wikidata service and created a pull request. [#244](https://github.com/bounswe/bounswe2024group8/issues/244). Finally, I have reviewed initial pull requests for mobile and frontend apps.
+
+Additional Information:
+I have also conducted a research about W3C standards and participated in all meetings. 
+
+
+## [Onur Çerli](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
+
+## [Deniz Ulaş Poyraz](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 
 
 

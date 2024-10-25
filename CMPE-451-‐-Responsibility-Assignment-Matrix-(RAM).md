@@ -43,5 +43,5 @@ Legend:
 |Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    🔴       |    ⬜      |
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    🟡       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    ⬜       |
-|Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
+|Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | 🟡     |    ⬜      |    🟡      |    ⬜      |    ⬜      |
 

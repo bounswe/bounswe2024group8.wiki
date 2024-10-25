@@ -31,7 +31,6 @@ Legend:
 |Evaluate and Select Optimal 3D Viewing Framework for Frontend|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Evaluate and Select Optimal 3D Viewing Framework for Mobile|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Creating Database and Connecting it to Backend|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
-|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜       |    ⬜      |
 |FE - Creating a Sign Up Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Creating a Sign Up Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Creating a Sign Up Endpoint|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       |  
@@ -41,6 +40,7 @@ Legend:
 |FE - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |MB - Create Feed Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |BE - Implement WikidataService for Semantic Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
+|Connect Backend to Mobile and Frontend|    ⬜    |    ⬜    |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜      |    ⬜       |    ⬜      |
 |BE - Creating Dockerfiles|    ⬜    |     ⬜      |     ⬜     |    ⬜    |   ⬜  |    ⬜      |    ⬜       |    ⬜      |    ⬜       | 
 |Deploying BE and FE to Cloud|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Creating Customer Milestone 1 Report|    ⬜    |     ⬜    |     ⬜     |    ⬜    | ⬜     |    ⬜      |    ⬜      |    ⬜      |    ⬜      |

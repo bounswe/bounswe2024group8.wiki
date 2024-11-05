@@ -1,4 +1,4 @@
-# Web Annotation Data Model Text Position Selector
+# Web Annotation Data Model
 
 ## What is it for? What are its Benefits?
 
@@ -14,6 +14,19 @@ The W3C Annotation Data Model is a standard that aims to support the creation, s
 
 
 ## What are the requirements of following the standard?
+The Web Annotation Data Model, as specified by the W3C, outlines several key requirements to ensure interoperability and functionality across different platforms:
+
+1. Interoperability: Annotations must be shareable across various systems, allowing for seamless integration and reuse without significant information loss.
+
+2. Extensibility: The model should accommodate a wide range of annotation use cases, from simple to complex, by providing a flexible framework that can be extended as needed.
+
+3. Simplicity: While supporting complex scenarios, the model should remain straightforward enough to handle common use cases, such as attaching a piece of text to a single web resource, without unnecessary complexity.
+
+4. Minimal Implementation Costs: The design aims to minimize the effort required for both producers and consumers to implement the model, promoting widespread adoption.
+
+5. Consistency: A single method for fulfilling a use case is preferred over multiple methods, unless existing standards necessitate alternatives or a single method would incur significant costs.
+
+6. Alignment with Web Architecture: The model is built upon Linked Data principles, ensuring compatibility with the broader web ecosystem.
 
 
 ## How the standard will be enforced in practice?

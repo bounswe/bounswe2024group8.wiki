@@ -22,7 +22,7 @@ The W3C Annotation Data Model is a standard that aims to support the creation, s
 
 
 ## What are the requirements of following the standard?
-The Web Annotation Data Model, as specified by the W3C, outlines several key requirements to ensure interoperability and functionality across different platforms:
+The Web Annotation Data Model, as specified by the [W3C](https://www.w3.org/TR/annotation-model), outlines several key requirements to ensure interoperability and functionality across different platforms:
 
 - Interoperability: Annotations should be easy to share across different systems, so they can work together smoothly without losing important details.
 

@@ -24,18 +24,17 @@ The W3C Annotation Data Model is a standard that aims to support the creation, s
 ## What are the requirements of following the standard?
 The Web Annotation Data Model, as specified by the W3C, outlines several key requirements to ensure interoperability and functionality across different platforms:
 
-- Interoperability: Annotations must be shareable across various systems, allowing for seamless integration and reuse without significant information loss.
+- Interoperability: Annotations should be easy to share across different systems, so they can work together smoothly without losing important details.
 
-- Extensibility: The model should accommodate a wide range of annotation use cases, from simple to complex, by providing a flexible framework that can be extended as needed.
+- Extensibility: The model should be flexible enough to handle a wide variety of annotation needs, from simple to complex, and allow for easy updates as needed.
 
-- Simplicity: While supporting complex scenarios, the model should remain straightforward enough to handle common use cases, such as attaching a piece of text to a single web resource, without unnecessary complexity.
+- Simplicity: The model should stay simple enough to handle basic tasks, like adding a note to a single webpage, without unnecessary complexity, even though it can also handle more complicated cases.
 
-- Minimal Implementation Costs: The design aims to minimize the effort required for both producers and consumers to implement the model, promoting widespread adoption.
+- Minimal Implementation Costs: The model is designed to be easy and affordable to put into practice, encouraging more people and systems to use it.
 
-- Consistency: A single method for fulfilling a use case is preferred over multiple methods, unless existing standards necessitate alternatives or a single method would incur significant costs.
+- Consistency: It’s better to have one clear way to handle a situation rather than multiple ways, unless existing standards require different options or a single method would be too costly.
 
-- Alignment with Web Architecture: The model is built upon Linked Data principles, ensuring compatibility with the broader web ecosystem.
-
+- Alignment with Web Architecture: The model is based on Linked Data principles, ensuring it works well within the broader web framework.
 
 ## How the standard will be enforced in practice?
 

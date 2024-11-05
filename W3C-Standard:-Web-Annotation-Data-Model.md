@@ -1,5 +1,13 @@
 # Web Annotation Data Model
 
+[W3C Documentation](https://www.w3.org/TR/annotation-model)
+
+[Text Position Selector](https://www.w3.org/TR/annotation-model/#text-position-selector)
+
+[String Body](https://www.w3.org/TR/annotation-model/#string-body)
+
+[Agents](https://www.w3.org/TR/annotation-model/#agents)
+
 ## What is it for? What are its Benefits?
 
 The W3C Annotation Data Model is a standard that aims to support the creation, sharing and management of annotations on digital content across the web. Some of the main benefits are:

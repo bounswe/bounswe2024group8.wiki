@@ -27,7 +27,7 @@
 
 ## Discussion
 - Team documented the [user stories](https://github.com/bounswe/bounswe2024group8/wiki/User-Stories-for-Lab-6).
-- Team merged the branches with features that have been implemented so far into the main branch, pull requests are [#285](https://github.com/bounswe/bounswe2024group8/pull/285) and [#290](https://github.com/bounswe/bounswe2024group8/pull/290).
+- Team merged the branches with features that have been implemented so far into the main branch, pull requests are [#273](https://github.com/bounswe/bounswe2024group8/pull/273), [#281](https://github.com/bounswe/bounswe2024group8/pull/281), [#282](https://github.com/bounswe/bounswe2024group8/pull/282), [#285](https://github.com/bounswe/bounswe2024group8/pull/285) and [#290](https://github.com/bounswe/bounswe2024group8/pull/290).
 - Team created a new branch from the main branch, called "Lab6".
 - Team commited features related to Lab 6 tasks. The latest commit of the "Lab6" branch is planned to be merged until 12/11/2024 19:30.
 - Team discussed about how to support consistency of the UI and UX between mobile, frontend and user stories.
@@ -40,9 +40,10 @@
 | -- | -- | -- |
 |  1  |  Merge active branches to the main branch  |  Backend Team  |
 |  2  |  Create a new branch called "Lab6"  |  Backend Team  |
-|  3  |  FE page implementation for creating post  |  Frontend Team  |
-|  4  |  Planning consistency for UI/UX  |  Frontend and Mobile Teams  |
-|  5  |  Documentation of user stories  |  Backend Team  |
+|  3  |  FE implementation for creating post  |  Frontend Team  |
+|  4  |  Mobile implementation for creating post  |  Mobile Team  |
+|  5  |  Planning consistency for UI/UX  |  Frontend and Mobile Teams  |
+|  6  |  Documentation of user stories  |  Backend Team  |
 
 
 

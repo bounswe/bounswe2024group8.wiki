@@ -1,6 +1,6 @@
 # Decisions on User Experience
 
-Based on the [requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) and [user stories](https://github.com/bounswe/bounswe2024group8/wiki/User-Stories-for-Lab-6), we decided how we can change the current product and implement further features accordingly. Related implementations are merged with [#295](https://github.com/bounswe/bounswe2024group8/pull/295). As our user stories are consistent with the backend last week, we focused on the UX problems on the frontend and mobile. The
+Based on the [requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) and [user stories](https://github.com/bounswe/bounswe2024group8/wiki/User-Stories-for-Lab-6), we decided how we can change the current product and implement further features accordingly. Related implementations are merged with [#295](https://github.com/bounswe/bounswe2024group8/pull/295). As our user stories are consistent with the backend last week, we focused on the UX problems on the frontend and mobile.
 
 ## 1. Frontend Post Page Implementation
 

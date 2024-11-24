@@ -214,4 +214,40 @@ As mentioned above, I have reviewed the pull request regarding initialization an
 Additional Information:
 I have also conducted a research about W3C standards and participated in all meetings. 
 
+
+
+Individual contribution report for Customer Milestone 2
+
+Responsibilities:
+I was mainly working on user-post interaction features for backend, including reactions, comments, search, achievements.
+
+
+Main Contributions:
+I have spent most of my time doing development and implementing core features in backend. After the first customer milestone, I have started by finalizing Wikidata queries for semantic search and incorporating it to the post search function. [#307](https://github.com/bounswe/bounswe2024group8/issues/307) Then, I have implemented comment feature that allows users to interact with the existing posts. [#270](https://github.com/bounswe/bounswe2024group8/issues/270) Afterwards, I have also implemented reactions (like, dislike, bookmark), which was a tedious experience, as it was heavily dependent on post and comment features and therefore required careful version control management [#269](https://github.com/bounswe/bounswe2024group8/issues/269). I have also done several documentation work in Labs. For instance, I have written one of the user stories representing several UX decisions [#296](https://github.com/bounswe/bounswe2024group8/issues/296). Regarding Labs, I have also managed our branch and version control structure to be able to create desired deliverables [#315](https://github.com/bounswe/bounswe2024group8/issues/315). Finally, I have implemented the user achievement feature, which allows users to earn points based on their activities on our app and fixed minor bugs before completing our deliverable [#343](https://github.com/bounswe/bounswe2024group8/issues/343), [#349](https://github.com/bounswe/bounswe2024group8/issues/349), [#361](https://github.com/bounswe/bounswe2024group8/issues/361), [#362](https://github.com/bounswe/bounswe2024group8/issues/362).
+
+Code-related significant issues:
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implement Comments | [#270](https://github.com/bounswe/bounswe2024group8/issues/270) | [#273](https://github.com/bounswe/bounswe2024group8/pull/273) |
+| Implement Reactions | [#269](https://github.com/bounswe/bounswe2024group8/issues/269) | [#293](https://github.com/bounswe/bounswe2024group8/pull/293)|
+| Implement Achievements | [#343](https://github.com/bounswe/bounswe2024group8/issues/343) | [#344](https://github.com/bounswe/bounswe2024group8/pull/344)|
+| Implement Post Retrieval Endpoints | [#307](https://github.com/bounswe/bounswe2024group8/issues/307) | [#320](https://github.com/bounswe/bounswe2024group8/pull/320)|
+| Review Tournament Implementation PR | | [#309](https://github.com/bounswe/bounswe2024group8/pull/309)|
+| Review User Followings Implementation PR | | [#325](https://github.com/bounswe/bounswe2024group8/pull/325)|
+| Review Annotation Implementation PR | | [#326](https://github.com/bounswe/bounswe2024group8/pull/326)|
+
+
+Non-code-related significant issues:
+| Summary | Issue |
+| :-----: | :---: |
+| Writing user story for UX | [#296](https://github.com/bounswe/bounswe2024group8/issues/296) |
+| Creating&Maintaining branches for Lab 7 | [#315](https://github.com/bounswe/bounswe2024group8/issues/315) |
+
+Pull Requests:
+As mentioned above, I have reviewed the pull requests regarding tournament, user following and annotation endpoint implementations. [#309](https://github.com/bounswe/bounswe2024group8/pull/309), [#325](https://github.com/bounswe/bounswe2024group8/pull/325), [#326](https://github.com/bounswe/bounswe2024group8/pull/326) Then, I have implemented comments, reactions, achievements, post retrieval and created a pull requests. [#273](https://github.com/bounswe/bounswe2024group8/pull/273), [#293](https://github.com/bounswe/bounswe2024group8/pull/293), [#344](https://github.com/bounswe/bounswe2024group8/pull/344), [#320](https://github.com/bounswe/bounswe2024group8/pull/320).
+
+Additional Information:
+I have also conducted a research about implementation of the web annotation model standard and participated in all meetings.
+
+
 </details>

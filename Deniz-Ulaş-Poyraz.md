@@ -73,8 +73,50 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 
 </details>
 
----
+<details>
+  <summary><i>Week 5</i></summary>
 
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Conditional Render on 3D models |    4h   |  The models now appear with a button. This makes the app load faster.  | [#259](https://github.com/bounswe/bounswe2024group8/issues/259)   |
+| Creating a generic feed   |    1.5h    |   Created the feed, it displays both discussion and gallery posts.        |  [#263](https://github.com/bounswe/bounswe2024group8/issues/263)   |
+
+</details>
+
+<details>
+  <summary><i>Week 6</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Implementing Categories |    2h   |  The categories now act as they should. Components pass their ID and display the categories   | [#264](https://github.com/bounswe/bounswe2024group8/issues/264)   |
+| Download Model Function   |    1.5h    |   The gallery post models can now be downloaded by the user.        |  [#266](https://github.com/bounswe/bounswe2024group8/issues/266)   |
+
+</details>
+
+<details>
+  <summary><i>Week 7</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue/PR of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Implementing Post Pages |    2h   | Initialized our post page with Ersel   | [#287](https://github.com/bounswe/bounswe2024group8/issues/287)   |
+| Implementing Feed Tabs  |    1.5h    |   Initialized feed tabs with Ersel   |  [#298](https://github.com/bounswe/bounswe2024group8/issues/298)   |
+| Fix Post UIs   |    1.5h    |   Post UIs fixed. They now function smoothly.  |  [#303](https://github.com/bounswe/bounswe2024group8/pull/303)   |
+</details>
+
+<details>
+  <summary><i>Week 8</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue/PR of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Completing Create Post Component |    2h   | Completed the component with Ersel.   | [#322](https://github.com/bounswe/bounswe2024group8/issues/322)   |
+| Connect Post Creation To Backend   |    1h    |   Connected the component to our backend app.  |  [#334](https://github.com/bounswe/bounswe2024group8/issues/334)   |
+| Complete The Vertical Menu For Posts   |    2h    |   Publish Annotation logic completed. Challenge to post functionality completed.  |  [#341](https://github.com/bounswe/bounswe2024group8/pull/341)   |
+| Complete Annotation Logic For Post Bodies   |    3h    |   Annotations are now displayed on each post body properly.  |  [#342](https://github.com/bounswe/bounswe2024group8/pull/342)   |
+| Create the Tournament Page and Tournament Information Component   |    2h    |   Tournament page and information components created. They are properly connected to backend.  |  [#355](https://github.com/bounswe/bounswe2024group8/pull/355)   |
+
+</details>
+
+---
 
 <details>
 <summary><i>CMPE 352</i></summary>

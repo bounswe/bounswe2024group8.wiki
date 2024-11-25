@@ -73,6 +73,82 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 </details>
 
+<details>
+  <summary><i>Week 5</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Writing first customer milestone report  |    3h    |           Written certain sections in [Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)          | [#254](https://github.com/bounswe/bounswe2024group8/issues/254)  |
+|      Starting W3C standard implementation     |   1h   |                | [#276](https://github.com/bounswe/bounswe2024group8/issues/276) |
+
+
+
+
+</details>
+
+<details>
+  <summary><i>Week 6</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Writing user stories  |    1h    |           Written a user story in [User Stories](https://github.com/bounswe/bounswe2024group8/wiki/User-Stories-for-Lab-6)          | [#296](https://github.com/bounswe/bounswe2024group8/issues/296)  |
+
+
+
+
+
+</details>
+
+<details>
+  <summary><i>Week 7</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Implement Comments  |    3h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/273)  | [#270](https://github.com/bounswe/bounswe2024group8/issues/270)|
+|   Implement Reactions  |    3h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/293)  | [#269](https://github.com/bounswe/bounswe2024group8/issues/269)|
+
+
+
+
+
+
+</details>
+
+<details>
+  <summary><i>Week 8</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Implement Post Retrieval Endpoints  |    3h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/320)  | [#307](https://github.com/bounswe/bounswe2024group8/issues/307)|
+|   Implement Achievement Feature  |    6h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/344)  | [#343](https://github.com/bounswe/bounswe2024group8/issues/343)|
+
+
+
+
+
+
+</details>
+
+<details>
+  <summary><i>Week 9</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Add followed users to feed  |    1h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/346)  | [#349](https://github.com/bounswe/bounswe2024group8/issues/349)|
+|   Add new endpoint for post response retrieval |    1h    |    | [#361](https://github.com/bounswe/bounswe2024group8/issues/361)|
+|   Implement unit tests for post and user services |    2h    |    | [#366](https://github.com/bounswe/bounswe2024group8/issues/366)|
+|   Choosing category topics |    2h    |    | [#371](https://github.com/bounswe/bounswe2024group8/issues/371)|
+
+
+
+
+
+
+</details>
+
+
+
+
 
 ---
 <details>

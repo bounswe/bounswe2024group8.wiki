@@ -1,4 +1,5 @@
 Wikidata Results: Couch -> Chair, Stool, Bench
+Should we increase the points of the post creator user from database ?
 
 1. Start from a fresh account (Empty Feed)
 2. Search for "couch"

@@ -7,7 +7,7 @@ Wikidata Results: Couch -> Chair, Stool, Bench
 5. See annotations referring to the details of the design
 6. Like and bookmark the post
 7. Go to that user's profile, see his achievements, points and follow him.
-8. Go to your own profile, see which achievements you have earned (Freshman, Reactor) and your following list 
+8. Go to your own profile, see which achievements you have earned (Freshman, Reactor) and your following list. Add a pp
 9. Switch to mobile -> See that you can see your followings' content on your feed.
 10. Go to Furniture and Home Decor category.
 11. See that the category has an ongoing tournament

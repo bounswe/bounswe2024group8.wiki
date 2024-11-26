@@ -8,8 +8,9 @@ Wikidata Results: Couch -> Chair, Stool, Bench
 6. Like and bookmark the post
 7. Go to that user's profile and follow him.
 8. Go to your own profile, see which achievements you have earned (Freshman, Reactor) and your following list 
-9. Switch to mobile -> Go the Furniture and Home Decor
-10. See that the category has an ongoing tournament
-11. Join the tournament with a new furniture design
-12. View the leaderboard
-13. See that the tournament winner has earned rewards (if timing is successful)
+9. Switch to mobile -> See that you can see your followings' content on your feed.
+10. Go to Furniture and Home Decor category.
+11. See that the category has an ongoing tournament
+12. Join the tournament with a new furniture design
+13. View the leaderboard
+14. See that the tournament winner has earned rewards (if timing is successful)

@@ -55,8 +55,49 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |   Created signup endpoint for backend.   |    1h    |          Created the needed components [in this pr](https://github.com/bounswe/bounswe2024group8/pull/239)         |        [#221](https://github.com/bounswe/bounswe2024group8/issues/221)       |
 |   Created login endpoint for backend.   |    1h    |          Created the needed components [in this pr](https://github.com/bounswe/bounswe2024group8/pull/239)         |        [#225](https://github.com/bounswe/bounswe2024group8/issues/225)       |
 </details>
+<details>
+  <summary><i>Week 5</i></summary>
 
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Designed the structure of Annotation Web Model with Oguz and implemented it myself.   |    3h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/326)         |     [#324](https://github.com/bounswe/bounswe2024group8/issues/324) and [#276](https://github.com/bounswe/bounswe2024group8/issues/276)       |
 
+</details>
+<details>
+  <summary><i>Week 6</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+
+</details>
+<details>
+  <summary><i>Week 7</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Designed the structure of Tournament service with Scheduled structure   |    4h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/309)         |        [#310](https://github.com/bounswe/bounswe2024group8/issues/310)       |
+|   Implemented tournament entering and scoring methods   |    3h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/309)         |        [#310](https://github.com/bounswe/bounswe2024group8/issues/308)       |
+|   Implemented gcp bucket file service with Turker  |    2h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/290)         |        [#291](https://github.com/bounswe/bounswe2024group8/issues/291)       |
+
+</details>
+<details>
+  <summary><i>Week 8</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Implemented User Followings structure: relation table, getFollowings, getFollowers, follow, unfollow endpoints  |    3h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/309)         |        [#321](https://github.com/bounswe/bounswe2024group8/issues/321)       |
+|   Implemented Category Followings structure: relation table, follow, unfollow endpoints  |    2h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/336)         |        [#333](https://github.com/bounswe/bounswe2024group8/issues/333)       |
+
+</details>
+<details>
+  <summary><i>Week 9</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Implement tournament prize assignment  |    2h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/348)         |        [#347](https://github.com/bounswe/bounswe2024group8/issues/347)       |
+|   Set up swagger on backend  |    2h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/376) and the [swagger](http://34.32.44.43:8080/swagger-ui/index.html)       |        [#377](https://github.com/bounswe/bounswe2024group8/issues/377)       |
+
+</details>
 ---
 
 <details>

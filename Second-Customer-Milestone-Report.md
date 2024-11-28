@@ -36,19 +36,11 @@
 
 | Deliverable | Status |
 |-|-|
-|[Project Repository](https://github.com/bounswe/bounswe2024group8)|Completed|
-|[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed|
-|[Wiki](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
-|[Communication Plan & Schedules](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)|Completed|
-|[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|Completed & Maintained|
-|[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|Completed|
-|[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|
+|[Project Repository](https://github.com/bounswe/bounswe2024group8)|Completed & Maintained|
+|[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed & Maintained|
 |[Weekly Meeting and Lab Notes](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
-|[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|Completed|
-|[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|Completed|
-|[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|Completed|
 |[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|Completed|
-|[Second Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/First-Customer-Milestone-Report)|Completed|
+|[Second Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Second-Customer-Milestone-Report)|Completed|
 |[Deployed Backend](http://34.32.44.43:8080/)|Completed|
 |[Deployed Frontend](http://34.32.44.43:3000/)|Completed|
 |[Mobile Apk](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-2)|Completed |
@@ -85,6 +77,8 @@
 
 ## 4.1 Changes since first milestone
 
+By far, the most significant changes on our work methodologies are about the communication quality and frequency. All three teams were always in touch during the implementation phase, which prevented any potential bottlenecks. Frontend and mobile teams being able to run the latest state of the backend on their local machines saved us a lot of time, as they no longer had to wait until deployment to finalize their implementations. Moreover, we have also managed to divide and prioritize the responsibilities in a more efficient manner, compared to the first milestone. Finally, we have spent a lot more effort for the presentation this time, which we think helped properly expressing what our application is.
+
 ## 4.2 Plan for completing the project
 
 ## 4.3 Project plan
@@ -94,6 +88,8 @@
 ## 5.1 Summary of customer feedback and reflections
 
 ## 5.2 Evaluation of the status of project deliverables
+
+After the first milestone, we were able to increase our pace significantly, which helped introducing plenty of new features in the second milestone. Therefore, we are satisfied with our performance overall, yet there are still room for improvement in certain processes. For backend and frontend development, we have managed to implement all the features we were initially planning. On the other hand, our current mobile implementation still lacks several major features. Furthermore, since we have shifted our focus to the development for this milestone, certain documentation work became outdated and incomplete.
 
 ## 5.3 Evaluation of tools and processes
 

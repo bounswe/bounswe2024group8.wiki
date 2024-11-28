@@ -61,6 +61,7 @@ If you would like to get in touch with me, you can reach me at yektaercul@gmail.
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |   Designed the structure of Annotation Web Model with Oguz and implemented it myself.   |    3h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/326)         |     [#324](https://github.com/bounswe/bounswe2024group8/issues/324) and [#276](https://github.com/bounswe/bounswe2024group8/issues/276)       |
+|   Finalized the backend entity layer and created autonomous category initialization structure    |    5h    |          created [pr](https://github.com/bounswe/bounswe2024group8/pull/267)         |     [#274](https://github.com/bounswe/bounswe2024group8/issues/274)        |
 
 </details>
 <details>

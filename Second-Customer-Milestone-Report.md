@@ -166,6 +166,7 @@ Here is the coverage result of our tests. We prioritized the most used and vital
 By far, the most significant changes on our work methodologies are about the communication quality and frequency. All three teams were always in touch during the implementation phase, which prevented any potential bottlenecks. Frontend and mobile teams being able to run the latest state of the backend on their local machines saved us a lot of time, as they no longer had to wait until deployment to finalize their implementations. Moreover, we have also managed to divide and prioritize the responsibilities in a more efficient manner, compared to the first milestone. Finally, we have spent a lot more effort for the presentation this time, which we think helped properly expressing what our application is.
 
 ## 4.2 Plan for completing the project
+Our goal by the second milestone was to showcase all the essential requirements. In our presentation, we demonstrated the key functionalities outlined in the requirements. We also listened to feedback from both our professor and assistants regarding areas that were incomplete or could be improved. After our upcoming planning meeting, we aim to address these gaps based on the reviews we received and complete the project in a way that satisfies both our expectations and standards by the third milestone.
 
 ## 4.3 Project plan
 

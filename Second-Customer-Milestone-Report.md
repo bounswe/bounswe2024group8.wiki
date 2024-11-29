@@ -138,20 +138,45 @@ After the first milestone, we were able to increase our pace significantly, whic
 ## [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
 
 - Responsibilities:
+As part of the mobile team, I was mainly responsible for implementing features as specified in the requirements document, and implementing backend integration for the mobile app.
 
-- Main Contributions: 
 
-- API Contributions:
+- Main Contributions:
+After the first customer milestone, I implemented a post creation screen for the mobile app, as part of Lab 6 ([#288](https://github.com/bounswe/bounswe2024group8/issues/288)). During Lab 7, as part of UI/UX improvements, I implemented a return to login button to the register screen ([#318](https://github.com/bounswe/bounswe2024group8/issues/318)). I implemented the profile screen, showing some details about the user and their last posts ([#319](https://github.com/bounswe/bounswe2024group8/issues/319), [#372](https://github.com/bounswe/bounswe2024group8/issues/372)). I connected the feed page that was prepared before the first customer milestone to the backend ([#351](https://github.com/bounswe/bounswe2024group8/issues/351)). I implemented the follow, comment, like/dislike, and 3D model file upload/download features and connected them to their respective endpoints in the backend([#354](https://github.com/bounswe/bounswe2024group8/issues/354), [#357](https://github.com/bounswe/bounswe2024group8/issues/357), [#367](https://github.com/bounswe/bounswe2024group8/issues/367)). Finally, I connected the category feature to the backend ([#369](https://github.com/bounswe/bounswe2024group8/issues/369)).
+
+
+- API Usages:
+I have used the following API endpoints in their respective environments:
+
+| Endpoint | Issue | PR |
+| :-----: | :---: | :-: |
+| Create Post | [#288](https://github.com/bounswe/bounswe2024group8/issues/288) | [#295](https://github.com/bounswe/bounswe2024group8/pull/295) |
+| Get Feed | [#351](https://github.com/bounswe/bounswe2024group8/issues/351) | [#350](https://github.com/bounswe/bounswe2024group8/pull/350)|
+| Get Posts in Category | [#351](https://github.com/bounswe/bounswe2024group8/issues/351) | [#350](https://github.com/bounswe/bounswe2024group8/pull/350)|
+| Get Posts by User | [#372](https://github.com/bounswe/bounswe2024group8/issues/372) | [#373](https://github.com/bounswe/bounswe2024group8/pull/373)|
+| Follow Category | [#354](https://github.com/bounswe/bounswe2024group8/issues/354) | [#356](https://github.com/bounswe/bounswe2024group8/pull/356)|
+| Create Comment | [#357](https://github.com/bounswe/bounswe2024group8/issues/357) | [#358](https://github.com/bounswe/bounswe2024group8/pull/358)|
+| React to Post | [#357](https://github.com/bounswe/bounswe2024group8/issues/357) | [#358](https://github.com/bounswe/bounswe2024group8/pull/358)|
+| React to Comment | [#357](https://github.com/bounswe/bounswe2024group8/issues/357) | [#358](https://github.com/bounswe/bounswe2024group8/pull/358)|
+| Get All Categories | [#369](https://github.com/bounswe/bounswe2024group8/issues/369) | [#370](https://github.com/bounswe/bounswe2024group8/pull/370)|
 
 - Code-related significant issues:
 
-
-- Management-related significant issues:
-
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implement post creation | [#288](https://github.com/bounswe/bounswe2024group8/issues/288) | [#295](https://github.com/bounswe/bounswe2024group8/pull/295) |
+| Implement profile screen | [#319](https://github.com/bounswe/bounswe2024group8/issues/319), [#372](https://github.com/bounswe/bounswe2024group8/issues/372) | [#350](https://github.com/bounswe/bounswe2024group8/pull/350)|
+| Connect feed page to backend | [#351](https://github.com/bounswe/bounswe2024group8/issues/351) | [#350](https://github.com/bounswe/bounswe2024group8/pull/350)|
+| Implement follow category | [#354](https://github.com/bounswe/bounswe2024group8/issues/354) | [#356](https://github.com/bounswe/bounswe2024group8/pull/356)|
+| Implement comments | [#357](https://github.com/bounswe/bounswe2024group8/issues/357) | [#358](https://github.com/bounswe/bounswe2024group8/pull/358)|
+| Implement 3D model file upload/download | [#367](https://github.com/bounswe/bounswe2024group8/issues/367) | [#368](https://github.com/bounswe/bounswe2024group8/pull/368)|
+| Connect categories page to backend | [#369](https://github.com/bounswe/bounswe2024group8/issues/369) | [#370](https://github.com/bounswe/bounswe2024group8/pull/370)|
 
 
 - Pull Requests:
-
+I have participated in the following pull requests: [#295](https://github.com/bounswe/bounswe2024group8/pull/295), [#330](https://github.com/bounswe/bounswe2024group8/pull/330), [#350](https://github.com/bounswe/bounswe2024group8/pull/350),
+[#356](https://github.com/bounswe/bounswe2024group8/pull/356),
+[#358](https://github.com/bounswe/bounswe2024group8/pull/358), [#370](https://github.com/bounswe/bounswe2024group8/pull/370), [#373](https://github.com/bounswe/bounswe2024group8/pull/373). The contents of each PR are summarized in the tables above.
 
 ## [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
 

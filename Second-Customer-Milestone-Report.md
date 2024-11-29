@@ -401,26 +401,48 @@ After splitting our tasks to complete the frontend application, I was assigned t
 - Pull Requests:
 
 ## [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
-- **Responsibilities**
+- **Responsibilities:**
+As a member of the mobile team, I was responsible for implementing the search screen and adding the search button to the tab navigator. Additionally, I developed the Leaderboard screen and designed the Tournament boxes for the category pages.
 
 
-- **Main Contributions**
-
-- API Contributions:
-
-
-- **Code-related Significant Issues**
-
-
-- **Management-related Significant Issues**
-
-
-- **Pull Requests**
+- **Main Contributions:**
+For this milestone, I focused on aligning the mobile application's design with the frontend's UI and UX standards [#292](https://github.com/bounswe/bounswe2024group8/issues/292). Collaborating with Türker, I implemented several key updates, including replacing the "signup" button with a "create an account" button, revising the registration process by removing the first and last name fields, and reordering the input fields on the register screen [#299](https://github.com/bounswe/bounswe2024group8/issues/299) [#300](https://github.com/bounswe/bounswe2024group8/issues/300). Additionally, I revised the tab navigator by replacing the gallery and discussion buttons with search and categories options, developed the search screen, and developed the initial version of the categories screen [#301](https://github.com/bounswe/bounswe2024group8/issues/301) [#302](https://github.com/bounswe/bounswe2024group8/issues/302) [#316](https://github.com/bounswe/bounswe2024group8/issues/316) [#317](https://github.com/bounswe/bounswe2024group8/issues/317). Furthermore, I played a key role in implementing tournament features in mobile, which included designing and developing the tournament box for categories and creating the leaderboard screen [#379](https://github.com/bounswe/bounswe2024group8/issues/379) [#380](https://github.com/bounswe/bounswe2024group8/issues/380) [#381](https://github.com/bounswe/bounswe2024group8/issues/381)
+[#382](https://github.com/bounswe/bounswe2024group8/issues/382).
 
 
 
-- **Additional Information**
 
+- API Usages:
+I have used the following API endpoints in their respective environments:
+
+| Endpoint | Issue | PR |
+| :-----: | :---: | :-: |
+| Get Tournament | [#382](https://github.com/bounswe/bounswe2024group8/issues/382) | [#375](https://github.com/bounswe/bounswe2024group8/pull/375)|
+| Get Tournament | [#380](https://github.com/bounswe/bounswe2024group8/issues/380) | [#375](https://github.com/bounswe/bounswe2024group8/pull/375)|
+
+
+- **Code-related Significant Issues:**
+
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implementing Tournament Box | [#379](https://github.com/bounswe/bounswe2024group8/issues/379) | [#375](https://github.com/bounswe/bounswe2024group8/pull/375)|
+| Implementing Leaderboard Screen | [#381](https://github.com/bounswe/bounswe2024group8/issues/381) | [#375](https://github.com/bounswe/bounswe2024group8/pull/375)|
+| Implementing Search Bar | [#316](https://github.com/bounswe/bounswe2024group8/issues/316) | [#330](https://github.com/bounswe/bounswe2024group8/pull/330)|
+| Adding Search Button to Tab Navigator | [#317](https://github.com/bounswe/bounswe2024group8/issues/317) | [#330](https://github.com/bounswe/bounswe2024group8/pull/330)|
+| Reorganize Signup Screen | [#299](https://github.com/bounswe/bounswe2024group8/issues/299) | [#295](https://github.com/bounswe/bounswe2024group8/pull/295)|
+| Rename Signup Button | [#300](https://github.com/bounswe/bounswe2024group8/issues/300) | [#295](https://github.com/bounswe/bounswe2024group8/pull/295)|
+| Add Categories Screen | [#301](https://github.com/bounswe/bounswe2024group8/issues/301) | [#295](https://github.com/bounswe/bounswe2024group8/pull/295)|
+| Reorganize Tab Navigator | [#302](https://github.com/bounswe/bounswe2024group8/issues/302) | [#295](https://github.com/bounswe/bounswe2024group8/pull/295)|
+
+
+- **Management-related Significant Issues:**
+I organized meetings to ensure alignment within the team, identify issues, and assign tasks to mobile team members.
+
+
+- **Pull Requests:**
+I have participated in the following pull requests: [#295](https://github.com/bounswe/bounswe2024group8/pull/295), [#327](https://github.com/bounswe/bounswe2024group8/pull/327), [#330](https://github.com/bounswe/bounswe2024group8/pull/330),
+[#375](https://github.com/bounswe/bounswe2024group8/pull/375),
+[#378](https://github.com/bounswe/bounswe2024group8/pull/378)
 
 
 ## [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)

@@ -357,10 +357,20 @@ We used Axios to connect our frontend components to the corresponding backend en
 
 - Management-related significant issues:
 
+| Summary | Issue|
+| :-----: | :---: |
+|Update Ram|[#395](https://github.com/bounswe/bounswe2024group8/issues/2395)|
   
 
 - Pull Requests:
 
+| Summary | PR |
+| :-----: | :---: |
+|Comments Implemented|[#313](https://github.com/bounswe/bounswe2024group8/pull/313)|
+|Create Post Feature Completed|[#323](https://github.com/bounswe/bounswe2024group8/pull/323)|
+|Backend Connection of Posts and Comments|[#353](https://github.com/bounswe/bounswe2024group8/pull/353)|
+|Post and Comments Completed|[#359](https://github.com/bounswe/bounswe2024group8/pull/359)|
+|Post Like Dislike Fix|[#363](https://github.com/bounswe/bounswe2024group8/pull/363)|
   
 
 - Additional Information:

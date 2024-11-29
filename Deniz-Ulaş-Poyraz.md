@@ -128,6 +128,16 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 
 </details>
 
+<details>
+  <summary><i>Week 10</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue/PR of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Create Unit Tests For Tournament Information Component |    1h   | Created the test file next to components.  | [#392](https://github.com/bounswe/bounswe2024group8/issues/392)   |
+| Create Unit Tests For Tournament Leaderboard Page  |    1h    |   Created the test file next to components.   |  [#393](https://github.com/bounswe/bounswe2024group8/issues/393)   |
+| Create Unit Tests For Search Results Page |    1h    |   Created the test file next to components. |  [#394](https://github.com/bounswe/bounswe2024group8/issues/394)   |
+</details>
+
 ---
 
 <details>

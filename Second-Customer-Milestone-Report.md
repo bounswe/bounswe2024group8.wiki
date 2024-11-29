@@ -87,13 +87,18 @@ This implementation ensures seamless annotation management, enhancing content in
 # 3 Testing
 
 ## 3.1 The general test plan for the project
-
+For backend we divided the vital backend services to each of us who are in the backend part of our project. We decided to use JUnit and Mockito to write unit tests.
 
 
 ## 3.2 Generated unit test reports
 
 ### 3.2.1 Backend
+We wrote unit tests for these services: CommentService, FileService, PostService, UserService, TournamentService.
+Our main focus was to test exceptions and valid requests to methods of these services.
 
+<img width="687" alt="image" src="https://github.com/user-attachments/assets/497af469-59a2-4a98-b85b-5193bf713dbe">
+
+Here is the coverage result of our tests. We prioritized the most used and vital methods.
 
 ### 3.2.2 Frontend
 

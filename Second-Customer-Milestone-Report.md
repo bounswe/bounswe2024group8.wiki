@@ -50,6 +50,34 @@
 
 ## 2.3 W3C Standard
 
+We decided to use the annotation W3C standard for our project. Our implementation leverages the W3C Web Annotation Data Model to provide a robust annotation system. The backend server is designed with three core entities: Annotation, Body, and Target. The Body entity is represented as a simple string to store annotation content. The Target entity utilizes the Text Position Selector, with attributes like start, end, id, type, post, and comment, enabling precise text selection. The Annotation entity captures metadata such as id, type, motivation, target, body, creator, created, and modified timestamps. On the frontend and mobile applications, users can select text within a post and create annotations. Once the annotation is confirmed, a POST request is sent to the backend with a JSON payload containing target, body, access token, and either a post id or comment id. An example of the response JSON structure from the backend is as follows:
+
+```json
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno6",
+  "type": "Annotation",
+  "bodyValue": "Comment text",
+  "creator": {
+    "id": "http://example.org/user1",
+    "type": "Person",
+    "nickname": "pseudo"
+  },
+  "created": "2021-06-01T12:00:00Z",
+  "target": {
+    "source": "http://example.org/ebook1",
+    "selector": {
+      "type": "TextPositionSelector",
+      "start": 412,
+      "end": 795
+    }
+  }
+}
+```
+To enhance the user experience, the frontend allows users to toggle annotations visibility by enabling an annotation view mode. Once enabled, annotations are highlighted within the text. Clicking on a highlighted section reveals detailed annotation data, including the author's identity and the annotation content.
+
+This implementation ensures seamless annotation management, enhancing content interaction and supporting collaborative annotation workflows.
+
 ## 2.4 API Documentation
 
 

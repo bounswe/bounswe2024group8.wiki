@@ -149,7 +149,12 @@ Our main focus was to test exceptions and valid requests to methods of these ser
 Here is the coverage result of our tests. We prioritized the most used and vital methods.
 
 ### 3.2.2 Frontend
+We wrote unit tests for these components: TournamentInfo, TournamentLeaderboard, SearchResults, Comments. 
+All tests are successfull, our components work as expected.
 
+<img width="687" alt="image" src="https://i.ibb.co/yRht4gY/image.png">
+
+Here is the coverage result of our tests. We prioritized the most used and vital components.
 
 ### 3.2.3 Mobile
 

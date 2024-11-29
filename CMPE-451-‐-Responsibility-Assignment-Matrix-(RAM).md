@@ -55,7 +55,7 @@ Legend:
 |BE - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Categories|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
-|BE - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
+|BE - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -64,11 +64,11 @@ Legend:
 |BE - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔵       |
 |FE - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
-|BE - Implement Post Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
+|BE - Implement Post Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
 |FE - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |     🔴       |    ⬜       |
-|BE - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
-|Implement GCP Bucket File Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
+|BE - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
+|Implement GCP Bucket File Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔵    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Post Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Post Search|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Implement Post Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔵       |
@@ -78,8 +78,6 @@ Legend:
 |FE - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
-|FE - UI and UX consistency|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - UI and UX consistency|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Implement Achievements|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Achievements|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Achievements|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -89,8 +87,13 @@ Legend:
 |BE - Implement Leaderboard|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
-|Creating Customer Milestone 2 Report|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    🟡       |
+|BE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
+|Creating Customer Milestone 2 Report|    🟡    |     ⬜      |     ⬜     |    ⬜    | 🟡    |    ⬜      |    ⬜       |    🔵      |    🟡       |
+|Creating User Stories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Summary of Customer Feedback and Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Documentation of Software Quality Plan|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+
+
 
 
 

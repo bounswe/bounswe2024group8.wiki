@@ -344,6 +344,7 @@ We used Axios to connect our frontend components to the corresponding backend en
 
    
 - Code-related significant issues:
+
 | Summary | Issue | 
 | :-----: | :---: |
 |Implement Post Page|[#287](https://github.com/bounswe/bounswe2024group8/issues/287)|

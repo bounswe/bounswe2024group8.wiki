@@ -85,6 +85,10 @@ Legend:
 |FE - Implement Leaderboard Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Leaderboard Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Implement Leaderboard|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Creating Customer Milestone 2 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 
 
 

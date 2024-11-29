@@ -326,11 +326,21 @@ I have participated in the following pull requests: [#295](https://github.com/bo
 
 ## [Ersel Çanakçılı](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
 
-- Responsibilities: I was responsible for creating post components, creating separate post pages, implementing comment feature and implementing like, dislike and bookmark interactions of both posts and comments. Also I was responsible for connecting these features to corresponding backend endpoints.
+- Responsibilities: 
+I was responsible for creating post components, creating separate post pages, implementing comment feature and implementing like, dislike and bookmark interactions of both posts and comments. Also I was responsible for connecting these features to corresponding backend endpoints.
 
-- Main Contributions: First, we implemented a separate page for each post to enable users to see much more information about a specific post [#287](https://github.com/bounswe/bounswe2024group8/issues/287).Then, with Deniz we divided the feed into tabs to prevent users from becoming addicted [#298](https://github.com/bounswe/bounswe2024group8/issues/298). Then we continued to update our create post feature by adding select menu for choosing category and tags while creating a post [#322](https://github.com/bounswe/bounswe2024group8/issues/322). After implementing these, I switched to my part which is implementing remaining features of post page and implementing comments. I added profile picture of user, username, category info etc. to the post page [#262](https://github.com/bounswe/bounswe2024group8/issues/262). Then, I implemented commenting feature by adding comment box and comments container [#258](https://github.com/bounswe/bounswe2024group8/issues/258). Finally I connected these parts to corresponding backend endpoints [#364](https://github.com/bounswe/bounswe2024group8/issues/364) and [#365](https://github.com/bounswe/bounswe2024group8/issues/365).
+- Main Contributions: 
+First, we implemented a separate page for each post to enable users to see much more information about a specific post [#287](https://github.com/bounswe/bounswe2024group8/issues/287).Then, with Deniz we divided the feed into tabs to prevent users from becoming addicted [#298](https://github.com/bounswe/bounswe2024group8/issues/298). Then we continued to update our create post feature by adding select menu for choosing category and tags while creating a post [#322](https://github.com/bounswe/bounswe2024group8/issues/322). After implementing these, I switched to my part which is implementing remaining features of post page and implementing comments. I added profile picture of user, username, category info etc. to the post page [#262](https://github.com/bounswe/bounswe2024group8/issues/262). Then, I implemented commenting feature by adding comment box and comments container [#258](https://github.com/bounswe/bounswe2024group8/issues/258). Finally I connected these parts to corresponding backend endpoints [#364](https://github.com/bounswe/bounswe2024group8/issues/364) and [#365](https://github.com/bounswe/bounswe2024group8/issues/365).
 
 - API Contributions:
+We used Axios to connect our frontend components to the corresponding backend endpoints. Specifically, I implemented the connection for interaction buttons (like, dislike, and bookmark), as well as for adding comments and fetching them from the backend API.
+
+| Endpoint | Issue/Commit/PR | 
+| :-----: | :---: |
+|Connect Post|[#365](https://github.com/bounswe/bounswe2024group8/issues/365)|
+|Add Comment|[#364](https://github.com/bounswe/bounswe2024group8/issues/364)|
+|Fetch Comments|[#364](https://github.com/bounswe/bounswe2024group8/issues/364)|
+|Like,Dislike,Bookmark|[#364](https://github.com/bounswe/bounswe2024group8/issues/364) and [#365](https://github.com/bounswe/bounswe2024group8/issues/365)|
 
    
 - Code-related significant issues:

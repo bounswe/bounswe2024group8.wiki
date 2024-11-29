@@ -143,7 +143,10 @@ You should put your response's accessToken here and after that you can try any e
 # 3 Testing
 
 ## 3.1 The general test plan for the project
+
 For backend we divided the vital backend services to each of us who are in the backend part of our project. We decided to use JUnit and Mockito to write unit tests.
+
+For frontend we used Jest with TypeScript to test the main parts of the frontend. We focused on testing important components like UI and key features to make sure they work correctly. The tests check if everything behaves as expected and handle different situations properly.
 
 
 ## 3.2 Generated unit test reports

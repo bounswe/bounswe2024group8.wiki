@@ -553,7 +553,7 @@ Resp:
 ```
 
 
-To access all of the documentations of the api endpoints I have created a swagger. Here is the [link](http://34.32.44.43:8080/swagger-ui/index.html)
+To access all of the documentations of the api endpoints our swagger can be visited. Here is the [link](http://34.32.44.43:8080/swagger-ui/index.html)
 
 
 

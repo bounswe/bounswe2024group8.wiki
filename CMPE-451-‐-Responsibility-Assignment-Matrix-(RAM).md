@@ -54,7 +54,7 @@ Legend:
 |MB - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
+|MB - Implement Categories|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
 |BE - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
@@ -70,10 +70,10 @@ Legend:
 |BE - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
 |Implement GCP Bucket File Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Post Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Post Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - Implement Post Search|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Implement Post Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔵       |
 |FE - Implement Tournaments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Tournaments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement Tournaments|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Tournaments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
@@ -83,12 +83,12 @@ Legend:
 |BE - Implement Achievements|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Set Up Swagger On Backend|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Leaderboard Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Leaderboard Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement Leaderboard Page|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Leaderboard|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Write Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
-|Creating Customer Milestone 2 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    🟡       |
+|Creating Customer Milestone 2 Report|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    🟡       |
 
 
 

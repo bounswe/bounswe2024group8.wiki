@@ -29,6 +29,14 @@
 
 # 1 Requirements addressed in this milestone
 
+_1.1.2.1 Users shall be able to:_
+
+_1.1.2.1.3 Change their username once a month._
+
+_1.1.2.1.5 Delete their account._
+
+Except the two requirements above, we have fulfilled all the specified [requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) for the second customer milestone.  
+
 
 # 2 Deliverables
 

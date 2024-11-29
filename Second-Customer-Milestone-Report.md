@@ -473,10 +473,35 @@ We used axios api to send requests to our backend server. Since our components w
  | Connecting Category Follow/Unfollow To Backend | [#264](https://github.com/bounswe/bounswe2024group8/issues/264) | [PR352](https://github.com/bounswe/bounswe2024group8/pull/352) |
 
 - Management-related significant issues:
+We didn't create many issues for management, we usually set up meetings to decide on code structures, code logic and UI designs. I tried my best to communicate with every frontend member and get their opinions before moving on. And I also gave my feedback to them. 
 
-   
+| Summary | Issue |
+| :-----: | :---: |
+| Write the document for W3C Standard | [#275](https://github.com/bounswe/bounswe2024group8/issues/275) |
 
 - Pull Requests:
+Until last week, I always created new branches and made pull requests to our frontend branch. Here are all pull requests that contain my features: 
+[PR265](https://github.com/bounswe/bounswe2024group8/pull/265)
+[PR268](https://github.com/bounswe/bounswe2024group8/pull/268)
+[PR283](https://github.com/bounswe/bounswe2024group8/pull/283)
+[PR284](https://github.com/bounswe/bounswe2024group8/pull/284)
+[PR305](https://github.com/bounswe/bounswe2024group8/pull/305)
+[PR335](https://github.com/bounswe/bounswe2024group8/pull/335)
+[PR339](https://github.com/bounswe/bounswe2024group8/pull/339)
+[PR345](https://github.com/bounswe/bounswe2024group8/pull/345)
+[PR352](https://github.com/bounswe/bounswe2024group8/pull/352)
+[PR360](https://github.com/bounswe/bounswe2024group8/pull/360)
+And here are the PRs I created to update branches:
+[PR272](https://github.com/bounswe/bounswe2024group8/pull/272)
+[PR285](https://github.com/bounswe/bounswe2024group8/pull/285)
+[PR304](https://github.com/bounswe/bounswe2024group8/pull/304)
+[PR331](https://github.com/bounswe/bounswe2024group8/pull/331)
+[PR383](https://github.com/bounswe/bounswe2024group8/pull/383)
+Lastly, here are the feature PRs I reviewed and merged:
+[PR277](https://github.com/bounswe/bounswe2024group8/pull/277)
+[PR359](https://github.com/bounswe/bounswe2024group8/pull/359)
+[PR363](https://github.com/bounswe/bounswe2024group8/pull/363)
+[PR374](https://github.com/bounswe/bounswe2024group8/pull/374)
 
 ## [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
 - **Responsibilities:**

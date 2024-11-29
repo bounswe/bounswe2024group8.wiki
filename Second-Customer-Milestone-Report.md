@@ -390,6 +390,18 @@ After splitting our tasks to complete the frontend application, I was assigned t
 
 
 - API Contributions:
+We used axios api to send requests to our backend server. Since our components were implemented with backend considerations, connecting them wasn't hard for us. Therefore there aren't many issues about them, I will put links to my api commits when there is no issue.
+
+| Endpoint | Issue/Commit | 
+| :-----: | :---: |
+| Get Feed | [Commit](https://github.com/bounswe/bounswe2024group8/commit/6ef944bee750ca4f36456d54a1ebc22c67102133) | 
+| Get Tournament | [#355](https://github.com/bounswe/bounswe2024group8/issues/355) | 
+| Get Tournament Entry | [#355](https://github.com/bounswe/bounswe2024group8/issues/355) | 
+| Post Create Post | [#334](https://github.com/bounswe/bounswe2024group8/issues/334) | 
+| Post Profile Picture | [Commit](https://github.com/bounswe/bounswe2024group8/commit/a0a5174c0fa3332c54bcb32c6712fb016eac93d7)| 
+| Put Change Password | [Commit](https://github.com/bounswe/bounswe2024group8/commit/504f0806a4afe956d691cddaa761ba2e1aec52a4) | 
+| Get Annotation | [#342](https://github.com/bounswe/bounswe2024group8/issues/342) | 
+| Post Annotation | [#342](https://github.com/bounswe/bounswe2024group8/issues/342) | 
 
 - Code-related significant issues:
 

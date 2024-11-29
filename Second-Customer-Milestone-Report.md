@@ -374,7 +374,7 @@ We used Axios to connect our frontend components to the corresponding backend en
   
 
 - Additional Information:
-
+I attended almost all meetings and labs. Also, I reviewed my teammates' code and work whenever needed.
    
 
 ## [Oğuz Kağnıcı](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)

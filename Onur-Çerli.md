@@ -71,6 +71,39 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 
 </details>
 
+<details>
+  <summary><i>Week 7</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Document selected W3C standart  |  1h  |  Documented the [Web Annotation Data Model](https://github.com/bounswe/bounswe2024group8/wiki/W3C-Standard:-Web-Annotation-Data-Model)  |  [#275](https://github.com/bounswe/bounswe2024group8/issues/275)  |
+
+</details>
+
+<details>
+  <summary><i>Week 8</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Initialize post creation screen  |  1.5h  |  Implemented an initial design for post creation screen  |  [#288](https://github.com/bounswe/bounswe2024group8/issues/288)  |
+
+</details>
+<details>
+  <summary><i>Week 9</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Update the post creation screen  |  4h  |  Updated the post screen to match backend endpoint  |   [#337](https://github.com/bounswe/bounswe2024group8/issues/337)  |
+|  Connect the post creation screen to backend  |  3h  |  Faced some issues regarding the http requests with Multipart/form-data content type but updated the screen and connected to the backend endpoint to create posts  |  [#338](https://github.com/bounswe/bounswe2024group8/issues/338)  |
+</details>
+
+<details>
+  <summary><i>Week 10</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Take apk build of the app  |  1h  |  Updated some packages due to compatibility issues and built the application  |  No related issue  |
+</details>
 ---
 <details>
   <summary><I>CmpE 352 Weekly Effort Reports</i></summary>

@@ -402,7 +402,7 @@ After splitting our tasks to complete the frontend application, I was assigned t
 
 ## [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
 - **Responsibilities:**
-As a member of the mobile team, I was responsible for implementing the search screen and adding the search button to the tab navigator. Additionally, I developed the Leaderboard screen and designed the Tournament boxes for the category pages.
+As a member of the mobile team, I was responsible for implementing the search screen and adding the search button to the tab navigator. Additionally, I developed the Leaderboard screen and designed the Tournament boxes for the category pages. I also contributed to the UI/UX consistency.
 
 
 - **Main Contributions:**

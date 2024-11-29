@@ -287,19 +287,54 @@ I have also conducted a research about implementation of the web annotation mode
 
 ## [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
 
-- Responsibilities:
+- Responsibilities: My focus in the second milestone continued to revolve around implementing core backend services, ensuring code, reviewing teammates issues and pull requests, and supporting the team’s documentation efforts. My responsibilities included:
 
-- Main Contributions:
+Adapting and extending the backend architecture.
+Implementing backend services such as post management and category handling.
+Writing and refining user stories to ensure that features met functional requirements.
+Contributing to unit testing to ensure the reliability of the system.
+Documenting key processes and architectural decisions.
+Summarizing customer feedback and ensuring alignment with the team's development approach.
+
+- Main Contributions: In the second milestone, I focused on implementing key backend functionalities, improving system quality through documentation and testing, and actively reviewing teammates' work. I participated in the Backend Architecture Review meeting [#271](https://github.com/bounswe/bounswe2024group8/issues/271), where we discussed the architecture and made adjustments to align with our design goals. I worked on the implementation of the category functionality across all layers [#279](https://github.com/bounswe/bounswe2024group8/issues/279) and implment the Post endpoint, which is central to our post management system [#280](https://github.com/bounswe/bounswe2024group8/issues/280). I also wrote the user story, ensuring it accurately captured the requirements and use cases for smoother development [#294](https://github.com/bounswe/bounswe2024group8/issues/294). I refined the post creation functionality, addressing key feedback to enhance the user experience [#311](https://github.com/bounswe/bounswe2024group8/issues/311). I contributed to the documentation of the Software Quality Plan, outlining our approach to meet testing standards[#328](https://github.com/bounswe/bounswe2024group8/issues/328). I wrote and implemented unit tests for the Comment and File Services, enhancing code reliability and coverage [#388](https://github.com/bounswe/bounswe2024group8/issues/388). Additionally, I summarized customer feedback and reflections, ensuring our development was aligned with user needs [#391](https://github.com/bounswe/bounswe2024group8/issues/391). I also reviewed teammates' issues and pull requests, providing feedback to ensure alignment with project goals and maintaining high code quality across the team.
+
+
 
 - API Contributions:
 
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implement Category| [#279](https://github.com/bounswe/bounswe2024group8/issues/271) | [#281](https://github.com/bounswe/bounswe2024group8/pull/281) |
+| Implement Post| [#280](https://github.com/bounswe/bounswe2024group8/issues/279) | [#282](https://github.com/bounswe/bounswe2024group8/pull/282)|
+| Refine Post Create Endpoint | [#311](https://github.com/bounswe/bounswe2024group8/issues/311) | [#310](https://github.com/bounswe/bounswe2024group8/pull/344) [#312](https://github.com/bounswe/bounswe2024group8/pull/344)|
+
+
+
 - Code-related significant issues:
 
-   
-- Management-related significant issues:
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Review Implement GCP Bucket File service PR |[#291](https://github.com/bounswe/bounswe2024group8/issues/291) | |
+| Review Unit tests for Tournament Service PR | [#390](https://github.com/bounswe/bounswe2024group8/issues/390) | [389](https://github.com/bounswe/bounswe2024group8/pull/389)|
+| Write unit tests for Comment services | [#388](https://github.com/bounswe/bounswe2024group8/issues/388) | [#386](https://github.com/bounswe/bounswe2024group8/pull/386) |
+| Write unit tests for File services | [#388](https://github.com/bounswe/bounswe2024group8/issues/388) | [#387](https://github.com/bounswe/bounswe2024group8/issues/387) | 
 
-  
+
+
+
+- Management and documentation related significant issues:
+
+| Summary | Issue |
+| :-----: | :---: |
+| Backend Architecture Review for Milestone | [#271](https://github.com/bounswe/bounswe2024group8/issues/271) |
+| Creating User Stories | [#294](https://github.com/bounswe/bounswe2024group8/issues/294) |
+| Documentation of Software Quality Plan | [#328](https://github.com/bounswe/bounswe2024group8/issues/328) |
+| Summary of Customer Feedback and Reflections | [#391](https://github.com/bounswe/bounswe2024group8/issues/391) |
+
+
 - Additional Information:
+I have also reviewed teammates issues, conttributed researches about implementation of the web annotation model standard and participated in all meetings except for one due to illness.
+
 
 
 ## [Huseyin Turker Erdem](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem)

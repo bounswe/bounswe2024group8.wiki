@@ -181,6 +181,8 @@ Our goal by the second milestone was to showcase all the essential requirements.
 
 ## 4.3 Project plan
 
+We are still utilizing GitHub Project and its roadmap functionality since it is very easy to connect them to issues opened, and we could organize them by date in the roadmap page, allowing us to see the future, past, and present progress and move accordingly. Details can be seen [here](https://github.com/orgs/bounswe/projects/68/views/3).
+
 # 5 Evaluation
 
 ## 5.1 Summary of customer feedback and reflections

@@ -143,25 +143,90 @@ After the first milestone, we were able to increase our pace significantly, whic
 
 
 - Responsibilities:
-
+I primarily worked on designing and implementing autonomous backend services, including category creation and integrity maintenance in the database, tournament scheduling with prize assignments, and GCP bucket file services. Additionally, I developed features like annotations and user-category followings, ensuring backend compliance with documentation standards.
 - Main Contributions:
+First I finalized the backend entity layer, and created an autonomous category initialization structure to streamline the live Categories we have to database layer [#274](https://github.com/bounswe/bounswe2024group8/issues/274).
+I started by designing the Annotation Web Model structure with Oğuz Kağnıcı, followed by implementing it myself [#324](https://github.com/bounswe/bounswe2024group8/issues/324), [#276](https://github.com/bounswe/bounswe2024group8/issues/276). This ensured compliance with web annotation standards and robust functionality. I then contributed to tournament service development, including scheduling, entry scoring, and prize assignments. These features were designed with scalability, failure handling and required detailed logic for autonomous operations [#310](https://github.com/bounswe/bounswe2024group8/issues/310), [#347](https://github.com/bounswe/bounswe2024group8/issues/347).Furthermore, I implemented the GCP bucket file service, addressing a critical project need [#291](https://github.com/bounswe/bounswe2024group8/issues/291) since our whole theme is showing 3d files and for profile pictures.Finally, I developed user followings and category followings features, enabling users to follow each other and specific categories with robust backend support [#321](https://github.com/bounswe/bounswe2024group8/issues/321), [#333](https://github.com/bounswe/bounswe2024group8/issues/333). To enhance developer experience, I set up Swagger for backend API documentation [#377](https://github.com/bounswe/bounswe2024group8/issues/377). Finally I wrote unit tests for TournamentService [#389](https://github.com/bounswe/bounswe2024group8/issues/389)
 
 - API Contributions:
+I have written the annotation web model endpoints and whole structure according to the documents. To implement these endpoints I have implemented these layers: Controller -> to expose the endpoint, Service -> Actual implementation of the endpoint, Repository and Model -> Needed database model and repository methods that are gonna be used in service layer. These endpoints are: add annotation, get annotations (of a post or comment) , get annotation by id.
+Here is an example request and response of get annotations:
 
+Rq: {{baseURL}}/api/v1/annotations/get?postId=1
+
+Rs: 
+
+```
+[
+    {
+        "id": "http://localhost:8080/api/v1/annotations/1",
+        "type": "Annotation",
+        "bodyValue": "This is an annotation comment.",
+        "creator": {
+            "id": "http://localhost:8080/api/v1/users/4",
+            "type": "Person",
+            "nickname": "yektaercul"
+        },
+        "created": "2024-11-29T13:21:02.092+00:00",
+        "target": {
+            "source": "http://localhost:8080/api/v1/posts/1",
+            "selector": {
+                "type": "TextPositionSelector",
+                "start": 2,
+                "end": 15
+            }
+        },
+        "@context": "http://www.w3.org/ns/anno.jsonld"
+    }
+]
+```
+Other endpoints with service, controller and repository layers I have implemented are these:
+
+in /api/v1/users:
+
+POST /follow, DELETE /unfollow, GET /followers/{userId}, GET /following/{userId}, POST /profile-picture/upload
+
+in /api/v1/tournaments:
+
+GET /leaderboard/{categoryId}, GET /category/{categoryId}
+
+in /api/v1/categories:
+GET /get/{id}, POST /follow/{id}, DELETE /unfollow/{id}
+
+To access all of the documentations of the api endpoints I have created a swagger. Here is the [link](http://34.32.44.43:8080/swagger-ui/index.html)
 
 - Code-related significant issues:
 
-
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implement Annotation Web Model	| [#324](https://github.com/bounswe/bounswe2024group8/issues/324), [#276](https://github.com/bounswe/bounswe2024group8/issues/276)	| [#326](https://github.com/bounswe/bounswe2024group8/pull/326)
+| Category Initialization Structure |	[#274](https://github.com/bounswe/bounswe2024group8/issues/274)	| [#267](https://github.com/bounswe/bounswe2024group8/pull/267)
+| Implement Tournament Service	| [#310](https://github.com/bounswe/bounswe2024group8/issues/310), [#308](https://github.com/bounswe/bounswe2024group8/issues/308)	| [#309](https://github.com/bounswe/bounswe2024group8/pull/309)
+| Implement GCP Bucket File Service	|[#291](https://github.com/bounswe/bounswe2024group8/issues/291)	|[#290](https://github.com/bounswe/bounswe2024group8/pull/290)
+| Implement User Followings	|[#321](https://github.com/bounswe/bounswe2024group8/issues/321)	| [#309](https://github.com/bounswe/bounswe2024group8/pull/309)
+|Implement Category Followings |	[#333](https://github.com/bounswe/bounswe2024group8/issues/333)	| [#336](https://github.com/bounswe/bounswe2024group8/pull/336)
+| Implement Tournament Prize Assignments	| [#347](https://github.com/bounswe/bounswe2024group8/issues/347)	| [#348](https://github.com/bounswe/bounswe2024group8/pull/348)
+|Set Up Swagger| 	[#377](https://github.com/bounswe/bounswe2024group8/issues/377)	| [#376](https://github.com/bounswe/bounswe2024group8/pull/376)
+| Refactor category service methods | | [#281](https://github.com/bounswe/bounswe2024group8/pull/281)
+| Refactor post service methods | | [#282](https://github.com/bounswe/bounswe2024group8/pull/282)
+| Refactor create post endpoint | | [#306](https://github.com/bounswe/bounswe2024group8/pull/306)
 
 - Management-related significant issues:
 
+| Summary | Issue |
+| :-----: | :---: |
+| Collaborated on Annotation Design	| [#324](https://github.com/bounswe/bounswe2024group8/issues/324)
+| Managed and finalized tournament logic|	[#310](https://github.com/bounswe/bounswe2024group8/issues/310)
+| Designed category and all db entity structures	|[#274](https://github.com/bounswe/bounswe2024group8/issues/274)
   
 
 - Pull Requests:
+Additional to those prs I have mentioned above I have created and reviewed, these are the pr's I have reviewed and directly merged:
+[#293](https://github.com/bounswe/bounswe2024group8/pull/293), [#320](https://github.com/bounswe/bounswe2024group8/pull/320), [#344](https://github.com/bounswe/bounswe2024group8/pull/344), [#346](https://github.com/bounswe/bounswe2024group8/pull/346) , [#386](https://github.com/bounswe/bounswe2024group8/pull/386). And made suggestions to refactor or fix the issues related to these prs:
+[#312](https://github.com/bounswe/bounswe2024group8/pull/312) , [#332](https://github.com/bounswe/bounswe2024group8/pull/332) . I have come accross some merges with conflicts and handled them by using github's compare interface and resolved them by hand.
 
 - Additional Information:
-
-
+I have participated in all meetings.
 
 ## [Eren Donmez](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
 

@@ -98,13 +98,22 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 
 |             Task Name            | Duration |                Result               | Issue/PR of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Initializing Annotation Logic |    2h   | Initialized interfaces and annotation capture logic. | [p277](https://github.com/bounswe/bounswe2024group8/pull/277)   |
+| Initializing the vertical menu for posts  |    1.5h    |   Initializing the vertical menu that allows users to access several functionalities |  [#278](https://github.com/bounswe/bounswe2024group8/issues/278)   |
+</details>
+
+<details>
+  <summary><i>Week 8</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue/PR of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 | Implementing Post Pages |    2h   | Initialized our post page with Ersel   | [#287](https://github.com/bounswe/bounswe2024group8/issues/287)   |
 | Implementing Feed Tabs  |    1.5h    |   Initialized feed tabs with Ersel   |  [#298](https://github.com/bounswe/bounswe2024group8/issues/298)   |
 | Fix Post UIs   |    1.5h    |   Post UIs fixed. They now function smoothly.  |  [#303](https://github.com/bounswe/bounswe2024group8/pull/303)   |
 </details>
 
 <details>
-  <summary><i>Week 8</i></summary>
+  <summary><i>Week 9</i></summary>
 
 |             Task Name            | Duration |                Result               | Issue/PR of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
@@ -113,6 +122,9 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 | Complete The Vertical Menu For Posts   |    2h    |   Publish Annotation logic completed. Challenge to post functionality completed.  |  [#341](https://github.com/bounswe/bounswe2024group8/pull/341)   |
 | Complete Annotation Logic For Post Bodies   |    3h    |   Annotations are now displayed on each post body properly.  |  [#342](https://github.com/bounswe/bounswe2024group8/pull/342)   |
 | Create the Tournament Page and Tournament Information Component   |    2h    |   Tournament page and information components created. They are properly connected to backend.  |  [#355](https://github.com/bounswe/bounswe2024group8/pull/355)   |
+| Complete the challenge post functionality  |    2h    |   Challenge post function completed and connected to backend.  |  [Commit](https://github.com/bounswe/bounswe2024group8/commit/bed378c2ba880576867931c0ca49509ef242ab18)   |
+| Connect change profile photo function to backend |    2h    |   Change profile photo function connected to backend |  [Commit](https://github.com/bounswe/bounswe2024group8/commit/a0a5174c0fa3332c54bcb32c6712fb016eac93d7)   |
+| Add achievements dialog to profile pages. |    2h    |   Completed achievements. |  [Commit](https://github.com/bounswe/bounswe2024group8/commit/742ee81b9b9741765a6923d4b00aef4e44c6e0ff)   |
 
 </details>
 

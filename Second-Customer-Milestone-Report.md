@@ -195,7 +195,37 @@ After the first milestone, we were able to increase our pace significantly, whic
 
 ## 5.3 Evaluation of tools and processes
 
+### 3.1 Swagger
 
+We used Swagger to automate API documentation and testing. It provided a clear, interactive interface for exploring and validating our RESTful endpoints, improving development efficiency and ensuring better API clarity.
+
+### 3.2 Communication Media
+
+Due to the ongoing ban on Discord in our country, we primarily used WhatsApp for text communication, making it easy to share updates and coordinate tasks quickly. For more detailed discussions, meetings, and work reviews, we turned to Google Meet, which offered a reliable platform for face-to-face collaboration. This combination of tools helped us stay connected and work together efficiently, even with the challenges we faced.
+
+### 3.3 Project Plan
+
+We used GitHub Project and its roadmap functionality since it is very easy to connect them to issues opened, and we could organize them by date in the roadmap page, allowing us to see the future, past, and present progress and move accordingly.
+
+### 3.4 Backend
+
+We used Spring Boot as it is a trusted and well-built backend framework with great built-in libraries for authorization, organization, and more.
+
+### 3.5 Database
+
+We used PostgreSQL because it integrates well with Spring Boot, offering reliability, ACID compliance, and a strong support community. Its ability to handle complex queries and indexing also made it an ideal choice for our highly relational database structure.
+
+### 3.6 Frontend
+
+We are using React JS with webpack package bundler for our frontend application. React is currently the most popular library for frontend applications. Users create and publish several UI libraries, components for React. This makes it so much easier to make applications smooth and functional.
+
+### 3.7 Mobile
+
+We are using React Native as the mobile framework, and we utilize Expo to simplify the development and build process. Both of these are widely regarded as very dependable options by the community, and it makes perfect sense for us to use this stack.
+
+### 3.8 Cloud and Deployment
+
+We used Docker containers which are deployed on Google Cloud Platform (GCP) VM instances because of ease of stable version management, CI/CD processes and quality of these tools.
 
 # 6 Individual Contributions
 ## [Yekta Ercul](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)

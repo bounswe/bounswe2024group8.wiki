@@ -344,6 +344,13 @@ We used Axios to connect our frontend components to the corresponding backend en
 
    
 - Code-related significant issues:
+| Summary | Issue | 
+| :-----: | :---: |
+|Implement Post Page|[#287](https://github.com/bounswe/bounswe2024group8/issues/287)|
+|Implement Feed Tabs|[#298](https://github.com/bounswe/bounswe2024group8/issues/298)|
+|Complete Create Post|[#364](https://github.com/bounswe/bounswe2024group8/issues/322)|
+|Connect Posts to Backend|[#364](https://github.com/bounswe/bounswe2024group8/issues/364)|
+|Connect Comments to Backend|[#365](https://github.com/bounswe/bounswe2024group8/issues/365)|
 
    
 

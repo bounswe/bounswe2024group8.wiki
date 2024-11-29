@@ -444,6 +444,117 @@ I have spent most of my time doing development and implementing core features in
 | Implement Achievements | [#343](https://github.com/bounswe/bounswe2024group8/issues/343) | [#344](https://github.com/bounswe/bounswe2024group8/pull/344)|
 | Implement Post Retrieval Endpoints | [#307](https://github.com/bounswe/bounswe2024group8/issues/307) | [#320](https://github.com/bounswe/bounswe2024group8/pull/320)|
 
+As the table suggests, I have worked on creating several endpoints regarding comments, reactions, achievements and post retrieval.
+
+in /api/v1/achievements:
+
+GET /, GET /user/{userId}
+
+in /api/v1/comments:
+
+GET /post/{postId}
+
+in /api/v1/posts:
+
+GET /, GET /new/{id}, POST /{postId}/react, POST /comment, POST /comment/{commentId}/react, GET /feed, GET /category/{categoryId}/visual, GET /category/{categoryId}/nonvisual, GET /user/{userId}, GET /user/{userId}/reacted, GET /user/{userId}/bookmarked
+
+in /api/v1/users:
+
+PUT /{userId}/change-password
+
+
+Example Request & Response
+
+Req:
+```
+{{deployedURL}}/api/v1/posts?param=figure
+```
+
+
+Resp:
+
+```
+[
+    {
+        "postId": 3,
+        "text": "here is the figureeee",
+        "user": {
+            "id": 3,
+            "email": "oguz5@gmail.com",
+            "password": "$2a$10$NRq3JBNd7brwikGzBat3veSCBP1Fx3Q/rTvScDTWX5kLwxHj4Z/.G",
+            "nickName": "oguz5",
+            "profilePictureUrl": null,
+            "role": "USER",
+            "experience": 20,
+            "enabled": true,
+            "accountNonExpired": true,
+            "accountNonLocked": true,
+            "credentialsNonExpired": true,
+            "authorities": [
+                {
+                    "authority": "USER"
+                }
+            ],
+            "username": "oguz5@gmail.com"
+        },
+        "title": "my new workkkk",
+        "likes": 1,
+        "dislikes": 0,
+        "comments": 0,
+        "categoryId": 1,
+        "isVisualPost": false,
+        "fileUrl": null,
+        "challengedPostId": null,
+        "tags": [],
+        "createdAt": "2024-11-29T18:47:02.318+00:00",
+        "reactionId": 2,
+        "reactionType": "LIKE",
+        "bookmark": false
+    },
+    {
+        "postId": 2,
+        "text": "here is the figure",
+        "user": {
+            "id": 1,
+            "email": "oguz3@gmail.com",
+            "password": "$2a$10$UMPBpNi4LuUoGAa5.JPhfuYy0aPnTKBRfyInRbf3ZZqcljjD0z2JG",
+            "nickName": "oguz3",
+            "profilePictureUrl": null,
+            "role": "USER",
+            "experience": 30,
+            "enabled": true,
+            "accountNonExpired": true,
+            "accountNonLocked": true,
+            "credentialsNonExpired": true,
+            "authorities": [
+                {
+                    "authority": "USER"
+                }
+            ],
+            "username": "oguz3@gmail.com"
+        },
+        "title": "my new work",
+        "likes": 0,
+        "dislikes": 0,
+        "comments": 0,
+        "categoryId": 1,
+        "isVisualPost": false,
+        "fileUrl": null,
+        "challengedPostId": null,
+        "tags": [],
+        "createdAt": "2024-11-24T09:26:34.181+00:00",
+        "reactionId": -1,
+        "reactionType": "NONE",
+        "bookmark": false
+    }
+]
+```
+
+
+To access all of the documentations of the api endpoints I have created a swagger. Here is the [link](http://34.32.44.43:8080/swagger-ui/index.html)
+
+
+
 
 - Code-related significant issues:
 

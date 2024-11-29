@@ -163,7 +163,7 @@ Here is the coverage result of our tests. We prioritized the most used and vital
 We wrote unit tests for these components: TournamentInfo, TournamentLeaderboard, SearchResults, Comments. 
 All tests are successfull, our components work as expected.
 
-<img width="687" alt="image" src="https://i.ibb.co/f4MKY2g/imgg.jpg">
+<img width="687" alt="image" src="https://i.ibb.co/yRht4gY/image.png">
 
 Here is the coverage result of our tests. We prioritized the most used and vital components.
 
@@ -781,18 +781,21 @@ I have also reviewed teammates issues, contributed researches about implementati
 
 
 ## [Huseyin Turker Erdem](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem)
-- Responsibilities: 
+- Responsibilities: In this milestone, my main responsibilities were creating profile and search results pages, and fixes in the deployment process. In addition, I was expected to review some commits and pull requests that are created by my teammates and preparing meeting notes and lab reports (lab PR documents).
   
-- Main Contributions:
+- Main Contributions: I created another GCP deployment structure, creating necessary network definitions and vm instances, preapring file system as buckets in GCP cloud storage, and revised docker image creation steps. I also did prepare profile page in the frontend.
 
 - API Contributions:
 
-- Code-related significant issues:
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Profile Page| [#261](https://github.com/bounswe/bounswe2024group8/issues/261) | [#374](https://github.com/bounswe/bounswe2024group8/pull/374) |
 
 
 - Management-related significant issues:
 
-
-
-- Pull Requests:  
- 
+| Summary | Issue |
+| :-----: | :---: |
+| GCP Fixes | No issue for this task |
+| Lab 6 Meeting Notes | [#289](https://github.com/bounswe/bounswe2024group8/issues/289) |
+| UI/UX consistency check | [#292](https://github.com/bounswe/bounswe2024group8/issues/292) |

@@ -28,3 +28,10 @@ You can contact me at edonmez2001@gmail.com.
 - Prepared and submitted the Lab 4 Report. ([#234](https://github.com/bounswe/bounswe2024group8/issues/234))
 - Implemented the feed page for the mobile app. ([#240](https://github.com/bounswe/bounswe2024group8/issues/240))
 - Contributed to making the initial configuration to build an apk for the mobile app. ([#248](https://github.com/bounswe/bounswe2024group8/issues/248))
+
+- Implemented a post creation screen for the mobile app ([#288](https://github.com/bounswe/bounswe2024group8/issues/288))
+- Implemented a return to login button to the register screen ([#318](https://github.com/bounswe/bounswe2024group8/issues/318))
+- Implemented the profile screen([#319](https://github.com/bounswe/bounswe2024group8/issues/319), [#372](https://github.com/bounswe/bounswe2024group8/issues/372))
+- Connected the feed page to the backend ([#351](https://github.com/bounswe/bounswe2024group8/issues/351))
+- Implemented the follow, comment, like/dislike, and 3D model file upload/download features and connected them to their respective endpoints in the backend ([#354](https://github.com/bounswe/bounswe2024group8/issues/354), [#357](https://github.com/bounswe/bounswe2024group8/issues/357), [#367](https://github.com/bounswe/bounswe2024group8/issues/367))
+- Connected the category feature to the backend ([#369](https://github.com/bounswe/bounswe2024group8/issues/369))

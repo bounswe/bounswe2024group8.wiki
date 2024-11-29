@@ -403,7 +403,7 @@ After splitting our tasks to complete the frontend application, I was assigned t
 - API Contributions:
 We used axios api to send requests to our backend server. Since our components were implemented with backend considerations, connecting them wasn't hard for us. Therefore there aren't many issues about them, I will put links to my api commits when there is no issue.
 
-| Endpoint | Issue/Commit | 
+| Endpoint | Issue/Commit/PR | 
 | :-----: | :---: |
 | Get Feed | [Commit](https://github.com/bounswe/bounswe2024group8/commit/6ef944bee750ca4f36456d54a1ebc22c67102133) | 
 | Get Tournament | [#355](https://github.com/bounswe/bounswe2024group8/issues/355) | 
@@ -413,10 +413,21 @@ We used axios api to send requests to our backend server. Since our components w
 | Put Change Password | [Commit](https://github.com/bounswe/bounswe2024group8/commit/504f0806a4afe956d691cddaa761ba2e1aec52a4) | 
 | Get Annotation | [#342](https://github.com/bounswe/bounswe2024group8/issues/342) | 
 | Post Annotation | [#342](https://github.com/bounswe/bounswe2024group8/issues/342) | 
+| Post Follow Category | [PR352](https://github.com/bounswe/bounswe2024group8/pull/352) | 
+| Delete Unfollow Category | [PR352](https://github.com/bounswe/bounswe2024group8/pull/352) |
 
 - Code-related significant issues:
 
- 
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Conditional rendering of 3D model files on feed | [#259](https://github.com/bounswe/bounswe2024group8/issues/259) | [PR265](https://github.com/bounswe/bounswe2024group8/pull/265) |
+| Search Results Page | [#260](https://github.com/bounswe/bounswe2024group8/issues/260) | [PR339](https://github.com/bounswe/bounswe2024group8/pull/339) |
+| Tournament Components | [#355](https://github.com/bounswe/bounswe2024group8/issues/355) | [PR360](https://github.com/bounswe/bounswe2024group8/pull/360) |
+| Annotation For Post Bodies | [#342](https://github.com/bounswe/bounswe2024group8/issues/342) | [PR345](https://github.com/bounswe/bounswe2024group8/pull/345) |
+| Complete The Vertical Menu For Posts | [#341](https://github.com/bounswe/bounswe2024group8/issues/341) | [PR283](https://github.com/bounswe/bounswe2024group8/pull/283) |
+| Connecting Post Creation/Challenge Post Component To Backend | [#334](https://github.com/bounswe/bounswe2024group8/issues/334) | [PR335](https://github.com/bounswe/bounswe2024group8/pull/335) |
+ | Connecting Category Follow/Unfollow To Backend | [#264](https://github.com/bounswe/bounswe2024group8/issues/264) | [PR352](https://github.com/bounswe/bounswe2024group8/pull/352) |
+
 - Management-related significant issues:
 
    

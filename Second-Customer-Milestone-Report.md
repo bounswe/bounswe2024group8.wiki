@@ -163,7 +163,7 @@ Here is the coverage result of our tests. We prioritized the most used and vital
 We wrote unit tests for these components: TournamentInfo, TournamentLeaderboard, SearchResults, Comments. 
 All tests are successfull, our components work as expected.
 
-<img width="687" alt="image" src="https://i.ibb.co/yRht4gY/image.png">
+<img width="687" alt="image" src="https://i.ibb.co/f4MKY2g/imgg.jpg">
 
 Here is the coverage result of our tests. We prioritized the most used and vital components.
 

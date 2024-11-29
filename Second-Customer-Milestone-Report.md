@@ -333,7 +333,7 @@ Summarizing customer feedback and ensuring alignment with the team's development
 
 
 - Additional Information:
-I have also reviewed teammates issues, conttributed researches about implementation of the web annotation model standard and participated in all meetings except for one due to illness.
+I have also reviewed teammates issues, contributed researches about implementation of the web annotation model standard and participated in all meetings except for one due to illness.
 
 
 

@@ -87,6 +87,21 @@ By far, the most significant changes on our work methodologies are about the com
 
 ## 5.1 Summary of customer feedback and reflections
 
+### 5.1.1 Design Improvements
+- **Current Issue**: The design of the model viewer screen and its ratio do not fully meet user expectations, and the perspective options are limited.
+- **Suggested Improvement**: 
+   - Change the closed screen of the model viewer.
+   - Adjust the ratio of the model viewer for better presentation.
+   - Add a "reset perspective" feature for users to easily return to the default view.
+
+### 5.1.2 Tournament
+- **Current Issue**: The current tournament measurement criteria may not adequately reflect the full range of participant abilities and achievements.
+- **Suggested Improvement**: Introduce different measurement criteria for tournaments to evaluate various aspects like creativity, technical skills, and user engagement.
+
+### 5.1.3 Create Post
+- **Current Issue**: Users may not always provide enough context or details when sharing their designs.
+- **Suggested Improvement**: Add design tags or a form that encourages users to provide more information about their design, fostering a more informative and engaging sharing process.
+
 ## 5.2 Evaluation of the status of project deliverables
 
 After the first milestone, we were able to increase our pace significantly, which helped introducing plenty of new features in the second milestone. Therefore, we are satisfied with our performance overall, yet there are still room for improvement in certain processes. For backend and frontend development, we have managed to implement all the features we were initially planning. On the other hand, our current mobile implementation still lacks several major features. Furthermore, since we have shifted our focus to the development for this milestone, certain documentation work became outdated and incomplete.

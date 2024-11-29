@@ -169,6 +169,8 @@ Here is the coverage result of our tests. We prioritized the most used and vital
 
 ### 3.2.3 Mobile
 
+As our mobile app still lacks several features, our tests are not ready yet.
+
 
 # 4 Planning and team process
 

@@ -79,9 +79,21 @@ To enhance the user experience, the frontend allows users to toggle annotations 
 This implementation ensures seamless annotation management, enhancing content interaction and supporting collaborative annotation workflows.
 
 ## 2.4 API Documentation
+We created a swagger to provide documentation for our API. Here is the [link](http://34.32.44.43:8080/swagger-ui/index.html) . 
+Now an example on how to use it:
+First you should login or signup with an account in this endpoint:
 
+<img width="1430" alt="image" src="https://github.com/user-attachments/assets/c448ccee-f5c3-40e3-9be5-ff13ac96142f">
 
+Here is the response:
 
+<img width="1426" alt="image" src="https://github.com/user-attachments/assets/997053f2-1eae-46a1-a905-c0a3fc524a67">
+
+Now we can get the accessToken and use it to authorize. The authorization is also configured for swagger you can use the button at the top:
+
+<img width="188" alt="image" src="https://github.com/user-attachments/assets/15ef9a4c-894f-46c2-9c65-b48505b62a91">
+
+You should put your response's accessToken here and after that you can try any endpoint like we just send request for register endpoint.
 
 
 # 3 Testing

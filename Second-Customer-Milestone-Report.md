@@ -47,6 +47,42 @@
 |[Release Version](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-2)|Completed |
 
 ## 2.2 UX Design
+### 1. User Journey
+**Onboarding Experience:**
+- Target Audience: 3D modeling enthusiasts, ranging from hobbyists to professionals.
+- Key Focus: Platform entrance and ease of use. Account creation or login.
+
+
+### 2. Domain-Specific Features
+#### 2.1 Visual Posts: 3D Model Showcase
+**3D Viewer:**
+- Interactive, browser-compatible viewer with intuitive zoom and rotate gestures.
+- Supports industry-standard formats like .obj, .stl, and .fbx.
+
+
+#### 2.2 Tournaments and Challenges
+**Leaderboard UI:**
+- Clear and simple design, with links to posts and users from tournament.
+
+
+#### 2.3 Semantic Search
+- Semantic search delivers relevant items in a clear and easily understandable format.
+
+### 3. Engagement & Interaction Design
+#### 3.1 Social Interactions
+**Post Engagement:**
+- Like, dislike, and bookmark buttons are visually distinct but cohesive with the platform's aesthetic.
+
+**Annotations:**
+- Highlighted text annotations with W3C compliance.
+
+#### 3.2 User Profiles
+- Display Tournament points prominently to inspire participation.
+- Showcase followers, achievements, and recent posts in a visually appealing manner.
+
+
+### 4. Cross-Platform UX Consistency
+- Harmonizing mobile and web designs to improve the user experience.
 
 ## 2.3 W3C Standard
 

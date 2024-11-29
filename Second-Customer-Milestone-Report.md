@@ -370,7 +370,7 @@ I have also conducted a research about implementation of the web annotation mode
 After the first customer milestone, I participated in the documentation of our selected W3C standard ([#275](https://github.com/bounswe/bounswe2024group8/issues/275)). Also, I implemented an initial post creation screen with Eren ([#288](https://github.com/bounswe/bounswe2024group8/issues/288)). Later, I updated the post creation screen design to comply with backend endpoint([#337](https://github.com/bounswe/bounswe2024group8/issues/337)) and made the backend integration as well([#338](https://github.com/bounswe/bounswe2024group8/issues/338)). Additionally, I have tested the application and reviewed the feature implementations, pull requests and issues of the mobile team. Lastly, I have taken the apk build of the application.
 
 - API Contributions:
- | Summary | Issue | PR |
+  | Summary | Issue | PR |
   | :-----: | :---: | :-: |
   | Backend Integration For Post Creation Screen | [#338](https://github.com/bounswe/bounswe2024group8/issues/338) | [#340](https://github.com/bounswe/bounswe2024group8/pull/340) |
 

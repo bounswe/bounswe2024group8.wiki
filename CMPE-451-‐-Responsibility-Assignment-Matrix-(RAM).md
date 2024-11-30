@@ -13,7 +13,7 @@ Legend:
 |Meeting#3|    🟢    |    🟢    |     🟢     |    🟢    | 🟡    |    🟢     |    🟢      |    🟢      |    ⬜     |
 |Meeting#4|    🟢    |    🟢    |     🟢     |    🟢    | 🟢    |    🟢     |    🟢      |    ⬜      |    🟡      |
 |Meeting#5|    🟢    |    ⬜    |     🟢     |    🟢    | 🟢    |    🟢      |    🟢      |    🟢      |    🟢      |
-|Meeting#6|    🟢    |    🟢    |     ⬜     |    ⬜    | 🟢    |    ⬜      |    🟢     |    🟢      |    🟢      |
+|Meeting#6|    🟢    |    🟢    |     ⬜     |    🟢    | 🟢    |    ⬜      |    🟢     |    🟢      |    🟢      |
 |TASKS|       |        |         |        |    |         |        |         |         |
 |Archiving Legacy Documentation|    ⬜    |     ⬜      |     ⬜     |    🟡    |   ⬜  |    ⬜      |    🔴       |    ⬜      |    ⬜       | 
 |Specify Requirements Page For The Project|    ⬜    |    ⬜    |     ⬜     |    ⬜    | 🟡    |   ⬜     |    🟡     |    ⬜      |    🔴      |
@@ -46,27 +46,27 @@ Legend:
 |Deploying BE and FE to Cloud|    ⬜    |     🔴      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    ⬜       |
 |Creating Customer Milestone 1 Report|    ⬜    |     🔵    |     ⬜     |    🟡    | 🟡     |    🟡     |    🟡      |    ⬜      |    🟡      |
 |FE - Dynamic Rendering of 3D Models|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Dynamic Rendering of 3D Models|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
+|MB - Dynamic Rendering of 3D Models|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
 |FE - Profile Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Profile Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Profile Pages|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - User Profile Endpoints|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    🟡       |
 |FE - W3C Standard Implementation|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔵       |    ⬜      |    🔴       |
 |FE - Implement Categories|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Categories|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
+|MB - Implement Categories|    🟡    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
 |BE - Implement Categories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡    |    ⬜      |    🟡       |    ⬜      |    🔴       |
 |FE - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴       |    ⬜      |    ⬜       |
 |FE - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴       |    ⬜      |    🔵       |
 |FE - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Post Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    🟡       |    ⬜      |    🟡       |
 |FE - Create Post|    ⬜    |     ⬜      |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |     🔴       |    ⬜       |
+|MB - Create Post|    ⬜    |     ⬜      |     ⬜     |    🟡    | ⬜    |    ⬜      |    ⬜       |     🔴       |    ⬜       |
 |BE - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
 |Implement GCP Bucket File Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔵    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Post Search|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -76,10 +76,10 @@ Legend:
 |MB - Implement Tournaments|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Tournaments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔵       |    ⬜      |    🔴       |
 |FE - Implement User and Category Follow|    ⬜    |     ⬜      |     🟡     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement User and Category Follow|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔵       |    ⬜      |    🔴       |
 |FE - UI and UX consistency|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - UI and UX consistency|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - UI and UX consistency|    🔴    |     ⬜      |     ⬜     |    🟡    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Implement Achievements|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Achievements|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Achievements|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴       |    ⬜      |    ⬜       |

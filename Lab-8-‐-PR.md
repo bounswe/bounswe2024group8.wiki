@@ -57,7 +57,35 @@ As an example, when a user joins the tournament and receives the highest interac
 
 ## API and Documentation
 
+- [x] AD1 - Swagger Implementation for backend REST API:
+We have configured the swagger OpenAPI in our backend. Configured endpoints that requires Multimedia upload separately. Added configuration to easily authorize a user after login. (https://github.com/bounswe/bounswe2024group8/issues/377) (https://github.com/bounswe/bounswe2024group8/pull/376)
+
+- [ ] AD2 - Customize and elaborate endpoint examples and descriptions with swagger configurations for documentation:
+  All primary endpoints should have descriptions and correct possible return http statuses. (https://github.com/bounswe/bounswe2024group8/issues/401)
+
+- [ ] AD3 - User Search Endpoint Implementation:
+Users can search other users by username using the search bar. Should return similar usernames according to given query string. (https://github.com/bounswe/bounswe2024group8/issues/404)
+
+
 ### Acceptance Criteria & Examples
+
+AD1:
+
+- Should be available in live environment.
+- Should be compatible with Multimedia required endpoints.
+- Should be configured to easily authorize.
+
+
+AD2:
+
+- Primary endpoints should include a description in swagger page.
+- Primary endpoints should show correct possible http response statuses with example bodies.
+
+AD3:
+
+- Should return users with username similar to given query string.
+- Should match with case insensitive approach.
+
 
 ## Standards
 

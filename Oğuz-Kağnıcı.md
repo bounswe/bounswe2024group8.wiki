@@ -147,6 +147,21 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 </details>
 
 
+<details>
+  <summary><i>Week 10</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Implement user search and get user response endpoints  |    1.5h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/414)  | [#404](https://github.com/bounswe/bounswe2024group8/issues/404)|
+
+
+
+
+
+
+
+</details>
+
 
 
 

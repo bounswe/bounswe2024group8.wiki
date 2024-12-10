@@ -41,5 +41,5 @@ For the final presentation, we are planning to mention our improvements in addit
 
 ### 2.1 Presentation Outline
 
-Our presentation outline for the final customer meeting can be found [here]
+Our presentation outline for the final customer meeting can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Customer-Milestone-3-Presentation-Outline)
 

@@ -28,7 +28,7 @@
 
 
 ## 📝Meeting Notes
-- [Meeting Notes 10 - Dec 10](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-10-%E2%80%90-Dec-10)
+- [Meeting Notes 10 - Dec 10](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-%E2%80%90-Dec-10)
 - [Meeting Notes 9 - Dec 3](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-9-%E2%80%90-Dec-3)
 - [Meeting Notes 8 - Nov 17](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-8-%E2%80%90-Nov-19)
 - [Meeting Notes 7 - Nov 12](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-7-%E2%80%90-Nov-12)

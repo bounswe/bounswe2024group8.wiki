@@ -20,6 +20,7 @@ For further details regarding the project and our development process, you can u
 - [Lab 2 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-2-Report)
 - [Lab 3 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-3-Report)
 - [Lab 4 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-Report-4)
+- [Lab 9 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-9-Report)
 
 
 ## 📝Meeting Notes

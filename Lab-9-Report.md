@@ -1,5 +1,5 @@
 
-Meeting Notes of Lab 9 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-%E2%80%90-Oct-15).
+Meeting Notes of Lab 9 can be found [here](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-%E2%80%90-Dec-10).
 
 ## Table of Contents
 

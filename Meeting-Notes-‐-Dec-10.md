@@ -20,17 +20,15 @@
 - [ ] Tuluyhan Sözen
 
 ## Agenda
-- Lab 8 PR creation
-- 
-- 
-- 
-- 
-- 
-- 
+- Determining Improvements based on previous feedback
+- Assigning Teams Necessary Improvements
+- Mobile and Frontend Compability
+
 
 ## Discussion
-- .
-
+- Discussed how each improvement will be implemented
+- Discussed time amd date of improvements
+- Discussed Mobile and Frontend Compability
 
 
 ## Action Items

@@ -111,6 +111,7 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |             Task Name            | Duration |                Result               | Issue of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |  Update the app to increase similarity with frontend  |  30m  |  Updated the default post type selection as Gallery for visited categories and renamed Designs menu as Gallery |  [#422](https://github.com/bounswe/bounswe2024group8/issues/422)  |
+|  Fix like and dislike buttons for posts and comments in mobile app  |  2.5h  |  Updated icons for like and dislike buttons. Updated the event handlers for them to fix the bugs related. |  [#424](https://github.com/bounswe/bounswe2024group8/issues/424)  |
 </details>
 ---
 <details>

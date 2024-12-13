@@ -104,6 +104,14 @@ If you would like to get in touch with me, you can reach me at onur.cerli@gmail.
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 |  Take apk build of the app  |  1h  |  Updated some packages due to compatibility issues and built the application  |  No related issue  |
 </details>
+
+<details>
+  <summary><i>Week 12</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|  Update the app to increase similarity with frontend  |  30m  |  Updated the default post type selection as Gallery for visited categories and renamed Designs menu as Gallery |  [#422](https://github.com/bounswe/bounswe2024group8/issues/422)  |
+</details>
 ---
 <details>
   <summary><I>CmpE 352 Weekly Effort Reports</i></summary>

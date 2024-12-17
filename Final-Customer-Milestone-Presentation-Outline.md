@@ -1,0 +1,12 @@
+- Create a new post with a form (Join a tournament) -> Search that genre and view another post with form 
+- See that the found post is found because of semantic search and from tags.
+- Back to search screen, see that there is now users tab. And see two users: One of them is already followed, other is not.
+- Follow the unfollowed user, go to his profile and see his posts.
+- Go to a category from his posts, see that view model button and cover image is gone and there are now pages.
+- See a challenging post
+- Go to challenged post and see its tags and annotations.
+- Click on one of the tags and do a tag search
+- After wandering there, get bored, go to your profile and try to update your latest post (in tournament). Since you cannot update it, go to another post and update its text.
+- Then you still dont like it and delete it
+- Later that day, open the app from mobile and check the category to see the tournament status. See the winning post and its annotations
+- Go to the profile of the winning post, see its latest achievements

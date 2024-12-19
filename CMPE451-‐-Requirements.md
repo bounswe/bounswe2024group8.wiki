@@ -30,10 +30,8 @@
     * 1.1.2.1 Users shall be able to:
         * 1.1.2.1.1 Update their password.
         * 1.1.2.1.2 Log out of their account.
-        * 1.1.2.1.3 Change their username once a month.
-        * 1.1.2.1.4 Change their profile picture.
-        * 1.1.2.1.5 Delete their account.
-        * 1.1.2.1.6 Follow other users.
+        * 1.1.2.1.3 Change their profile picture.
+        * 1.1.2.1.4 Follow other users.
 
 
     * 1.1.2.2 Users shall not be able to:

@@ -1,0 +1,368 @@
+## Table of Contents
+* [1 Executive Summary](#1-executive-summary)
+    * [1.1 Summary of Project Status](#11-summary-of-project-status)
+    * [1.2 Status of Deliverables](#12-status-of-deliverables)
+    * [1.3 Changes since last milestone](#13-changes-since-last-milestone)
+    * [1.4 Final Milestone Demo Reflections](#14-final-milestone-demo-reflections)
+    * [1.5 What Could Have Been Done Differently](#15-what-could-have-been-done-differently)
+
+* [2 Progress Based On Teamwork](#2-progress-based-on-teamwork)
+    * [2.1 Work performed by each member](#21-work-performed-by-each-member)
+    * [2.2 Status of Requirements](#22-status-of-requirements)
+    * [2.3 API Endpoints](#23-api-endpoints)
+        * [2.3.1 API Documentation](#231-api-documentation)
+        * [2.3.2 Link to the API](#232-link-to-the-api)
+        * [2.3.3 Example API Calls](#233-example-api-calls)
+    * [2.4 User Interface and Experience](#24-user-interface-and-experience)
+        * [2.4.1 Link to UI designs](#241-link-to-ui-designs)
+        * [2.4.2 Screenshots of interfaces](#242-screenshots-of-interfaces)   
+* [3 Standard](#3-standard)
+
+
+* [4 Scenarios](#4-scenario)
+
+
+
+* [5 Individual Contributions](#5-individual-contributions)
+
+
+
+# 1 Executive Summary
+
+## 1.1 Summary of Project Status
+
+As of the final milestone, we were able to successfully implement and test all the planned features in backend and frontend with mobile still lacking several minor ones. Overall, we are satisfied with the number and the diversity of our features and ideas. We also think that we have managed to process the feedbacks we have received into valuable outcomes, especially after the second milestone. As a result, our efforts culminated in a functional app, which we believe serves well to its' target audience.
+
+
+## 1.2 Status of Deliverables
+
+| Deliverable | Status |
+|-|-|
+|[Project Repository](https://github.com/bounswe/bounswe2024group8)|Completed & Maintained|
+|[Issues](https://github.com/bounswe/bounswe2024group8/issues)|Completed & Maintained|
+|[Weekly Meeting and Lab Notes](https://github.com/bounswe/bounswe2024group8/wiki)|Completed|
+|[RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))|Completed|
+|[Third Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Third-Customer-Milestone-Report)|Completed|
+|[Deployed Backend](http://34.32.78.191:8080/swagger-ui/index.html)|Completed|
+|[Deployed Frontend](http://34.32.78.191:3000/login)|Completed|
+|[Mobile Apk](https://github.com/bounswe/bounswe2024group8/releases/download/customer-milestone-3/3design.apk)|Completed |
+|[Release Version](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-3)|Completed |
+|[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|TODO edit wrt latest feature set|   
+|[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|TODO add missing ones|
+|[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|TODO write from scratch|    
+|[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|TODO change wrt feedback|    
+|[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|TODO change wrt feedback|    
+|[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|TODO change wrt feedback|    
+
+## 1.3 Changes since last milestone
+
+As far as our development process is concerned, we have taken several decisions after the last milestone. Organizing more meetings between Frontend and Mobile teams was the most significant change we have applied. With this change, we aimed to maintain the design consistency across these two platforms. Furthermore, since Frontend team was ahead of the Mobile team in terms of number of implemented features, they guided Mobile team on the details of the implementation. Another approach we have changed was the task prioritization. Especially for the Backend team, we have thoroughly discussed which features to rule out and which ones to implement based on the feedback from the second customer milestone. As a result of these changes, we were able to bring new features in a more complete state and also further improve the existing ones.
+
+## 1.4 Final Milestone Demo Reflections
+
+TODO Tuluyhan
+
+## 1.5 What could have been done differently
+
+Going back to the start, we could have done several things differently. First of all, some of the key features that we have implemented have been planned during the semester, which loaded a weight onto Frontend and Mobile teams. Instead of this, we could have planned our app in a more detailed manner so that teams can individually distribute the workload better. Furthermore, although Backend team was able to implement all the planned functionalities, they were late at structuring api input and outputs, which became a bottleneck in development phase, as Frontend and Mobile teams could not start developing their corresponding components and they wasted time while trying to run the backend on their local computers. Finally, we were late at communicating Frontend and Mobile teams, which caused several design decisions to differ across these platforms.
+
+
+# 2 Progress Based On Teamwork
+
+## 2.1 Work performed by each member
+
+TODO Ram olabilir mi?
+
+## 2.2 Status of Requirements
+
+Our [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) are fully completed.
+
+## 2.3 API Endpoints
+
+TODO
+
+### 2.3.1 API Documentation
+
+We are using Swagger UI for API documentation purposes. It can be accessed [here](http://34.32.44.43:8080/swagger-ui/index.html).
+
+### 2.3.2 Link to the API
+
+Same with the documentation link, our API can be tested [here](http://34.32.44.43:8080/swagger-ui/index.html).
+
+### 2.3.3 Example API Calls
+
+TODO
+
+## 2.4 User Interface and Experience
+
+### 2.4.1 Link to UI designs
+
+TODO
+
+### 2.4.2 Screenshot of interfaces
+
+TODO
+
+# 3 Standard
+
+TODO
+
+# 4 Scenarios
+
+TODO
+
+
+# 5 Individual Contributions
+## [Yekta Ercul, Group8-Backend](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+
+- Additional Information:
+
+
+## [Eren Donmez, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+
+- Additional Information:
+
+## [Ersel Çanakçılı, Group8-Frontend](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
+
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+- Additional Information:
+
+## [Oğuz Kağnıcı, Group8-Backend](https://github.com/bounswe/bounswe2024group8/wiki/Oğuz-Kağnıcı)
+
+
+- Responsibilities:
+I was mainly working on improving and finalizing existing features and making small additions based on the feedback from the second customer milestone. I have also tracked the progress of Frontend and Mobile teams.
+
+- Main Contributions:
+I have spent most of my time deciding which improvements we need to make for the final milestone. Initially, I have conducted a research on design specification of 3D models, as it was one of the features that were requested after the second milestone. [#429](https://github.com/bounswe/bounswe2024group8/issues/429) Then, based on the current situations of Backend, Frontend and Mobile; I have created a list that includes the remaining work for each team and I have written it to the [Lab 9 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-9-Report). [#420](https://github.com/bounswe/bounswe2024group8/issues/420) For the implementation part, I have started by integrating post tags into the semantic search flow. [#415](https://github.com/bounswe/bounswe2024group8/issues/415) Additionally, I have designed a new endpoint, which allows users to search posts just by tags. [#446](https://github.com/bounswe/bounswe2024group8/pull/446) Next, I have designed several other achievements to enhance user experience. [#417](https://github.com/bounswe/bounswe2024group8/issues/417) Concluding the implementation phase, I have implemented user search feature, which allows users to find other users with the search bar. [#404](https://github.com/bounswe/bounswe2024group8/issues/404) I have also implemented post update and delete features. [#419](https://github.com/bounswe/bounswe2024group8/issues/419) Following that, I have written several unit tests mainly for the Wikidata service and several other services. [#443](https://github.com/bounswe/bounswe2024group8/issues/443) Next, I have prepared the outline for our presentation. [#444](https://github.com/bounswe/bounswe2024group8/issues/444) Finally, I have written Executive Summary and Status of Requirements sections in this report. [#442](https://github.com/bounswe/bounswe2024group8/issues/442)
+
+
+- Code-related significant issues:
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Add tags for semantic search | [#415](https://github.com/bounswe/bounswe2024group8/issues/415) | [#416](https://github.com/bounswe/bounswe2024group8/pull/416)|
+| Implement search posts by tags | [#445](https://github.com/bounswe/bounswe2024group8/issues/445) | [#446](https://github.com/bounswe/bounswe2024group8/pull/446)|
+| Create new achievements |[#417](https://github.com/bounswe/bounswe2024group8/issues/417) | [#418](https://github.com/bounswe/bounswe2024group8/pull/418)|
+| Implement User Search | [#404](https://github.com/bounswe/bounswe2024group8/issues/404) |[#414](https://github.com/bounswe/bounswe2024group8/pull/414) |
+| Implement Post Update&Delete | [#419](https://github.com/bounswe/bounswe2024group8/issues/419) |[#441](https://github.com/bounswe/bounswe2024group8/pull/441) |
+| Write Unit Tests | [#443](https://github.com/bounswe/bounswe2024group8/issues/443) | |
+| Review Swagger Descriptions PR | |[#433](https://github.com/bounswe/bounswe2024group8/pull/433) |
+| Review Integration test PR | |[#447](https://github.com/bounswe/bounswe2024group8/pull/447) |
+
+
+
+ 
+- Management-related significant issues:
+| Summary | Issue |
+| :-----: | :---: |
+| Design Specification Research For Post Forms | [#429](https://github.com/bounswe/bounswe2024group8/issues/429) |
+| Creating&Maintaining branches for Lab 9 and Writing the Report | [#420](https://github.com/bounswe/bounswe2024group8/issues/420) |
+| Preparing scenarios for customer milestone 3 presentation | [#444](https://github.com/bounswe/bounswe2024group8/issues/444) |
+| Writing the report for customer milestone 3 | [#442](https://github.com/bounswe/bounswe2024group8/issues/442) |
+
+  
+
+- Pull Requests:
+As mentioned above, I have reviewed  pull requests regarding swagger documentations and integrations tests [#443](https://github.com/bounswe/bounswe2024group8/pull/443), [#447](https://github.com/bounswe/bounswe2024group8/pull/447) Then, I have implemented semantic search tag integration, search with tags, search users, delete&update posts, new achievements and created a pull requests. [#416](https://github.com/bounswe/bounswe2024group8/pull/416), [#446](https://github.com/bounswe/bounswe2024group8/pull/446), [#418](https://github.com/bounswe/bounswe2024group8/pull/418), [#414](https://github.com/bounswe/bounswe2024group8/pull/414), [#441](https://github.com/bounswe/bounswe2024group8/pull/441).
+
+- Unit Tests:
+During the time between second and third customer milestones, I have written unit tests for [WikidataService](https://github.com/bounswe/bounswe2024group8/blob/main/3Design/backend/threedesign/src/test/java/boun/group8/threedesign/service/WikidataServiceTest.java) and [PostService](https://github.com/bounswe/bounswe2024group8/blob/main/3Design/backend/threedesign/src/test/java/boun/group8/threedesign/service/PostServiceTest.java). For WikidataService, my test were overall checking whether the retrieved sibling and parent instances were accurate. For PostService, I have focused more on post deletion and tried to cover edge cases, such as preventing deletion of not owned posts. Further details can be found [here](https://github.com/bounswe/bounswe2024group8/issues/443).
+
+
+- Additional Information:
+I have tracked the progress and design consistencies of Frontend and Mobile. I also participated in all meetings.
+
+## [Onur Çerli, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+
+- Additional Information:
+
+## [Deniz Ulaş Poyraz, Group8-Frontend](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
+
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+
+- Additional Information:
+
+## [Ali Alperen Sönmez, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+- Additional Information:
+
+## [Mehmet Tuluyhan Sözen, Group8-Backend](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
+
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+- Additional Information:
+
+## [Huseyin Turker Erdem, Group8-Frontend/Devops](https://github.com/bounswe/bounswe2024group8/wiki/Huseyin-Turker-Erdem)
+
+
+- Responsibilities:
+
+- Main Contributions:
+
+
+- Code-related significant issues:
+
+
+
+
+ 
+- Management-related significant issues:
+
+
+  
+
+- Pull Requests:
+
+- Unit Tests:
+
+
+- Additional Information:

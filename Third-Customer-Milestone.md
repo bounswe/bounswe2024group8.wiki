@@ -2,9 +2,10 @@
 * [1 Executive Summary](#1-executive-summary)
     * [1.1 Summary of Project Status](#11-summary-of-project-status)
     * [1.2 Status of Deliverables](#12-status-of-deliverables)
-    * [1.3 Changes since last milestone](#13-changes-since-last-milestone)
-    * [1.4 Final Milestone Demo Reflections](#14-final-milestone-demo-reflections)
-    * [1.5 What Could Have Been Done Differently](#15-what-could-have-been-done-differently)
+    * [1.3 Final Release Notes](#13-final-release-notes)
+    * [1.4 Changes since last milestone](#14-changes-since-last-milestone)
+    * [1.5 Final Milestone Demo Reflections](#15-final-milestone-demo-reflections)
+    * [1.6 What Could Have Been Done Differently](#16-what-could-have-been-done-differently)
 
 * [2 Progress Based On Teamwork](#2-progress-based-on-teamwork)
     * [2.1 Work performed by each member](#21-work-performed-by-each-member)
@@ -52,17 +53,21 @@ As of the final milestone, we were able to successfully implement and test all t
 |[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|TODO write from scratch|    
 |[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|TODO change wrt feedback|    
 |[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|TODO change wrt feedback|    
-|[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|TODO change wrt feedback|    
+|[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|TODO change wrt feedback| 
 
-## 1.3 Changes since last milestone
+## 1.3 Final Release Notes
+
+Our final release notes can be found under our latest release, [here](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-3).   
+
+## 1.4 Changes since last milestone
 
 As far as our development process is concerned, we have taken several decisions after the last milestone. Organizing more meetings between Frontend and Mobile teams was the most significant change we have applied. With this change, we aimed to maintain the design consistency across these two platforms. Furthermore, since Frontend team was ahead of the Mobile team in terms of number of implemented features, they guided Mobile team on the details of the implementation. Another approach we have changed was the task prioritization. Especially for the Backend team, we have thoroughly discussed which features to rule out and which ones to implement based on the feedback from the second customer milestone. As a result of these changes, we were able to bring new features in a more complete state and also further improve the existing ones.
 
-## 1.4 Final Milestone Demo Reflections
+## 1.5 Final Milestone Demo Reflections
 
 TODO Tuluyhan
 
-## 1.5 What could have been done differently
+## 1.6 What could have been done differently
 
 Going back to the start, we could have done several things differently. First of all, some of the key features that we have implemented have been planned during the semester, which loaded a weight onto Frontend and Mobile teams. Instead of this, we could have planned our app in a more detailed manner so that teams can individually distribute the workload better. Furthermore, although Backend team was able to implement all the planned functionalities, they were late at structuring api input and outputs, which became a bottleneck in development phase, as Frontend and Mobile teams could not start developing their corresponding components and they wasted time while trying to run the backend on their local computers. Finally, we were late at communicating Frontend and Mobile teams, which caused several design decisions to differ across these platforms.
 

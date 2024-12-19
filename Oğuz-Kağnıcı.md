@@ -162,6 +162,39 @@ If you would like to get in touch with me, you can reach me at oguzkagnici2002@g
 
 </details>
 
+<details>
+  <summary><i>Week 11</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Write Lab 9 Report |    1h    |           Created [Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-9-Report)  | [#420](https://github.com/bounswe/bounswe2024group8/issues/420)|
+|   Create new achievements |    1h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/418)  | [#417](https://github.com/bounswe/bounswe2024group8/issues/417)|
+|   Include tags in post search |    1.5h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/416)  | [#415](https://github.com/bounswe/bounswe2024group8/issues/415)|
+
+
+
+
+
+
+</details>
+
+<details>
+  <summary><i>Week 12</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+|   Post Search With Tags |    2h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/446)  | [#445](https://github.com/bounswe/bounswe2024group8/issues/445)|
+|   Delete/Edit Posts |    3h    |           Created [PR](https://github.com/bounswe/bounswe2024group8/pull/441)  | [#419](https://github.com/bounswe/bounswe2024group8/issues/419)|
+|   Writing Unit Tests for Post and Wikidata services |    2h    | | [#443](https://github.com/bounswe/bounswe2024group8/issues/443)|
+|   Writing presentation outline for final customer milestone |    2h    | Written [outline](https://github.com/bounswe/bounswe2024group8/wiki/Final-Customer-Milestone-Presentation-Outline) | [#444](https://github.com/bounswe/bounswe2024group8/issues/444)|
+
+
+
+
+
+
+</details>
+
 
 
 

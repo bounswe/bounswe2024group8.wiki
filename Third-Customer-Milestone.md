@@ -453,6 +453,7 @@ Since we saw all the code together, we knew there weren't any conflicts/ bugs wh
  I approved these pull requests: [PR428](https://github.com/bounswe/bounswe2024group8/pull/428), [PR432](https://github.com/bounswe/bounswe2024group8/pull/432), [PR448](https://github.com/bounswe/bounswe2024group8/pull/448)    \
 I created these pull requests: [PR437](https://github.com/bounswe/bounswe2024group8/pull/437), [PR435](https://github.com/bounswe/bounswe2024group8/pull/435) 
 
+Unit Tests: We created several unit tests for milestone 2. Since we only improved the app and we didn't create any significent components, we didn't create any unit tests for this milestone. This is because the app was already almost finished in milestone 2.
 
 ## [Ali Alperen Sönmez, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
 

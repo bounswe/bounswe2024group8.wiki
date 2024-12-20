@@ -51,7 +51,7 @@ Legend:
 |MB - Profile Pages|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - User Profile Endpoints|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🟡       |    ⬜      |    🟡       |
 |FE - W3C Standard Implementation|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |     🔵     |    ⬜       |
 |BE - W3C Standard Implementation|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔵       |    ⬜      |    🔴       |
 |FE - Implement Categories|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Categories|    🟡    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
@@ -60,7 +60,7 @@ Legend:
 |MB - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Comments|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴       |    ⬜      |    ⬜       |
 |FE - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
+|MB - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🟡      |    ⬜       |
 |BE - Implement Reactions|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴       |    ⬜      |    🔵       |
 |FE - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Post Pages|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
@@ -70,7 +70,7 @@ Legend:
 |BE - Create Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    🟡       |
 |Implement GCP Bucket File Service|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔵    |    ⬜      |    ⬜       |    ⬜      |    🔴       |
 |FE - Implement Post Search|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Implement Post Search|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - Implement Post Search|    🟡    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |
 |BE - Implement Post Search|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    🔴       |    ⬜      |    🔵       |
 |FE - Implement Tournaments|    ⬜    |     ⬜      |     🔴     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Implement Tournaments|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜    |    ⬜      |    ⬜       |    🔵      |    ⬜       |

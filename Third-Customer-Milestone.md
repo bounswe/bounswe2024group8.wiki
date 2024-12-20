@@ -1,3 +1,4 @@
+
 ## Table of Contents
 * [1 Executive Summary](#1-executive-summary)
     * [1.1 Summary of Project Status](#11-summary-of-project-status)
@@ -219,27 +220,29 @@ I have spent most of my time deciding which improvements we need to make for the
 
 
 - Code-related significant issues:
-| Summary | Issue | PR |
+
+| Summary | Issue | PR |
 | :-----: | :---: | :-: |
-| Add tags for semantic search | [#415](https://github.com/bounswe/bounswe2024group8/issues/415) | [#416](https://github.com/bounswe/bounswe2024group8/pull/416)|
-| Implement search posts by tags | [#445](https://github.com/bounswe/bounswe2024group8/issues/445) | [#446](https://github.com/bounswe/bounswe2024group8/pull/446)|
-| Create new achievements |[#417](https://github.com/bounswe/bounswe2024group8/issues/417) | [#418](https://github.com/bounswe/bounswe2024group8/pull/418)|
-| Implement User Search | [#404](https://github.com/bounswe/bounswe2024group8/issues/404) |[#414](https://github.com/bounswe/bounswe2024group8/pull/414) |
-| Implement Post Update&Delete | [#419](https://github.com/bounswe/bounswe2024group8/issues/419) |[#441](https://github.com/bounswe/bounswe2024group8/pull/441) |
-| Write Unit Tests | [#443](https://github.com/bounswe/bounswe2024group8/issues/443) | |
-| Review Swagger Descriptions PR | |[#433](https://github.com/bounswe/bounswe2024group8/pull/433) |
-| Review Integration test PR | |[#447](https://github.com/bounswe/bounswe2024group8/pull/447) |
+| Add tags for semantic search | [#415](https://github.com/bounswe/bounswe2024group8/issues/415) | [#416](https://github.com/bounswe/bounswe2024group8/pull/416)|
+| Implement search posts by tags | [#445](https://github.com/bounswe/bounswe2024group8/issues/445) | [#446](https://github.com/bounswe/bounswe2024group8/pull/446)|
+| Create new achievements |[#417](https://github.com/bounswe/bounswe2024group8/issues/417) | [#418](https://github.com/bounswe/bounswe2024group8/pull/418)|
+| Implement User Search | [#404](https://github.com/bounswe/bounswe2024group8/issues/404) |[#414](https://github.com/bounswe/bounswe2024group8/pull/414) |
+| Implement Post Update&Delete | [#419](https://github.com/bounswe/bounswe2024group8/issues/419) |[#441](https://github.com/bounswe/bounswe2024group8/pull/441) |
+| Write Unit Tests | [#443](https://github.com/bounswe/bounswe2024group8/issues/443) | |
+| Review Swagger Descriptions PR | |[#433](https://github.com/bounswe/bounswe2024group8/pull/433) |
+| Review Integration test PR | |[#447](https://github.com/bounswe/bounswe2024group8/pull/447) |
 
 
 
  
 - Management-related significant issues:
-| Summary | Issue |
+
+| Summary | Issue |
 | :-----: | :---: |
-| Design Specification Research For Post Forms | [#429](https://github.com/bounswe/bounswe2024group8/issues/429) |
-| Creating&Maintaining branches for Lab 9 and Writing the Report | [#420](https://github.com/bounswe/bounswe2024group8/issues/420) |
-| Preparing scenarios for customer milestone 3 presentation | [#444](https://github.com/bounswe/bounswe2024group8/issues/444) |
-| Writing the report for customer milestone 3 | [#442](https://github.com/bounswe/bounswe2024group8/issues/442) |
+| Design Specification Research For Post Forms | [#429](https://github.com/bounswe/bounswe2024group8/issues/429) |
+| Creating&Maintaining branches for Lab 9 and Writing the Report | [#420](https://github.com/bounswe/bounswe2024group8/issues/420) |
+| Preparing scenarios for customer milestone 3 presentation | [#444](https://github.com/bounswe/bounswe2024group8/issues/444) |
+| Writing the report for customer milestone 3 | [#442](https://github.com/bounswe/bounswe2024group8/issues/442) |
 
   
 

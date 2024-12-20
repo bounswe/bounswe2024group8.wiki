@@ -35,3 +35,5 @@ You can contact me at edonmez2001@gmail.com.
 - Connected the feed page to the backend ([#351](https://github.com/bounswe/bounswe2024group8/issues/351))
 - Implemented the follow, comment, like/dislike, and 3D model file upload/download features and connected them to their respective endpoints in the backend ([#354](https://github.com/bounswe/bounswe2024group8/issues/354), [#357](https://github.com/bounswe/bounswe2024group8/issues/357), [#367](https://github.com/bounswe/bounswe2024group8/issues/367))
 - Connected the category feature to the backend ([#369](https://github.com/bounswe/bounswe2024group8/issues/369))
+- Implemented annotations for the mobile app ([#410](https://github.com/bounswe/bounswe2024group8/issues/410))
+- Updated post creation and viewing in the mobile app in accordance with the form feature, in accordance with customer feedback in the second customer milestone ([#438](https://github.com/bounswe/bounswe2024group8/issues/438))

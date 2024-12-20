@@ -2,6 +2,17 @@
 
 - [Communication Plan](https://github.com/bounswe/bounswe2024group8/wiki/Communication-Plan-&-Schedule)
 
+## Final Milestone Project Artifacts
+- [Third Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Third-Customer-Milestone)
+- [RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM))
+- [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) 
+- [Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
+- [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
+- [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
+
+
 ## 🛠️Project
 - [Third Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Third-Customer-Milestone)
 - [Second Customer Milestone Report](https://github.com/bounswe/bounswe2024group8/wiki/Second-Customer-Milestone-Report)
@@ -12,7 +23,7 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
-- [Class Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
+- [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
 - [Software Quality Plan](https://github.com/bounswe/bounswe2024group8/wiki/Software-Quality-Plan)
 - [Milestone1 Presentation Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Milestone1-Presentation-%E2%80%90-Login-and-Create-Account)
 - [Post Creation Page](https://github.com/bounswe/bounswe2024group8/wiki/Post-Creation-Page)

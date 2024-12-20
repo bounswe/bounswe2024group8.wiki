@@ -121,7 +121,7 @@ TODO
 
 # 3 Standard
 
-TODO
+We have implemented an annotation feature that complies with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) standard. Users can post annotations in post body texts using the web application, and can view annotations posted by other users in both the web and the mobile applications. Annotated text in post bodies is highlighted/underlined to make it easier for users to notice. Users can click/tap on annotated text to read the respective annotation.
 
 # 4 Scenarios
 

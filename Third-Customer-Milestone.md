@@ -28,6 +28,7 @@
 * [5 Individual Contributions](#5-individual-contributions)
 
 
+* [6 Other Artifacts](#6-other-artifacts)
 
 # 1 Executive Summary
 
@@ -621,3 +622,12 @@ I have contributed to documentation, communication, and process improvement duri
 
 
 - Additional Information:
+
+
+# 6 Other Artifacts
+
+- Project Plan: We have been using GitHub Roadmap for planning and tracking our project. Details can be seen [here](https://github.com/orgs/bounswe/projects/68/views/3) in a timeline format.
+
+- Unit Tests: All test related codes for [Backend](https://github.com/bounswe/bounswe2024group8/tree/main/3Design/backend/threedesign/src/test/java/boun/group8/threedesign), [Frontend]() and [Mobile]() can be seen in corresponding directories under our repository
+
+- Remaining Artifacts: All the remaining artifacts can be viewed in the Wiki sidebar, under the "Final Milestone Project Artifacts" tab.

@@ -282,30 +282,38 @@ I have tracked the progress and design consistencies of Frontend and Mobile. I a
 
 ## [Deniz Ulaş Poyraz, Group8-Frontend](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 
+- Responsibilities: The frontend team already completed all requirements on Milestone 2. For this milestone we decided to meet in person and complete the frontend app via several improvements. All contributions for this milestone is done by the whole frontend team. 
 
-
-- Responsibilities:
-
-- Main Contributions:
-
+- Main Contributions: As a team we implemented 
+several improvements to the web app such as Search Page Improvements [(#427)](https://github.com/bounswe/bounswe2024group8/issues/427), Profile Page Improvements  [(#430)](https://github.com/bounswe/bounswe2024group8/issues/430), Post Form Structure Implementation [(#435)](https://github.com/bounswe/bounswe2024group8/issues/435), Feed pagination [(#436)](https://github.com/bounswe/bounswe2024group8/issues/436), Edit Post Implementation [(#451)](https://github.com/bounswe/bounswe2024group8/issues/451), Delete Post Implementation [(#452)](https://github.com/bounswe/bounswe2024group8/issues/452), Tag Search Implementation [(#453)](https://github.com/bounswe/bounswe2024group8/issues/453), Annotation Improvements [(#454)](https://github.com/bounswe/bounswe2024group8/issues/454)
 
 - Code-related significant issues:
 
-
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Search Page Improvements |[(#427)](https://github.com/bounswe/bounswe2024group8/issues/427) | [PR428](https://github.com/bounswe/bounswe2024group8/pull/428) |
+| Profile Page Improvements |[(#430)](https://github.com/bounswe/bounswe2024group8/issues/430) | [PR432](https://github.com/bounswe/bounswe2024group8/pull/432) |
+| Post Form Structure Implementation |[(#435)](https://github.com/bounswe/bounswe2024group8/issues/435) | [PR435](https://github.com/bounswe/bounswe2024group8/pull/435) |
+| Feed pagination |[(#436)](https://github.com/bounswe/bounswe2024group8/issues/436) | [PR437](https://github.com/bounswe/bounswe2024group8/pull/437) |
+| Edit Post Implementation |[(#451)](https://github.com/bounswe/bounswe2024group8/issues/451) | Directly Commited to our Branch |
+| Delete Post Implementation|[(#452)](https://github.com/bounswe/bounswe2024group8/issues/452) | Directly Commited to our Branch |
+| Tag Search Implementation|[(#453)](https://github.com/bounswe/bounswe2024group8/issues/453) | Directly Commited to our Branch |
+| Annotation Improvements |[(#454)](https://github.com/bounswe/bounswe2024group8/issues/454) | [PR448](https://github.com/bounswe/bounswe2024group8/pull/448) |
 
 
  
 - Management-related significant issues:
+Since we worked as a team to implement/improve everything after milestone 2, we decided everything as a group. Therefore there aren't any management related issues.
 
+| Summary | Result |
+| :-----: | :---: |
+| Take meeting notes | [Meeting Notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-%E2%80%90-Dec-10)
 
-  
+- Pull Requests: \
+Since we saw all the code together, we knew there weren't any conflicts/ bugs while creating pull requests. We just approved all of them. \
+ I approved these pull requests: [PR428](https://github.com/bounswe/bounswe2024group8/pull/428), [PR432](https://github.com/bounswe/bounswe2024group8/pull/432), [PR448](https://github.com/bounswe/bounswe2024group8/pull/448)    \
+I created these pull requests: [PR437](https://github.com/bounswe/bounswe2024group8/pull/437), [PR435](https://github.com/bounswe/bounswe2024group8/pull/435) 
 
-- Pull Requests:
-
-- Unit Tests:
-
-
-- Additional Information:
 
 ## [Ali Alperen Sönmez, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Ali-Alperen-S%C3%B6nmez)
 

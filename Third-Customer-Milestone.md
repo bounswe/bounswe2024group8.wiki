@@ -66,7 +66,48 @@ As far as our development process is concerned, we have taken several decisions 
 
 ## 1.5 Final Milestone Demo Reflections
 
-TODO Tuluyhan
+## 1.5.1 Challenged Posts
+### Current Issue:
+Users cannot easily view comments for both the original and challenging posts on the same screen, making it difficult to compare feedback.
+
+### Suggested Improvements:
+- Enable a feature to display comments for both posts in a challenged post scenario on the same screen for better clarity and engagement.
+
+---
+
+## 1.5.2 Most Interaction Section
+### Current Issue:
+There is no dedicated space to highlight posts with the highest engagement, making it harder for users to discover popular content.
+
+### Suggested Improvements:
+- Add a section for posts that receive the most interaction to showcase trending designs and encourage user participation.
+
+---
+
+## 1.5.3 Achievements for Tournaments
+### Current Issue:
+Tournament winners and participants do not receive visible recognition for their achievements, which may reduce motivation.
+
+### Suggested Improvements:
+- Introduce achievements for tournament winners, including first, second, and third places, to reward their success and encourage competitiveness.
+
+---
+
+## 1.5.4 Tournament History
+### Current Issue:
+Users cannot access information about past tournaments, limiting their ability to review and reflect on previous events.
+
+### Suggested Improvements:
+- Create a visible tournament history section to allow users to explore past events and results.
+
+---
+
+## 1.5.5 My Annotations Section
+### Current Issue:
+There is no dedicated section for users to view and manage their personal annotations, making it harder to organize feedback.
+
+### Suggested Improvements:
+- Add a "My Annotations" section where users can store, view, and manage their notes and feedback for better usability.
 
 ## 1.6 What could have been done differently
 

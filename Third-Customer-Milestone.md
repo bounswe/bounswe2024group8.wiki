@@ -258,7 +258,7 @@ We have implemented an annotation feature that complies with the [W3C Web Annota
 
 # 4 Scenarios
 
-TODO
+We have created a comprehensive [user scenario](https://github.com/bounswe/bounswe2024group8/wiki/User-Scenario), encompassing all the core functionalities of our app.
 
 
 # 5 Individual Contributions

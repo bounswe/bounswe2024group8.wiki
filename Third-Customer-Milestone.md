@@ -187,7 +187,11 @@ As mentioned above, I participated as an author in the following pull requests: 
 
 - Responsibilities:
 
+We have almost covered all the requirements on Milestone 2. In this milestone, the entire frontend team gathered to complete the remaining requirements. In summary, we worked together to implement and finalize the remaining parts.
+
 - Main Contributions:
+
+We implemented pagination on the profile page and made some improvements such as changing passwords and editing profile pictures [#430](https://github.com/bounswe/bounswe2024group8/issues/430). We also implemented pagination on the search page and added a new tab to display users [#427](https://github.com/bounswe/bounswe2024group8/issues/427). Additionally, we refactored the create post dialog by adding design properties to enable users to include more details about their designs [#435](https://github.com/bounswe/bounswe2024group8/issues/435). We then implemented pagination on the feed page [#436](https://github.com/bounswe/bounswe2024group8/issues/436). Furthermore, we added new features such as the ability to edit posts [#451](https://github.com/bounswe/bounswe2024group8/issues/451) and delete posts [#452](https://github.com/bounswe/bounswe2024group8/issues/452). We also allowed users to search by tag by simply clicking on a tag in a post [#453](https://github.com/bounswe/bounswe2024group8/issues/453). Finally, we improved the UI for annotations [#454](https://github.com/bounswe/bounswe2024group8/issues/454).
 
 
 - Code-related significant issues:

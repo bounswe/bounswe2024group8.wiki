@@ -125,8 +125,8 @@ Legend:
 |Creating Test Data|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Reporting Final Milestone Demo Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Deciding New Format of Create Post Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-
 |Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+
 
 
 

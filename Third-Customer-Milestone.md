@@ -440,7 +440,7 @@ During the time between second and third customer milestones, I have written uni
 
 
 - Additional Information:
-I have tracked the progress and design consistencies of Frontend and Mobile. I also participated in all meetings.
+I have tracked the progress and design consistencies of Frontend and Mobile. I also participated in all meetings. Finally, I have refactored sequence diagrams and mockups.
 
 ## [Onur Çerli, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 

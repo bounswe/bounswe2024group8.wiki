@@ -264,29 +264,61 @@ TODO
 # 5 Individual Contributions
 ## [Yekta Ercul, Group8-Backend](https://github.com/bounswe/bounswe2024group8/wiki/Yekta-Eren-Ercul)
 
-
 - Responsibilities:
 
+I was primarily responsible for improving our backend testing framework, refactoring the GCP bucket file system, and maintaining backend integrity through reviews and feedback on new features. Additionally, I contributed to finalizing project features and the milestone presentation outline.
+
 - Main Contributions:
+
+I focused on strengthening the backend by addressing critical improvements and fixing important possible bugs. I started by refactoring the GCP bucket file system to use public URLs and configured GCP bucket CORS to ensure frontend and mobile compatibility [#465](https://github.com/bounswe/bounswe2024group8/issues/465). This was implemented as a hot-fix and deployed immediately.
+Next, I wrote an integration test to verify the entire flow, including signup, login, category follow, and post creation. This involved creating a mock HTTP server using TestRestTemplate provided by Spring and a separate PostgreSQL test database to maintain production integrity [#399](https://github.com/bounswe/bounswe2024group8/issues/399), [#406](https://github.com/bounswe/bounswe2024group8/issues/406), [PR](https://github.com/bounswe/bounswe2024group8/pull/447).
+I collaborated with Oğuz to identify and define the remaining features needed for the milestone, contributing to issue tracking and solution development [#402](https://github.com/bounswe/bounswe2024group8/pull/402).
+For the presentation, I provided bullet points, suggested a basic outline, and helped refine the final structure, [#461](https://github.com/bounswe/bounswe2024group8/issues/461). I also supported the live presentation by navigating through web and mobile interfaces while Oğuz presented [Lab 9 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-9-Report), [#444](https://github.com/bounswe/bounswe2024group8/issues/444).
 
 
 - Code-related significant issues:
 
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Refactor GCP bucket file URLs and bucket CORS | [#465](https://github.com/bounswe/bounswe2024group8/issues/465) | [Commit](https://github.com/bounswe/bounswe2024group8/commit/c7f8b317af3cdc36975416b85ffb89452e2e7ff3) |
+| Write integration test| [#406](https://github.com/bounswe/bounswe2024group8/issues/406), [#399](https://github.com/bounswe/bounswe2024group8/issues/399) | [#447](https://github.com/bounswe/bounswe2024group8/pull/447)|
+| Review New User Endpoints PR And Merge | |[#414](https://github.com/bounswe/bounswe2024group8/pull/414) |
+| Review New Achievements PR And Merge | |[#418](https://github.com/bounswe/bounswe2024group8/pull/418) |
+| Review Tag Inclusion In Post Search PR And Merge | |[#416](https://github.com/bounswe/bounswe2024group8/pull/416) |
+| Review Post Search With Tags PR And Merge | |[#446](https://github.com/bounswe/bounswe2024group8/pull/446) |
+| Review Post Update,Delete Endpoints PR Gave Feedback And Merge | |[#446](https://github.com/bounswe/bounswe2024group8/pull/446) |
 
 
 
- 
 - Management-related significant issues:
 
+| Summary | Issue |
+| :-----: | :---: |
+| Define and track milestone features | [#402](https://github.com/bounswe/bounswe2024group8/issues/402) |
+| Help preparing presentation outline| [#444](https://github.com/bounswe/bounswe2024group8/issues/444) |
+| Contribute to Lab 9 Report | [Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-9-Report) |
 
   
 
 - Pull Requests:
 
+As part of my contributions, I reviewed and merged PRs for critical backend features.
+Directly merged:
+- [#414](https://github.com/bounswe/bounswe2024group8/pull/414) - Implement user search and get user response endpoints.
+- [#416](https://github.com/bounswe/bounswe2024group8/pull/416) - Include tags for post search.
+- [#418](https://github.com/bounswe/bounswe2024group8/pull/418) - Create 6 new achievements.
+- [#446](https://github.com/bounswe/bounswe2024group8/pull/446) - Implement post search with tags.
+
+Reviewed and provided feedback: 
+
+[#441](https://github.com/bounswe/bounswe2024group8/pull/441) - Implement post update and delete features.
+
 - Unit Tests:
+For this milestone, I focused on integration tests, ensuring end-to-end functionality for user signup, login, category follow, and post creation in a single integration test [#399](https://github.com/bounswe/bounswe2024group8/issues/399). This complemented my previous work on TournamentService unit tests.
 
 
 - Additional Information:
+I actively participated in all meetings, provided consistent feedback on backend features, and supported the live presentation by ensuring smooth navigation through the web and mobile interfaces.
 
 
 ## [Eren Donmez, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)

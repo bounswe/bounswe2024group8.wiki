@@ -51,10 +51,17 @@
         * 1.1.4.1.2 Users shall be able to reply another visual post while creating one to start a Challenge.
         * 1.1.4.1.3 Users shall not be able to create a visual-post without adding a 3D file.
         * 1.1.4.1.4 Users shall be able to submit one Visual Post per Category per week to participate in Tournaments.
+        * 1.1.4.1.5 Users shall be able to delete their post including Tournament posts.
+        * 1.1.4.1.6 Users shall be not be able to edit Tournament posts.
+        * 1.1.4.1.7 Users shall be able to edit non-Tournament posts.
+
 
     * 1.1.4.2 Text-Only Posts
         * 1.1.4.2.1 Users shall be able to create and interact text-only posts in each category under Discussions Tab.
         * 1.1.4.2.2 Users shall not be able to create a text-only post with an attached file.
+        * 1.1.4.2.3 Users shall be able to edit Text-only Posts.
+        * 1.1.4.2.4 Users shall be able to delete Text-only Posts.
+
 
     * 1.1.4.3 Users shall be able to add tags to their own posts.
     * 1.1.4.4 Users shall be able to like, dislike and bookmark a post.
@@ -80,7 +87,10 @@
         * 1.1.6.2.4 User's latest posts and comments.
 
 * 1.1.7 Searching
+
         * 1.1.7.1 Users shall be able to view related items to entered keywords while searching.
+        * 1.1.7.2 Users shall be able to search other posts which have the same tag added to their bodies by tag search.
+        * 1.1.7.3 Users shall be able to search other users by their usernames.
 
 * 1.1.8 Tournaments
 

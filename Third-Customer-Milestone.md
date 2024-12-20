@@ -50,11 +50,11 @@ As of the final milestone, we were able to successfully implement and test all t
 |[Deployed Frontend](http://34.32.78.191:3000/login)|Completed|
 |[Mobile Apk](https://github.com/bounswe/bounswe2024group8/releases/download/customer-milestone-3/3design.apk)|Completed |
 |[Release Version](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-3)|Completed |
-|[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|TODO edit wrt latest feature set|   
+|[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|Completed|   
 |[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|TODO add missing ones|
 |[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|    
 |[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|TODO change wrt feedback|    
-|[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|TODO change wrt feedback|    
+|[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|Completed|    
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|TODO change wrt feedback| 
 
 ## 1.3 Final Release Notes

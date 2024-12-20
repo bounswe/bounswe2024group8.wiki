@@ -126,8 +126,6 @@ Our [Requirements](ihttps://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E
 
 ## 2.3 API Endpoints
 
-TODO
-
 ### 2.3.1 API Documentation
 
 We are using Swagger UI for API documentation purposes. It can be accessed [here](http://34.32.78.191:8080/swagger-ui/index.html).

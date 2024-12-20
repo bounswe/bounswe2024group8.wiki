@@ -103,7 +103,7 @@ Legend:
 |MB - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |  🔴      |    ⬜      |    ⬜       |
 |FE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - Search User|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴      |    ⬜      |    ⬜       |
 |FE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -122,7 +122,7 @@ Legend:
 |FE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
-|Creating Test Data|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |      🟡       |   ⬜    |    ⬜       |
+|Creating Test Data|    🟡    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |      🟡       |   ⬜    |    ⬜       |
 |Reporting Final Milestone Demo Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Deciding New Format of Create Post Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    🟡      |    ⬜      |    ⬜       |

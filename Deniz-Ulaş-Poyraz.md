@@ -138,6 +138,16 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 | Create Unit Tests For Search Results Page |    1h    |   Created the test file next to components. |  [#394](https://github.com/bounswe/bounswe2024group8/issues/394)   |
 </details>
 
+<details>
+  <summary><i>Week 11</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue/PR of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Write meeting notes |    1h   |  Wrote the final [meeting notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-%E2%80%90-Dec-10).  |   |
+| Fix 3D Viewer Camera Angle  |    2h    |   Researched and fixed our library camera.   |  [Commit](https://github.com/bounswe/bounswe2024group8/commit/a52608ad919653ae689bcead58ad8dfa6d74ec47)   |
+
+</details>
+
 ---
 
 <details>

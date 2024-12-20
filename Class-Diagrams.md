@@ -1,1 +1,1 @@
-![ClassDiagramCmpe451 drawio (1)](https://github.com/user-attachments/assets/ce6f88a8-2275-4185-981d-31dc52e688b0)
+![ClassDiagramCmpe451 drawio (2)](https://github.com/user-attachments/assets/6cda3824-5f4d-4688-8e7c-ee65f785ed27)

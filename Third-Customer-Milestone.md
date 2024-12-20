@@ -326,26 +326,36 @@ I created these pull requests: [PR437](https://github.com/bounswe/bounswe2024gro
 
 
 - Responsibilities:
+For Milestone 3, I was responsible for enhancing the semantic search interface, implementing user search functionality, and improving the leaderboard screen by adding user profile photos, links to user profiles, and links to tournament posts.
 
 - Main Contributions:
+My main contributions include enhancing semantic search UI, implementing user search functionality, and improving leaderboard screen by implementing additional functionalities such as user profile photos, links to user profiles, and links to tournament posts. I also contributed to creating Milestone 3 [presentation outline](https://github.com/bounswe/bounswe2024group8/issues/461).
 
 
 - Code-related significant issues:
 
-
-
+| Summary | Issue | PR/Commit |
+| :-----: | :---: | :-: |
+| Implementing User Search |[#459](https://github.com/bounswe/bounswe2024group8/issues/459) | [PR450](https://github.com/bounswe/bounswe2024group8/pull/450) |
+| Preparing Profile Screen For Leaderboard |[#460](https://github.com/bounswe/bounswe2024group8/issues/460) | [Commit](00f039f92e11cb7b1986df0e0d9dd6ff3ccfa026) |
+| Search Screen Improvements |[#459](https://github.com/bounswe/bounswe2024group8/issues/459) | [Commit](c90833423e82e34ded75312405afdd1ac49cd0bc) [PR412](https://github.com/bounswe/bounswe2024group8/pull/412) [PR413](https://github.com/bounswe/bounswe2024group8/pull/413)|
+| Enhancing Leaderboard |[#460](https://github.com/bounswe/bounswe2024group8/issues/460) | [PR456](https://github.com/bounswe/bounswe2024group8/pull/456)|
 
  
 - Management-related significant issues:
-
-
-  
+As mobile team, we collectively participated in task planning, task distribution, and team meetings.
 
 - Pull Requests:
+  * Pull requests I created:
+    * [PR412](https://github.com/bounswe/bounswe2024group8/pull/412)
+    * [PR413](https://github.com/bounswe/bounswe2024group8/pull/413)
+    * [PR450](https://github.com/bounswe/bounswe2024group8/pull/450)
+    * [PR456](https://github.com/bounswe/bounswe2024group8/pull/456)
 
-- Unit Tests:
+  * Pull requests I contributed:
+    * [PR457](https://github.com/bounswe/bounswe2024group8/pull/457)
+    * [PR402](https://github.com/bounswe/bounswe2024group8/pull/402)
 
-- Additional Information:
 
 ## [Mehmet Tuluyhan Sözen, Group8-Backend](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
 

@@ -117,12 +117,16 @@ Legend:
 |FE - Annotation Improvement|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Annotation Improvement|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Integration test|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Integration test|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Configure Swagger|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Integration test|    ⬜    |     ⬜      |     ⬜     |    🔵    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Configure Swagger|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Creating Test Data|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Reporting Final Milestone Demo Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Deciding New Format of Create Post Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+
+|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 
 
 

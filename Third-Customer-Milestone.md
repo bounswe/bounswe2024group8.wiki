@@ -159,29 +159,21 @@ TODO
 
 ## [Eren Donmez, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Eren-Donmez)
 
-
 - Responsibilities:
+As a member of the mobile team, my responsibilities included implementing the necessary enhancements after the second customer milestone in accordance with the requirements and the customer feedback, as well as keeping track of and reviewing the work of my teammates.
 
 - Main Contributions:
-
+In the time period between the second and third customer milestones, I was mainly occupied with implementing annotations for the mobile app ([#410](https://github.com/bounswe/bounswe2024group8/issues/410)). Other than that, I updated post creation and viewing in the mobile app in accordance with the form feature, which was implemented after the second customer milestone in accordance with customer feedback ([#438](https://github.com/bounswe/bounswe2024group8/issues/438)).
 
 - Code-related significant issues:
 
-
-
-
- 
-- Management-related significant issues:
-
-
-  
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Implement annotations | [#410](https://github.com/bounswe/bounswe2024group8/issues/410) | [#440](https://github.com/bounswe/bounswe2024group8/pull/440)|
+| Implement updated post creation/viewing | [#438](https://github.com/bounswe/bounswe2024group8/issues/438) | [#439](https://github.com/bounswe/bounswe2024group8/pull/439)|
 
 - Pull Requests:
-
-- Unit Tests:
-
-
-- Additional Information:
+As mentioned above, I participated as an author in the following pull requests: [#439](https://github.com/bounswe/bounswe2024group8/pull/439), [#440](https://github.com/bounswe/bounswe2024group8/pull/440). Furthermore, I was a reviewer in the following PR: [#425](https://github.com/bounswe/bounswe2024group8/pull/425).
 
 ## [Ersel Çanakçılı, Group8-Frontend](https://github.com/bounswe/bounswe2024group8/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1)
 

@@ -232,7 +232,8 @@ Annotation Response:
 
 #### Frontend
 
-TODO
+The UI design components in the web app can be found in the following link: 
+https://github.com/bounswe/bounswe2024group8/tree/main/3Design/frontend/src/components
 
 #### Mobile
 

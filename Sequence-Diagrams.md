@@ -4,17 +4,17 @@
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
 
-  User->>UserInterface: createPost(title, content, category, challenged_post)
-  UserInterface->>Database: savePost(user_id, title, content, category, challenged_post)
+  User->>PostController: createPost(title, content, category, challenged_post)
+  PostController->>Database: savePost(user_id, title, content, category, challenged_post)
   alt Success
-    Database-->>UserInterface: <OK>
-    UserInterface-->>User: Post created successfully.
+    Database-->>PostController: <OK>
+    PostController-->>User: Post created successfully.
   else Failure
-    Database-->>UserInterface: <ERROR>
-    UserInterface-->>User: <ERR_CODE, errorMessage>
+    Database-->>PostController: <ERROR>
+    PostController-->>User: <ERR_CODE, errorMessage>
   end
 
 ```
@@ -23,17 +23,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
 
-  User ->>UserInterface: deletePost(post_id)
-  UserInterface->>Database: deletePost(post_id)
+  User ->>PostController: deletePost(post_id)
+  PostController->>Database: deletePost(post_id)
   alt Success
-   Database-->>UserInterface: <OK>
-   UserInterface-->>User: Post deleted successfully.
+   Database-->>PostController: <OK>
+   PostController-->>User: Post deleted successfully.
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>PostController: <ERROR>
+  PostController-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
@@ -41,46 +41,45 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
 
-  User ->>UserInterface: viewPost(post_id)
-  UserInterface->>Database: getPostDetails(post_id)
+  User ->>PostController: viewPost(post_id)
+  PostController->>Database: getPostDetails(post_id)
   
   alt Success
-    Database-->>UserInterface: <OK, content, post_type, comments>
+    Database-->>PostController: <OK, content, post_type, comments>
     
     alt Text-Only Post
-      UserInterface-->>User: displayContent(content)
-      UserInterface-->>User: displayComments(comments)
+      PostController-->>User: displayContent(content)
+      PostController-->>User: displayComments(comments)
     else Visual Post
-      UserInterface-->>User: displayContent(content)
-      UserInterface-->>User: displayComments(comments)
-      UserInterface-->>User: display3DModelViewer(model_file)
+      PostController-->>User: displayContent(content)
+      PostController-->>User: displayComments(comments)
+      PostController-->>User: display3DModelViewer(model_file)
     end
     
   else Failure
-    Database-->>UserInterface: <ERROR>
-    UserInterface-->>User: <ERR_CODE, errorMessage>
+    Database-->>PostController: <ERROR>
+    PostController-->>User: <ERR_CODE, errorMessage>
   end
-
 ```
 
 ## Like
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
 
-  User ->>UserInterface: likePost(post_id, value)
-  UserInterface->>Database: likePost(user_id, post_id, value)
+  User ->>PostController: likePost(post_id, value)
+  PostController->>Database: likePost(user_id, post_id, value)
   alt Success
-   Database-->>UserInterface: <OK, post_likes>
-   UserInterface-->>User: displayPostLikes(post_id)
+   Database-->>PostController: <OK, post_likes>
+   PostController-->>User: displayPostLikes(post_id)
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>PostController: <ERROR>
+   PostController-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
@@ -88,17 +87,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
 
-  User ->>UserInterface: bookmarkPost(post_id)
-  UserInterface->>Database: bookmarkPost(user_id, post_id)
+  User ->>PostController: bookmarkPost(post_id)
+  PostController->>Database: bookmarkPost(user_id, post_id)
   alt Success
-   Database-->>UserInterface: <OK>
-   UserInterface-->>User: Bookmark added successfully.
+   Database-->>PostController: <OK>
+   PostController-->>User: Bookmark added successfully.
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>PostController: <ERROR>
+   PostController-->>User: <ERR_CODE, errorMessage>
   end
 
 ```
@@ -109,17 +108,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
 
-  User->>UserInterface: createComment(post_id, content)
-  UserInterface->>Database: saveComment(user_id, post_id, content)
+  User->>PostController: createComment(post_id, content)
+  PostController->>Database: saveComment(user_id, post_id, content)
   alt Success
-    Database-->>UserInterface: <OK>
-    UserInterface-->>User: Comment created successfully.
+    Database-->>PostController: <OK>
+    PostController-->>User: Comment created successfully.
   else Failure
-    Database-->>UserInterface: <ERROR>
-    UserInterface-->>User: <ERR_CODE, errorMessage>
+    Database-->>PostController: <ERROR>
+    PostController-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
@@ -127,34 +126,34 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant CommentController
   participant Database
 
-  User->>UserInterface: deleteComment(post_id, comment_id)
-  UserInterface->>Database: deleteComment(post_id, comment_id)
+  User->>CommentController: deleteComment(post_id, comment_id)
+  CommentController->>Database: deleteComment(post_id, comment_id)
   alt Success
-    Database-->>UserInterface: <OK>
-    UserInterface-->>User: Comment deleted successfully.
+    Database-->>CommentController: <OK>
+    CommentController-->>User: Comment deleted successfully.
   else Failure
-    Database-->>UserInterface: <ERROR>
-    UserInterface-->>User: <ERR_CODE, errorMessage>
+    Database-->>CommentController: <ERROR>
+    CommentController-->>User: <ERR_CODE, errorMessage>
   end
  ```
 ## Like
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant CommentController
   participant Database
 
-  User ->>UserInterface: likeComment(post_id, comment_id, value)
-  UserInterface->>Database: likeComment(user_id, post_id, comment_id, value)
+  User ->>CommentController: likeComment(post_id, comment_id, value)
+  CommentController->>Database: likeComment(user_id, post_id, comment_id, value)
   alt Success
-   Database-->>UserInterface: <OK, comment_likes>
-   UserInterface-->>User: displayCommentLikes(post_id, comment_id)
+   Database-->>CommentController: <OK, comment_likes>
+   CommentController-->>User: displayCommentLikes(post_id, comment_id)
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>CommentController: <ERROR>
+   CommentController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -165,21 +164,21 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant FeedController
   participant Database
 
-  User ->>UserInterface: viewFollowing(user_id)
-  UserInterface->>FeedController: fetchFollowing(user_id)
+  User ->>PostController: viewFollowing(user_id)
+  PostController->>FeedController: fetchFollowing(user_id)
   FeedController->>Database: fetchFollowing(user_id)
   alt Success
    Database-->>FeedController: <OK, following>
-   FeedController-->>UserInterface: <following>
-   UserInterface-->>User: displayFollowingFeed(following)
+   FeedController-->>PostController: <following>
+   PostController-->>User: displayFollowingFeed(following)
   else Failure
    Database-->>FeedController: <ERROR>
-   FeedController-->>UserInterface: <ERR_CODE>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   FeedController-->>PostController: <ERR_CODE>
+   PostController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -190,17 +189,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant CategoryController
   participant Database
 
-  User ->>UserInterface: follow(category)
-  UserInterface->>Database: follow(user_id,category)
+  User ->>CategoryController: follow(category)
+  CategoryController->>Database: follow(user_id,category)
   alt Success
-   Database-->>UserInterface: <OK>
-   UserInterface-->>User: Followed category successfully.
+   Database-->>CategoryController: <OK>
+   CategoryController-->>User: Followed category successfully.
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>CategoryController: <ERROR>
+   CategoryController-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
@@ -208,17 +207,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant CategoryController
   participant Database
 
-  User ->>UserInterface: unfollow(category)
-  UserInterface->>Database: unfollow(user_id,category)
+  User ->>CategoryController: unfollow(category)
+  CategoryController->>Database: unfollow(user_id,category)
   alt Success
-   Database-->>UserInterface: <OK>
-   UserInterface-->>User: Unfollowed category successfully.
+   Database-->>CategoryController: <OK>
+   CategoryController-->>User: Unfollowed category successfully.
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>CategoryController: <ERROR>
+   CategoryController-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
@@ -226,21 +225,21 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant CategoryController
   participant Database
 
-  User ->>UserInterface: viewGallery(category)
-  UserInterface->>CategoryController: fetchGallery(category)
+  User ->>PostController: viewGallery(category)
+  PostController->>CategoryController: fetchGallery(category)
   CategoryController->>Database: fetchGallery(category)
   alt Success
    Database-->>CategoryController: <OK, gallery>
-   CategoryController-->>UserInterface: <gallery>
-   UserInterface-->>User: displayGallery(gallery)
+   CategoryController-->>PostController: <gallery>
+   PostController-->>User: displayGallery(gallery)
   else Failure
    Database-->>CategoryController: <ERROR>
-   CategoryController-->>UserInterface: <ERR_CODE>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   CategoryController-->>PostController: <ERR_CODE>
+   PostController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -249,21 +248,21 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant CategoryController
   participant Database
 
-  User ->>UserInterface: viewDiscussions(category)
-  UserInterface->>CategoryController: fetchDiscussions(category)
+  User ->>PostController: viewDiscussions(category)
+  PostController->>CategoryController: fetchDiscussions(category)
   CategoryController->>Database: fetchDiscussions(category)
   alt Success
    Database-->>CategoryController: <OK, discussions>
-   CategoryController-->>UserInterface: <discussions>
-   UserInterface-->>User: displayDiscussions(discussions)
+   CategoryController-->>PostController: <discussions>
+   PostController-->>User: displayDiscussions(discussions)
   else Failure
    Database-->>CategoryController: <ERROR>
-   CategoryController-->>UserInterface: <ERR_CODE>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   CategoryController-->>PostController: <ERR_CODE>
+   PostController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -274,17 +273,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant UserController
   participant Database
 
-  User ->>UserInterface: viewProfile(user_id)
-  UserInterface->>Database: fetchProfile(user_id)
+  User ->>UserController: viewProfile(user_id)
+  UserController->>Database: fetchProfile(user_id)
   alt Success
-   Database-->>UserInterface: <OK, details, posts, comments>
-   UserInterface-->>User: displayProfile(details, posts, comments)
+   Database-->>UserController: <OK, details, posts, comments>
+   UserController-->>User: displayProfile(details, posts, comments)
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>UserController: <ERROR>
+   UserController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -293,17 +292,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant UserController
   participant Database
 
-  User ->>UserInterface: followUser(user_id, value)
-  UserInterface->>Database: followUser(user_id, value)
+  User ->>UserController: followUser(user_id, value)
+  UserController->>Database: followUser(user_id, value)
   alt Success
-   Database-->>UserInterface: <OK, follower_count>
-   UserInterface-->>User: displayFollowers(follower_count)
+   Database-->>UserController: <OK, follower_count>
+   UserController-->>User: displayFollowers(follower_count)
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>UserController: <ERROR>
+   UserController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -314,17 +313,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant UserController
   participant Database
 
-  User ->>UserInterface: viewOwnProfile(user_id)
-  UserInterface->>Database: fetchOwnProfile(user_id)
+  User ->>UserController: viewOwnProfile(user_id)
+  UserController->>Database: fetchOwnProfile(user_id)
   alt Success
-   Database-->>UserInterface: <OK, details, posts, comments>
-   UserInterface-->>User: displayProfile(details, posts, comments)
+   Database-->>UserController: <OK, details, posts, comments>
+   UserController-->>User: displayProfile(details, posts, comments)
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>UserController: <ERROR>
+   UserController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -333,17 +332,17 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant UserController
   participant Database
 
-  User ->>UserInterface: updateAttribute(user_id, attribute)
-  UserInterface->>Database: updateAttribute(user_id, attribute)
+  User ->>UserController: updateAttribute(user_id, attribute)
+  UserController->>Database: updateAttribute(user_id, attribute)
   alt Success
-   Database-->>UserInterface: <OK, attribute>
-   UserInterface-->>User: displayAttribute(attribute)
+   Database-->>UserController: <OK, attribute>
+   UserController-->>User: displayAttribute(attribute)
   else Failure
-   Database-->>UserInterface: <ERROR>
-   UserInterface-->>User: <ERR_CODE, errorMessage>
+   Database-->>UserController: <ERROR>
+   UserController-->>User: <ERR_CODE, errorMessage>
   end
  
 ```
@@ -352,13 +351,13 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     participant User
-    participant UserInterface
+    participant PostController
     participant WikidataAPI
     participant Database
     
 
-    User->>UserInterface: search(query)
-    UserInterface->>WikidataAPI: fetchKeywords(query)
+    User->>PostController: search(query)
+    PostController->>WikidataAPI: fetchKeywords(query)
 
     alt Keywords
      WikidataAPI-->>Database: searchDatabase(query, keywords)
@@ -367,11 +366,11 @@ sequenceDiagram
     end
    
     alt Success
-     Database-->>UserInterface: <OK, results>
-     UserInterface-->>User: displayResults(results)
+     Database-->>PostController: <OK, results>
+     PostController-->>User: displayResults(results)
     else Failure
-     Database-->>UserInterface: <ERROR>
-     UserInterface-->>User: <ERR_CODE, message>
+     Database-->>PostController: <ERROR>
+     PostController-->>User: <ERR_CODE, message>
     end
 
 ```
@@ -408,32 +407,32 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
   actor User
-  participant UserInterface
+  participant PostController
   participant Database
   participant TournamentController
 
-  User ->> UserInterface: createPost(title, content, category, tournament_entry)
-  UserInterface ->> TournamentController: checkTournamentStatus(category)
+  User ->> PostController: createPost(title, content, category, tournament_entry)
+  PostController ->> TournamentController: checkTournamentStatus(category)
 
   alt Tournament Active
-    TournamentController -->> UserInterface: <tournament_active>
-    UserInterface ->> TournamentController: savePost(user_id, title, content, category, tournament_entry)
+    TournamentController -->> PostController: <tournament_active>
+    PostController ->> TournamentController: savePost(user_id, title, content, category, tournament_entry)
     alt Success
-      Database -->> UserInterface: <OK>
-      UserInterface -->> User: Post created and entered into tournament successfully.
+      Database -->> PostController: <OK>
+      PostController -->> User: Post created and entered into tournament successfully.
     else Failure
-      Database -->> UserInterface: <ERROR>
-      UserInterface -->> User: <ERR_CODE, errorMessage>
+      Database -->> PostController: <ERROR>
+      PostController -->> User: <ERR_CODE, errorMessage>
     end
   else Tournament Not Active
-    TournamentController -->> UserInterface: <no_tournament>
-    UserInterface ->> TournamentController: savePost(user_id, title, content, category)
+    TournamentController -->> PostController: <no_tournament>
+    PostController ->> TournamentController: savePost(user_id, title, content, category)
     alt Success
-      Database -->> UserInterface: <OK>
-      UserInterface -->> User: Post created but no active tournament.
+      Database -->> PostController: <OK>
+      PostController -->> User: Post created but no active tournament.
     else Failure
-      Database -->> UserInterface: <ERROR>
-      UserInterface -->> User: <ERR_CODE, errorMessage>
+      Database -->> PostController: <ERROR>
+      PostController -->> User: <ERR_CODE, errorMessage>
     end
   end
 

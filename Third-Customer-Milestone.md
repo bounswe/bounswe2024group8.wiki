@@ -380,11 +380,17 @@ We implemented pagination on the profile page and made some improvements such as
 
 Since we worked collaboratively as a team, all decisions were made collectively, and we supported each other throughout the process. As a result, we did not encounter any significant management-related issues.
 
+| Summary | Issue |
+| :-----: | :---: |
+| Update RAM | [#466](https://github.com/bounswe/bounswe2024group8/issues/466)
+
 - Pull Requests:
 
 Since we worked closely as a team, we were aware of what everyone was doing and the code that needed to be merged. This allowed us to merge changes smoothly. I approved [#432](https://github.com/bounswe/bounswe2024group8/pull/432) and [#437](https://github.com/bounswe/bounswe2024group8/pull/437), and I created [#448](https://github.com/bounswe/bounswe2024group8/pull/448).
 
 - Unit Tests:
+
+In the second milestone, we wrote tests to verify the core functionalities. In this milestone, we reused those tests to ensure consistency and reliability.
 
 - Additional Information:
 

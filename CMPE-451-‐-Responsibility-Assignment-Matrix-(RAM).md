@@ -95,16 +95,16 @@ Legend:
 |Summary of Customer Feedback and Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴       |    ⬜      |    ⬜       |
 |FE - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴       |    ⬜      |    ⬜       |
 |FE - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |  🔴      |    ⬜      |    ⬜       |
 |FE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴      |    ⬜      |    ⬜       |
 |FE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -121,11 +121,11 @@ Legend:
 |Configure Swagger|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|BE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Creating Test Data|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|BE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
+|Creating Test Data|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |      🟡       |   ⬜    |    ⬜       |
 |Reporting Final Milestone Demo Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Deciding New Format of Create Post Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
 
 
 

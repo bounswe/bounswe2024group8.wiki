@@ -296,6 +296,8 @@ We implemented pagination on the profile page and made some improvements such as
 
 - Pull Requests:
 
+Since we worked closely as a team, we were aware of what everyone was doing and the code that needed to be merged. This allowed us to merge changes smoothly. I approved [#432](https://github.com/bounswe/bounswe2024group8/pull/432) and [#437](https://github.com/bounswe/bounswe2024group8/pull/437), and I created [#448](https://github.com/bounswe/bounswe2024group8/pull/448).
+
 - Unit Tests:
 
 - Additional Information:

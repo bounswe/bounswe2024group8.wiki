@@ -122,7 +122,19 @@ To track our individual efforts, we have kept using our [RAM](https://github.com
 
 ## 2.2 Status of Requirements
 
-Our [Requirements](ihttps://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) are fully completed.
+Our [Requirements](ihttps://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) are fully completed with deletions:
+
+- 1.1.2.1.5 Delete their account.
+- 1.1.2.1.5 Delete their account.
+
+and with additions of these specific requirements:
+- 1.1.7.2 Users shall be able to search other posts which have the same tag added to their bodies by tag search.
+- 1.1.7.3 Users shall be able to search other users by their usernames.
+- 1.1.4.1.5 Users shall be able to delete their post including Tournament posts.
+- 1.1.4.1.6 Users shall be not be able to edit Tournament posts.
+- 1.1.4.1.7 Users shall be able to edit non-Tournament posts.
+- 1.1.4.2.3 Users shall be able to edit Text-only Posts.
+- 1.1.4.2.4 Users shall be able to delete Text-only Posts.
 
 ## 2.3 API Endpoints
 

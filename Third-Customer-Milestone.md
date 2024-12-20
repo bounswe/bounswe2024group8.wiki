@@ -118,11 +118,11 @@ Going back to the start, we could have done several things differently. First of
 
 ## 2.1 Work performed by each member
 
-TODO Ram olabilir mi?
+To track our individual efforts, we have kept using our [RAM](https://github.com/bounswe/bounswe2024group8/wiki/CMPE-451-%E2%80%90-Responsibility-Assignment-Matrix-(RAM)). Details can be found there in a tabular format.
 
 ## 2.2 Status of Requirements
 
-Our [Requirements](https://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) are fully completed.
+Our [Requirements](ihttps://github.com/bounswe/bounswe2024group8/wiki/CMPE451-%E2%80%90-Requirements) are fully completed.
 
 ## 2.3 API Endpoints
 

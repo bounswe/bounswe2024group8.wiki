@@ -11,6 +11,7 @@
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)
 - [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
+- [User Scenario](https://github.com/bounswe/bounswe2024group8/wiki/User-Scenario)
 
 
 ## 🛠️Project

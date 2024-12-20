@@ -10,4 +10,6 @@
 ![CreatePost](https://github.com/user-attachments/assets/b5fd7836-e930-4e38-92cf-23f0ebdc0342)
 ![Tournaments](https://github.com/user-attachments/assets/4dbcbe20-9f74-41e2-8040-8ab1fe5bcb50)
 ![SearchPost](https://github.com/user-attachments/assets/59cbfdc2-2afe-4a90-96a1-f1f69d32cc4a)
-![UserSearch](https://github.com/user-attachments/assets/0d324d4e-003c-49f4-8833-bd059719645d)
+![SearchUser](https://github.com/user-attachments/assets/ed4ee242-f407-4597-8fe6-811680bcd032)
+![UserSearchOwn](https://github.com/user-attachments/assets/0d324d4e-003c-49f4-8833-bd059719645d)
+

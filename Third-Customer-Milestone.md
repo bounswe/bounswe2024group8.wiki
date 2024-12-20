@@ -106,7 +106,18 @@ TODO
 
 ### 2.4.2 Screenshot of interfaces
 
+#### Frontend
+
 TODO
+
+#### Mobile
+<img width="413" alt="Screenshot 2024-12-20 at 11 48 20" src="https://github.com/user-attachments/assets/d90fb24a-fdc4-4c72-83f9-ca3be07a1841" />
+<img width="412" alt="Screenshot 2024-12-20 at 11 49 20" src="https://github.com/user-attachments/assets/b866c002-cd60-49e2-86f7-972afb0bef19" />
+<img width="412" alt="Screenshot 2024-12-20 at 11 51 51" src="https://github.com/user-attachments/assets/e2dc5196-6463-4de0-8993-d5fcf266a247" />
+<img width="412" alt="Screenshot 2024-12-20 at 11 52 17" src="https://github.com/user-attachments/assets/5e46c981-daed-40d0-9995-23d3fcac8615" />
+<img width="412" alt="Screenshot 2024-12-20 at 11 52 40" src="https://github.com/user-attachments/assets/5273249b-f306-4b81-819a-d0dd2e4d9cfc" />
+<img width="412" alt="Screenshot 2024-12-20 at 11 54 25" src="https://github.com/user-attachments/assets/8db8384a-1a53-4fd7-99fc-29f079c79353" />
+
 
 # 3 Standard
 

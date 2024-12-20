@@ -97,8 +97,94 @@ Same with the documentation link, our API can be tested [here](http://34.32.78.1
 
 ### 2.3.3 Example API Calls
 
-TODO
-
+```javascript
+const fetchPostData = async () =>{
+        try{
+            const postRes = await axios.get(`${process.env.REACT_APP_API_URL}/api/v1/posts/new/${id}`,
+                {
+                    headers: {Authorization: `Bearer ${localStorage.getItem("jwt_token")}`}
+                }
+            );
+            const annotationRes = await axios.get(`${process.env.REACT_APP_API_URL}/api/v1/annotations/get?postId=${id}`,
+                {
+                    headers: {Authorization: `Bearer ${localStorage.getItem("jwt_token")}`}
+                }
+            );
+            setPublishedAnnotations(annotationRes.data);
+            setPostData(postRes.data);
+        }
+        catch(e){
+            setPostData(getPostFromId(id)); 
+        }
+} 
+```
+Here is a frontend function that calls two endpoints to fetch post and annotation data. The responses look like this.\
+Post Response:
+```json
+{
+    "postId": 34,
+    "text": "I've never caught a Red Spotted Trout and I want to examine them closer. Since they are so rare, I couldn't find any models online. Can anyone provide me their model?",
+    "user": {
+        "id": 2,
+        "nickName": "Deniz62",
+        "profilePictureUrl": "https://storage.googleapis.com/three-design-prod-bucket/profile-pictures/CamRoll.jpg",
+        "role": "USER",
+        "experience": 70,
+        "enabled": true,
+        "username": "1@1.com",
+        "authorities": [
+            {
+                "authority": "USER"
+            }
+        ],
+        "accountNonExpired": true,
+        "accountNonLocked": true,
+        "credentialsNonExpired": true
+    },
+    "title": "Looking For A Red Spotted Trout Model",
+    "likes": 1,
+    "dislikes": 1,
+    "comments": 1,
+    "categoryId": 2,
+    "isVisualPost": false,
+    "fileUrl": null,
+    "challengedPostId": null,
+    "tags": [
+        "Trout",
+        "Fish",
+        "Fishing"
+    ],
+    "createdAt": "2024-12-17T08:02:38.223+00:00",
+    "reactionId": -1,
+    "reactionType": "NONE",
+    "bookmark": false
+}
+```
+Annotation Response:
+```json
+[
+    {
+        "id": "http://34.32.78.191:8080/api/v1/annotations/4",
+        "type": "Annotation",
+        "bodyValue": "Spotted seatrout (Cynoscion nebulosus), also known as speckled trout, is a common estuarine fish found in the southern United States along coasts of Gulf of Mexico and the coastal Atlantic Ocean from Maryland to Florida.",
+        "creator": {
+            "id": "http://34.32.78.191:8080/api/v1/users/4",
+            "type": "Person",
+            "nickname": "yektaercul"
+        },
+        "created": "2024-12-17T08:57:36.092+00:00",
+        "target": {
+            "source": "http://34.32.78.191:8080/api/v1/posts/34",
+            "selector": {
+                "type": "TextPositionSelector",
+                "start": 20,
+                "end": 37
+            }
+        },
+        "@context": "http://www.w3.org/ns/anno.jsonld"
+    }
+]
+```
 ## 2.4 User Interface and Experience
 
 ### 2.4.1 Link to UI designs

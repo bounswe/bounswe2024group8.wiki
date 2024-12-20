@@ -51,7 +51,7 @@ As of the final milestone, we were able to successfully implement and test all t
 |[Release Version](https://github.com/bounswe/bounswe2024group8/releases/tag/customer-milestone-3)|Completed |
 |[Project Requirements](https://github.com/bounswe/bounswe2024group8/wiki/Requirements)|TODO edit wrt latest feature set|   
 |[Mockups](https://github.com/bounswe/bounswe2024group8/wiki/Mockups)|TODO add missing ones|
-|[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|TODO write from scratch|    
+|[User Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Scenarios)|Completed|    
 |[Sequence Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Sequence-Diagrams)|TODO change wrt feedback|    
 |[Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)|TODO change wrt feedback|    
 |[Use-Case Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Use-Case-Diagram)|TODO change wrt feedback| 
@@ -493,19 +493,23 @@ As mobile team, we collectively participated in task planning, task distribution
 ## [Mehmet Tuluyhan Sözen, Group8-Backend](https://github.com/bounswe/bounswe2024group8/wiki/Mehmet-Tuluyhan-Sozen)
 
 ### Responsibilities:
-In this milestone, my focus shifted toward improving documentation, communication, and ensuring our final milestone was well-prepared. While the core backend coding was largely completed in the second milestone, I contributed to refining our system, enhancing integration, and documenting processes. My responsibilities included:
+In this milestone, my focus shifted toward improving documentation, creating test data, developing user scenarios, and ensuring our final milestone was well-prepared for the third customer meeting. While the core backend coding was largely completed in the second milestone, I contributed to refining our system, enhancing integration, and documenting processes. My responsibilities included:
 - Configuring Swagger to improve API documentation with endpoint descriptions and examples.
 - Participating in decisions regarding the new format for the "Create Post" page based on customer feedback.
+- Creating test data, including users, comments, and posts, for the third customer meeting.
+- Developing user scenarios for functionality exhibition.
 - Reporting reflections on the Final Milestone Demo and reviewing backend integration test scenarios.
-- Actively engaging in team communication and attending meetings.
+- Actively engaging in team communication and attending meetings, except one due to health issues.
 - Supporting documentation efforts and ensuring alignment with customer feedback.
 
 ---
 
 ### Main Contributions:
-During this milestone, I prioritized tasks related to team coordination, documentation, and customer feedback integration. Specific contributions included:
+During this milestone, I prioritized tasks related to team coordination, documentation, test data creation, and customer feedback integration. Specific contributions included:
 - **Improved API Documentation:** Configured Swagger to enhance endpoint descriptions, return statuses, and examples ([#401](https://github.com/bounswe/bounswe2024group8/issues/401)).
 - **Decision on New Create Post Format:** Collaborated with the team to redesign the "Create Post" page based on feedback from Customer Meeting 2, adding new fields for enhanced functionality ([#429](https://github.com/bounswe/bounswe2024group8/issues/429)).
+- **Created Test Data:** Developed test data including users, comments, and posts to prepare for the third customer meeting demonstration ([#463](https://github.com/bounswe/bounswe2024group8/issues/463)).
+- **Created Scenario for Functionality Exhibition:** Authored user scenarios to showcase platform functionalities during the customer meeting ([#464](https://github.com/bounswe/bounswe2024group8/issues/464)).
 - **Reflections on Final Demo:** Authored the report summarizing the Final Milestone Demo reflections, ensuring lessons learned were documented for future improvements ([#462](https://github.com/bounswe/bounswe2024group8/issues/462)).
 - **Review of Integration Test Scenarios:** Reviewed and provided feedback on integration test scenarios for backend services to ensure quality and reliability ([#406](https://github.com/bounswe/bounswe2024group8/issues/406)).
 - Attended all labs and meetings except one due to health issues, where I read the report to ensure continued communication.
@@ -523,20 +527,23 @@ During this milestone, I prioritized tasks related to team coordination, documen
 
 ### Code-Related Significant Issues:
 
-| **Summary**                     | **Issue**                                | **PR**                                    |
-|---------------------------------|------------------------------------------|------------------------------------------|
-| Review Integration Test Scenarios | [#406](https://github.com/bounswe/bounswe2024group8/issues/406) | [#407](https://github.com/bounswe/bounswe2024group8/pull/407) |
+| **Summary**                         | **Issue**                                | **PR**                                    |
+|-------------------------------------|------------------------------------------|------------------------------------------|
+| Review Integration Test Scenarios   | [#406](https://github.com/bounswe/bounswe2024group8/issues/406) | [#407](https://github.com/bounswe/bounswe2024group8/pull/407) |
+| Create Test Data for Customer Meeting | [#463](https://github.com/bounswe/bounswe2024group8/issues/463) | N/A |
 
 ---
 
 ### Management and Documentation-Related Significant Issues:
 
-| **Summary**                     | **Issue**                                |
-|---------------------------------|------------------------------------------|
+| **Summary**                               | **Issue**                                |
+|-------------------------------------------|------------------------------------------|
 | Reporting Final Milestone Demo Reflections | [#462](https://github.com/bounswe/bounswe2024group8/issues/462) |
-| Deciding New Create Post Format | [#429](https://github.com/bounswe/bounswe2024group8/issues/429) |
+| Deciding New Create Post Format           | [#429](https://github.com/bounswe/bounswe2024group8/issues/429) |
+| Creating Scenario for Functionality Exhibition | [#464](https://github.com/bounswe/bounswe2024group8/issues/464) |
 
 ---
+
 
 ### Additional Information:
 I have contributed to documentation, communication, and process improvement during this milestone, focusing on finalizing details and refining user-facing functionalities. While the backend development was largely completed in previous milestones, I remained engaged in quality assurance and team alignment tasks. I participated in all labs and team meetings except for one due to health issues, for which I provided a report to ensure continuity.

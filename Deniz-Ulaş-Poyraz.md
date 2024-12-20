@@ -144,8 +144,23 @@ If you would like to get in touch with me, you can reach me at [deniz.poyraz@std
 |             Task Name            | Duration |                Result               | Issue/PR of the task |
 |:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
 | Write meeting notes |    1h   |  Wrote the final [meeting notes](https://github.com/bounswe/bounswe2024group8/wiki/Meeting-Notes-%E2%80%90-Dec-10).  |   |
-| Fix 3D Viewer Camera Angle  |    2h    |   Researched and fixed our library camera.   |  [Commit](https://github.com/bounswe/bounswe2024group8/commit/a52608ad919653ae689bcead58ad8dfa6d74ec47)   |
+| Fix 3D Viewer Camera Angle  |    2h    |   Researched and fixed our library camera with Türker.   |  [Commit](https://github.com/bounswe/bounswe2024group8/commit/a52608ad919653ae689bcead58ad8dfa6d74ec47)   |
 
+</details>
+
+<details>
+  <summary><i>Week 12</i></summary>
+
+|             Task Name            | Duration |                Result               | Issue/PR of the task |
+|:--------------------------------:|:--------:|:-----------------------------------:|:-----------------:|
+| Search Page Improvements |    3h   | The whole frontend team added user search and paginated the search page.   | [#427](https://github.com/bounswe/bounswe2024group8/issues/427)  |
+| Profile Page Improvements |    2h    |  The whole frontend team moved change password and change profile picture functions to the profile page.  |  [#430](https://github.com/bounswe/bounswe2024group8/issues/430)   |
+| Post Form Structure Implementation |    3h    |  The whole frontend team implemented the create post form structure. |  [#435](https://github.com/bounswe/bounswe2024group8/issues/434)   |
+| Feed pagination |    2h    |  The whole frontend team paginated the feed. |  [#436](https://github.com/bounswe/bounswe2024group8/issues/436)   |
+| Edit Post Implementation |    2h    |  The whole frontend implemented the edit post function. |  [#451](https://github.com/bounswe/bounswe2024group8/issues/451)   |
+| Delete Post Implementation |    2h    |  The whole frontend implemented the delete post function. |  [#452](https://github.com/bounswe/bounswe2024group8/issues/452)   |
+| Tag Search Implementation |    2h    |  The whole frontend implemented the search tag function. |  [#453](https://github.com/bounswe/bounswe2024group8/issues/453)   |
+| Annotation Improvements |    3h    |  The whole frontend improved the annotation display component as well as the annotation creation component. |  [#454](https://github.com/bounswe/bounswe2024group8/issues/454)   |
 </details>
 
 ---

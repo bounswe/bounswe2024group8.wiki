@@ -12,6 +12,7 @@
 - [Class Diagrams](https://github.com/bounswe/bounswe2024group8/wiki/Class-Diagrams)
 - [Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Scenarios)
 - [User Scenario](https://github.com/bounswe/bounswe2024group8/wiki/User-Scenario)
+- [User Manual](https://github.com/bounswe/bounswe2024group8/wiki/User-Manual)
 - [System Manual](https://github.com/bounswe/bounswe2024group8/wiki/System-Manual)
 
 

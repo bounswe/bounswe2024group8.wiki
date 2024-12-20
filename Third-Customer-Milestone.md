@@ -115,7 +115,7 @@ The UI designs for the screens in the mobile app can be found in the following d
 
 #### Frontend
 
-TODO
+You can see our web screenshots from [here](https://github.com/bounswe/bounswe2024group8/wiki/3Design-Frontend-ScreenShots).
 
 #### Mobile
 <img width="413" alt="Screenshot 2024-12-20 at 11 48 20" src="https://github.com/user-attachments/assets/d90fb24a-fdc4-4c72-83f9-ca3be07a1841" />

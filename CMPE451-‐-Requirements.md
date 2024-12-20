@@ -88,9 +88,9 @@
 
 * 1.1.7 Searching
 
-        * 1.1.7.1 Users shall be able to view related items to entered keywords while searching.
-        * 1.1.7.2 Users shall be able to search other posts which have the same tag added to their bodies by tag search.
-        * 1.1.7.3 Users shall be able to search other users by their usernames.
+    * 1.1.7.1 Users shall be able to view related items to entered keywords while searching.
+    * 1.1.7.2 Users shall be able to search other posts which have the same tag added to their bodies by tag search.
+    * 1.1.7.3 Users shall be able to search other users by their usernames.
 
 * 1.1.8 Tournaments
 

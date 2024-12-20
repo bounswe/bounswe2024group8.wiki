@@ -89,11 +89,11 @@ TODO
 
 ### 2.3.1 API Documentation
 
-We are using Swagger UI for API documentation purposes. It can be accessed [here](http://34.32.44.43:8080/swagger-ui/index.html).
+We are using Swagger UI for API documentation purposes. It can be accessed [here](http://34.32.78.191:8080/swagger-ui/index.html).
 
 ### 2.3.2 Link to the API
 
-Same with the documentation link, our API can be tested [here](http://34.32.44.43:8080/swagger-ui/index.html).
+Same with the documentation link, our API can be tested [here](http://34.32.78.191:8080/swagger-ui/index.html).
 
 ### 2.3.3 Example API Calls
 

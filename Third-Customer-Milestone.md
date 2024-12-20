@@ -103,7 +103,13 @@ TODO
 
 ### 2.4.1 Link to UI designs
 
+#### Frontend
+
 TODO
+
+#### Mobile
+
+The UI designs for the screens in the mobile app can be found in the following directory: https://github.com/bounswe/bounswe2024group8/tree/main/3Design/mobile/app/screens
 
 ### 2.4.2 Screenshot of interfaces
 

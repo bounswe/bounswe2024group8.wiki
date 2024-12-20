@@ -16,7 +16,7 @@
 - [Software Quality Plan](https://github.com/bounswe/bounswe2024group8/wiki/Software-Quality-Plan)
 - [Milestone1 Presentation Scenarios](https://github.com/bounswe/bounswe2024group8/wiki/Milestone1-Presentation-%E2%80%90-Login-and-Create-Account)
 - [Post Creation Page](https://github.com/bounswe/bounswe2024group8/wiki/Post-Creation-Page)
-
+- [User Scenario](https://github.com/bounswe/bounswe2024group8/wiki/User-Scenario)
 
 ## 🔍Labs
 - [Lab 1 Report](https://github.com/bounswe/bounswe2024group8/wiki/Lab-1-Report)

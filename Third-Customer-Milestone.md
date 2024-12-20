@@ -193,17 +193,20 @@ We have almost covered all the requirements on Milestone 2. In this milestone, t
 
 We implemented pagination on the profile page and made some improvements such as changing passwords and editing profile pictures [#430](https://github.com/bounswe/bounswe2024group8/issues/430). We also implemented pagination on the search page and added a new tab to display users [#427](https://github.com/bounswe/bounswe2024group8/issues/427). Additionally, we refactored the create post dialog by adding design properties to enable users to include more details about their designs [#435](https://github.com/bounswe/bounswe2024group8/issues/435). We then implemented pagination on the feed page [#436](https://github.com/bounswe/bounswe2024group8/issues/436). Furthermore, we added new features such as the ability to edit posts [#451](https://github.com/bounswe/bounswe2024group8/issues/451) and delete posts [#452](https://github.com/bounswe/bounswe2024group8/issues/452). We also allowed users to search by tag by simply clicking on a tag in a post [#453](https://github.com/bounswe/bounswe2024group8/issues/453). Finally, we improved the UI for annotations [#454](https://github.com/bounswe/bounswe2024group8/issues/454).
 
-
 - Code-related significant issues:
 
-
-
-
+| Summary | Issue | PR |
+| :-----: | :---: | :-: |
+| Search Page Improvements |[(#427)](https://github.com/bounswe/bounswe2024group8/issues/427) | [PR428](https://github.com/bounswe/bounswe2024group8/pull/428) |
+| Profile Page Improvements |[(#430)](https://github.com/bounswe/bounswe2024group8/issues/430) | [PR432](https://github.com/bounswe/bounswe2024group8/pull/432) |
+| Post Form Structure Implementation |[(#435)](https://github.com/bounswe/bounswe2024group8/issues/435) | [PR435](https://github.com/bounswe/bounswe2024group8/pull/435) |
+| Feed pagination |[(#436)](https://github.com/bounswe/bounswe2024group8/issues/436) | [PR437](https://github.com/bounswe/bounswe2024group8/pull/437) |
+| Edit Post Implementation |[(#451)](https://github.com/bounswe/bounswe2024group8/issues/451) | Directly Commited to our Branch |
+| Delete Post Implementation|[(#452)](https://github.com/bounswe/bounswe2024group8/issues/452) | Directly Commited to our Branch |
+| Tag Search Implementation|[(#453)](https://github.com/bounswe/bounswe2024group8/issues/453) | Directly Commited to our Branch |
+| Annotation Improvements |[(#454)](https://github.com/bounswe/bounswe2024group8/issues/454) | [PR448](https://github.com/bounswe/bounswe2024group8/pull/448) |
  
 - Management-related significant issues:
-
-
-  
 
 - Pull Requests:
 

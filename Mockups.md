@@ -71,6 +71,7 @@
 <img width="742" alt="Ekran Resmi 2024-10-15 16 45 57" src="https://github.com/user-attachments/assets/89b0c86e-513f-4ad5-91c6-bd0b44f58633">
 
 ## Mobile
+<img width="412" alt="397675983-8db8384a-1a53-4fd7-99fc-29f079c79353" src="https://github.com/user-attachments/assets/326ec715-0bfc-4ddf-a185-c4b3df1dbb0d" />
 
 # CHALLENGE
 
@@ -78,5 +79,7 @@
 <img width="739" alt="Ekran Resmi 2024-10-15 16 46 29" src="https://github.com/user-attachments/assets/efb44721-15a7-4c4d-9306-e87a73946b16">
 
 ## Mobile
+<img width="364" alt="Ekran Resmi 2024-12-20 21 20 10" src="https://github.com/user-attachments/assets/a60ea908-3ea8-4d3a-90f7-b929f109e1b0" />
+
 
 _Prepared by Oğuz Kağnıcı_

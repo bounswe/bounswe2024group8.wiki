@@ -256,29 +256,29 @@ I have tracked the progress and design consistencies of Frontend and Mobile. I a
 
 ## [Onur Çerli, Group8-Mobile](https://github.com/bounswe/bounswe2024group8/wiki/Onur-%C3%87erli)
 
-
 - Responsibilities:
+  As a member of the mobile team, I was responsible for bringing minor app updates for consistency with the frontend like changing the default gallery-discussion post selection to gallery, changing icons for reaction buttons. There were some bugs with reactions. So I was also responsible for updating them. Another responsibility I had was implementing the achievements feature in the profile screen and making the backend integration. My last responsibility was taking the apk build of the application before the milestone.
 
 - Main Contributions:
+  After the second customer milestone, I changed the default selection as gallery for gallery-discussion selection for both category posts and generic feed posts ([#422](https://github.com/bounswe/bounswe2024group8/issues/422)). Then, I worked on fixing reactions; like and dislike ([#424](https://github.com/bounswe/bounswe2024group8/issues/424)). I updated their icons for similarity with frontend. I changed their event handlers so that they work as intended. Then, I implemented the achievements feature in mobile ([#426](https://github.com/bounswe/bounswe2024group8/issues/426)), integrated it with backend and tested it. Additional to these, I have participated in discussions, meetings and tested the application, reviewed and provided feedback for other features to the other members. Lastly, before the third customer milestone I have taken the apk build of the application.
 
+- API Contributions:
+  | Summary | Issue | PR |
+  | :-----: | :---: | :-: |
+  | Improvement on Backend Integration for Like and Dislike Features | [#424](https://github.com/bounswe/bounswe2024group8/issues/424) | [#425](https://github.com/bounswe/bounswe2024group8/pull/425) |
+  | Backend Integration for Achievement Feature of Mobile App | [#426](https://github.com/bounswe/bounswe2024group8/issues/426) | [#431](https://github.com/bounswe/bounswe2024group8/pull/431) |
 
 - Code-related significant issues:
-
-
-
-
- 
-- Management-related significant issues:
-
-
-  
+  | Summary | Issue | PR |
+  | :-----: | :---: | :-: |
+  | UI Update for mobile app to increase similarity with frontend | [#422](https://github.com/bounswe/bounswe2024group8/issues/422) | [#423](https://github.com/bounswe/bounswe2024group8/pull/423) |
+  | Fix like and dislike buttons for posts and comments in mobile app | [#424](https://github.com/bounswe/bounswe2024group8/issues/424) | [#425](https://github.com/bounswe/bounswe2024group8/pull/425) |
+  | Implement achievement feature for mobile app | [#426](https://github.com/bounswe/bounswe2024group8/issues/426) | [#431](https://github.com/bounswe/bounswe2024group8/pull/431) |
 
 - Pull Requests:
+  - I have participated in the following pull requests: [#423](https://github.com/bounswe/bounswe2024group8/pull/423), [#425](https://github.com/bounswe/bounswe2024group8/pull/425), [#431](https://github.com/bounswe/bounswe2024group8/pull/431).
+  - I have reviewed the following pull requests: [#450](https://github.com/bounswe/bounswe2024group8/pull/450).
 
-- Unit Tests:
-
-
-- Additional Information:
 
 ## [Deniz Ulaş Poyraz, Group8-Frontend](https://github.com/bounswe/bounswe2024group8/wiki/Deniz-Ula%C5%9F-Poyraz)
 

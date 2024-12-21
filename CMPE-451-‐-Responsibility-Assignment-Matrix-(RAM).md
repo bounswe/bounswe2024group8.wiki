@@ -93,24 +93,24 @@ Legend:
 |Creating Customer Milestone 2 Report|    🟡    |     ⬜      |     ⬜     |    ⬜    | 🟡    |    ⬜      |    🟡       |    🔵      |    🟡       |
 |Creating User Stories|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    🟡       |    ⬜      |    ⬜       |
 |Summary of Customer Feedback and Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|FE - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴    |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Edit Post|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜    |    🟡      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Edit Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴       |    ⬜      |    ⬜       |
-|FE - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Delete Post|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Delete Post|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴       |    ⬜      |    ⬜       |
-|FE - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Post Search with Tags|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Post Search with Tags|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |  🔴      |    ⬜      |    ⬜       |
-|FE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Search User|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Search User|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴      |    ⬜      |    ⬜       |
-|FE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Post Form Structure|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|FE - Feed Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|FE - Profile Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|FE - Search Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Feed Pagination|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Profile Pagination|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Search Pagination|    ⬜    |     🟡      |     🟡     |    ⬜    | ⬜   |    🟡      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Feed Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Profile Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Search Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -119,13 +119,13 @@ Legend:
 |FE - Integration test|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Integration test|    ⬜    |     ⬜      |     ⬜     |    🔵    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Configure Swagger|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|FE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|FE - Writing Unit Tests|    ⬜    |     ⬜      |     🟡     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Writing Unit Tests|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
-|Creating Test Data|    🟡    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |      🟡       |   ⬜    |    ⬜       |
+|Creating Test Data|    🟡    |     ⬜      |     🟡     |    ⬜    | 🟡   |    ⬜      |      🟡       |   ⬜    |    ⬜       |
 |Reporting Final Milestone Demo Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Deciding New Format of Create Post Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    🟡    | 🟡   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
+|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     🟡     |    🟡    | 🟡   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
 
 
 

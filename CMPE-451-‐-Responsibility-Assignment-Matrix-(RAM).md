@@ -106,7 +106,7 @@ Legend:
 |MB - Search User|    🔴    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Search User|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    🔴      |    ⬜      |    ⬜       |
 |FE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Post Form Structure|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Feed Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Profile Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -115,7 +115,7 @@ Legend:
 |MB - Profile Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |MB - Search Pagination|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Annotation Improvement|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|MB - Annotation Improvement|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
+|MB - Annotation Improvement|    ⬜    |     ⬜      |     ⬜     |    🔴    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |FE - Integration test|    ⬜    |     ⬜      |     ⬜     |    ⬜    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |BE - Integration test|    ⬜    |     ⬜      |     ⬜     |    🔵    | ⬜   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Configure Swagger|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
@@ -125,7 +125,7 @@ Legend:
 |Creating Test Data|    🟡    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |      🟡       |   ⬜    |    ⬜       |
 |Reporting Final Milestone Demo Reflections|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
 |Deciding New Format of Create Post Page|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🔴   |    ⬜      |    ⬜       |    ⬜      |    ⬜       |
-|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    ⬜    | 🟡   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
+|Creating Customer Milestone 3 Report|    ⬜    |     ⬜      |     ⬜     |    🟡    | 🟡   |    ⬜      |    🟡      |    ⬜      |    ⬜       |
 
 
 
